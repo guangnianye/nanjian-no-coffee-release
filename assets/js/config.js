@@ -278,8 +278,8 @@ window.NANJIAN_SITE = {
         "district": "行政配套 · 县政府街区",
         "x": 71.9,
         "y": 31,
-        "image": "assets/images/locations/government-table.webp",
-        "imageAlt": "会议桌上的南涧咖啡幼苗，旁边摆着巴拿马、埃塞俄比亚和云南保山的三罐咖啡豆",
+        "image": "assets/images/locations/government-exhibition-plan.webp",
+        "imageAlt": "第一届南涧咖啡文化节展区规划图，标出国际精品咖啡、云南其他产区、本地产品、白茶、表演与观景路线",
         "body": "孟远初到南涧，在这里参加第一届咖啡文化节筹备会。展区图上，国际产区、云南其他产区和白茶都找到了，南涧本地的咖啡只有桌角一盆幼苗。",
         "details": [
           "县政府",

@@ -91,7 +91,7 @@ assets/images/scenes/       8 张环境场景美术
 assets/images/buildings/    6 张透明建筑美术
 assets/images/props/        6 张透明道具美术
 assets/images/locations/    地图地点配图
-assets/images/editorial/    首页主菜单封面
+assets/images/editorial/    首页主菜单封面、开场抵达南涧插画
 assets/images/portraits/    六位主要人物原版立绘裁切
 assets/audio/               两首项目原创配乐（OGG + MP3 兼容）
 assets/vendor/              qrcode-generator 1.4.4（MIT）
