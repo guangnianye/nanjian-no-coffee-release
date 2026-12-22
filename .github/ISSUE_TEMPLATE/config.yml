@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 查看 v0.1.0 下载与版本说明
+    url: https://github.com/guangnianye/nanjian-no-coffee-release/releases/tag/v0.1.0
+    about: Windows 与 macOS 完整安装包在这里直接下载，不需要登录 GitHub。

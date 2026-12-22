@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://guangnianye.github.io/nanjian-no-coffee-release/sitemap.xml

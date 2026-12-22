@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>南涧没有咖啡｜云南南涧 · 县域生活叙事游戏官方网站</title>
+  <meta name="description" content="《南涧没有咖啡》是一款以云南南涧为舞台的叙事游戏。你叫孟远，大学刚毕业，用四年、十六个季度，陪这座云南小城等一杯自己种的咖啡。">
+  <meta name="keywords" content="南涧没有咖啡,南涧,云南,独立游戏,叙事游戏,县城生活,咖啡产业,游戏官网">
+  <meta name="author" content="《南涧没有咖啡》制作团队">
+  <meta name="theme-color" content="#17362c">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="https://guangnianye.github.io/nanjian-no-coffee-release/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="南涧没有咖啡">
+  <meta property="og:title" content="南涧没有咖啡｜咖啡还没有结果，故事已经开始了">
+  <meta property="og:description" content="四年、十六个季度、一座云南小城。叙事游戏《南涧没有咖啡》官方网站。">
+  <meta property="og:url" content="https://guangnianye.github.io/nanjian-no-coffee-release/">
+  <meta property="og:image" content="https://guangnianye.github.io/nanjian-no-coffee-release/assets/images/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="晨雾中的南涧山坡、咖啡苗与《南涧没有咖啡》原版标题 Logo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="南涧没有咖啡｜官方网站">
+  <meta name="twitter:description" content="咖啡还没有结果，关于咖啡的故事已经开始了。">
+  <meta name="twitter:image" content="https://guangnianye.github.io/nanjian-no-coffee-release/assets/images/og-cover.jpg">
+
+  <link rel="icon" href="./assets/images/brand/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "南涧没有咖啡",
+    "alternateName": "Nanjian Has No Coffee",
+    "url": "https://guangnianye.github.io/nanjian-no-coffee-release/",
+    "image": "https://guangnianye.github.io/nanjian-no-coffee-release/assets/images/og-cover.jpg",
+    "description": "以云南南涧为舞台的县域生活叙事游戏。用四年、十六个季度，陪一座云南小城等一杯自己种的咖啡。",
+    "genre": ["叙事游戏", "县城生活"],
+    "gamePlatform": ["Windows", "macOS"],
+    "operatingSystem": "Windows 10/11 x64；macOS 11+（Intel）或 macOS 13+（Apple 芯片）",
+    "inLanguage": "zh-CN",
+    "applicationCategory": "Game",
+    "publisher": { "@type": "Organization", "name": "《南涧没有咖啡》制作团队" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="nav-wrap">
+      <a class="site-brand" href="#home" aria-label="南涧没有咖啡官网首页">
+        <span class="brand-seal" aria-hidden="true">南</span>
+        <span class="brand-copy"><strong>南涧没有咖啡</strong><small>官方网站</small></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="#story">在长</a>
+        <a href="#county">县城</a>
+        <a href="#people">人物</a>
+        <a href="#gallery">画册</a>
+        <a href="#music">原声</a>
+        <a href="#download">下载</a>
+        <a href="#guide">指南</a>
+        <a href="#origin">缘起</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="nav-tool audio-trigger" id="audioToggle" type="button" aria-expanded="false" aria-controls="audioDock">
+          <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span id="audioNavLabel">原声</span>
+        </button>
+        <button class="nav-tool share-trigger" type="button" data-share-open>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.3"></circle><circle cx="6" cy="12" r="2.3"></circle><circle cx="18" cy="19" r="2.3"></circle><path d="m8 11 7.7-4.7M8 13l7.7 4.7"></path></svg>
+          <span>分享</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="打开导航菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-menu" id="mobileMenu" aria-label="移动端导航" hidden>
+      <div class="mobile-menu-index">目录</div>
+      <a href="#story"><span>01</span>在长</a>
+      <a href="#county"><span>02</span>县城探索</a>
+      <a href="#people"><span>03</span>人物群像</a>
+      <a href="#gallery"><span>04</span>游戏画册</a>
+      <a href="#music"><span>05</span>游戏原声</a>
+      <a href="#download"><span>06</span>游戏下载</a>
+      <a href="#guide"><span>07</span>试玩指南</a>
+      <a href="#origin"><span>08</span>创作缘起</a>
+      <div class="mobile-menu-actions">
+        <button type="button" data-share-open>分享官网</button>
+        <a href="#team">团队与反馈</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="hero-sheet">
+        <div class="hero-dateline"><span>云南 · 南涧</span><i></i><span>县域生活叙事</span><i></i><span>v0.1.0　已发布</span></div>
+        <div class="hero-layout">
+          <div class="hero-lead">
+            <p class="hero-kicker" id="heroKicker">故事从孟远到南涧工作开始</p>
+            <div class="hero-logo-plate">
+              <h1 class="hero-logo" id="heroTitle">
+                <img src="./assets/images/brand/title-logo.webp" alt="南涧没有咖啡 · Nanjian Has No Coffee" width="1400" height="467" fetchpriority="high">
+              </h1>
+            </div>
+            <p class="hero-tagline" id="heroTagline">咖啡还没有结果，关于咖啡的故事已经开始了。</p>
+            <p class="hero-intro" id="heroIntro">你叫孟远，大学刚毕业。四年时间，陪这座云南小城等一杯自己种的咖啡。</p>
+
+            <div class="hero-actions" aria-label="主要入口">
+              <a class="btn btn-primary hero-download" href="#download" data-os-link="windows">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"></path></svg>
+                <span><strong>Windows 下载</strong><small id="heroWindowsNote">约 1.82 GiB</small></span>
+              </a>
+              <a class="btn btn-hero-soft hero-download" href="#download" data-os-link="macos">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="1.5"></rect><path d="M8 20h8M12 17v3"></path></svg>
+                <span><strong>macOS 下载</strong><small id="heroMacNote">Universal · 约 1.87 GiB</small></span>
+              </a>
+              <button class="btn btn-hero-line" type="button" data-open-video="trailer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 9 6-9 6z"></path></svg>
+                <span><strong>宣传片</strong><small>片源待补充</small></span>
+              </button>
+            </div>
+
+            <p class="hero-release-line"><span class="status-lamp" aria-hidden="true"></span><span id="heroReleaseMeta">v0.1.0 · 首个公开试玩版 · 可下载</span></p>
+          </div>
+
+          <aside class="hero-aside" aria-label="故事摘录与本期目录">
+            <div class="hero-excerpt">
+              <span class="hero-aside-label">故事从一只行李箱开始</span>
+              <p><span class="excerpt-drop">入</span>秋，你拖着这只箱子出了车站。来接你的人叫吴言，往后你们在县政府做同事。</p>
+              <p>南涧有跳菜，有无量山，有成片成片的茶田。还有樱花，偏挑冬天开。眼下，县里有一群人想在这里种点咖啡。</p>
+              <span class="hero-excerpt-source">——《南涧没有咖啡》开篇</span>
+            </div>
+            <nav class="hero-index" aria-label="本期目录">
+              <p>本期目录</p>
+              <a href="#story"><span>01</span><strong>在长</strong><small>咖啡苗、展区图与四年时间</small></a>
+              <a href="#county"><span>02</span><strong>县城</strong><small>县委、街道、市场与西山村</small></a>
+              <a href="#people"><span>03</span><strong>人物</strong><small>孟远、吴言、林岚、何有成、老周</small></a>
+              <a href="#origin"><span>04</span><strong>缘起</strong><small>南涧特色农业、白茶与咖啡试种调研</small></a>
+            </nav>
+          </aside>
+        </div>
+        <a class="scroll-cue" href="#story"><span>往下读：在长</span><i aria-hidden="true">↓</i></a>
+      </div>
+    </section>
+
+    <section class="section story-section tone-paper" id="story" aria-labelledby="storyTitle">
+      <div class="section-wrap">
+        <header class="section-head reveal">
+          <div class="section-marker"><span>壹</span><p>在长</p><i></i></div>
+          <div class="section-title-row">
+            <h2 id="storyTitle" class="story-title">咖啡还没有结果，<br><em>关于咖啡的故事已经开始了。</em></h2>
+            <p class="section-lead">孟远大学刚毕业，到南涧县政府参与咖啡项目。四年里，他要开会、上山、走访农户，也要在这座县城里过日子。</p>
+          </div>
+        </header>
+
+        <div class="story-opening">
+          <article class="editorial-copy reveal">
+            <p class="drop-cap">那年夏天，你在地图上找了好一会儿，才找到南涧。录用通知上，地名只占小小的两个字。家里人倒像是要替你把往后几年的日子都打点好，往行李箱里塞了又塞。临走那天，母亲帮着压住箱盖，你才把拉链拉过了最后一个拐角。</p>
+            <p>入秋，你拖着这只箱子出了车站。来接你的人叫吴言，往后你们在县政府做同事。</p>
+            <p>南涧有跳菜，有无量山，有成片成片的茶田。还有樱花，偏挑冬天开。眼下，县里有一群人想在这里种点咖啡。</p>
+            <p class="editorial-emphasis">在《南涧没有咖啡》里，你叫孟远，大学刚毕业。你有四年时间，陪这座云南小城等一杯自己种的咖啡。</p>
+          </article>
+
+          <figure class="story-figure story-figure-main reveal">
+            <div class="figure-tape" aria-hidden="true"></div>
+            <img src="./assets/images/editorial/first-cherries.webp" alt="树荫下的木桌上摆着四只竹匾，按咖啡品种分开放着几颗红色鲜果" width="1400" height="788" loading="lazy">
+            <figcaption><span>图 01</span> 四只竹匾按品种分开，里面放着刚摘下的咖啡鲜果。</figcaption>
+          </figure>
+        </div>
+
+        <div class="story-exchange">
+          <div class="exchange-dialogue reveal">
+            <div class="dialogue-heading"><span>第一届咖啡文化节 · 展区图前</span><i></i><small>那盆苗，后来被摆在了桌角</small></div>
+            <div class="dialogue-lines" aria-label="孟远与老周的对话">
+              <p><strong>孟远</strong><span>等等，南涧本地的咖啡呢？是不是也得在咖啡展区？</span></p>
+              <p><strong>老周</strong><span>那儿呢。</span></p>
+              <p><strong>孟远</strong><span>……这盆？</span></p>
+              <p><strong>老周</strong><span>嗯，咖啡苗。</span></p>
+              <p><strong>孟远</strong><span>那我们自己的咖啡豆呢？</span></p>
+              <p class="dialogue-punchline"><strong>老周</strong><span>在长。</span></p>
+            </div>
+            <p class="dialogue-after">刚才那杯巴拿马咖啡已经凉了。桌角的幼苗站在几袋咖啡豆旁边，一点也不着急。</p>
+          </div>
+
+          <figure class="story-figure story-figure-wide reveal">
+            <img src="./assets/images/editorial/q12-picnic.webp" alt="夏日山坡的树荫下，孟远和朋友们围坐在格子布旁喝茶吃点心，远处是梯田与群山" width="1400" height="788" loading="lazy">
+            <figcaption><span>图 02</span> 又到夏天，来村里做调研的大学生换了一拨，朋友也各自有了要去的地方。</figcaption>
+          </figure>
+        </div>
+
+        <div class="game-beats">
+          <div class="beats-heading reveal">
+            <p class="mini-mark">玩法与时间</p>
+            <h3>时间按季度往前走</h3>
+            <p>咖啡项目是主线。除此之外，你还要在县城里走动、见人、吃饭、处理工作和邀约。每季自然探索约十分钟；读对白、想选项、看消息和插画时，时间会停下来，换图和一部分活动会另算耗时。</p>
+          </div>
+
+          <div class="number-ledger reveal" aria-label="游戏核心数字">
+            <article><span class="num">04</span><h4>年</h4><p>从第一年秋天到第四年夏天，孟远在南涧工作、生活四年。</p></article>
+            <article><span class="num">16</span><h4>个季度</h4><p>正文完整写到第十六个季度。前十五季推进项目，最后一季用来道别。</p></article>
+            <article><span class="num">600</span><h4>秒 / 每季</h4><p>前十五季每季约有十分钟自然探索时间。对白、选项、手机消息和插画会暂停计时。</p></article>
+            <article><span class="num">23</span><h4>种结局</h4><p>结局按种苗、采收、销售、店面和人物状态等实际结果判定，也有提前离开的结局。</p></article>
+          </div>
+
+          <div class="season-scroll reveal">
+            <div class="season-scroll-head">
+              <div><p class="mini-mark">时间条</p><h3>十六格刻度</h3></div>
+              <p>前十五格会随着探索慢慢走完；第四年夏天不计时。</p>
+            </div>
+            <div class="season-grid" aria-label="四年十六季时间刻度">
+              <div class="season-row"><span>第一年</span><i class="season-cell">秋</i><i class="season-cell">冬</i><i class="season-cell">春</i><i class="season-cell">夏</i></div>
+              <div class="season-row"><span>第二年</span><i class="season-cell">秋</i><i class="season-cell">冬</i><i class="season-cell">春</i><i class="season-cell">夏</i></div>
+              <div class="season-row"><span>第三年</span><i class="season-cell">秋</i><i class="season-cell">冬</i><i class="season-cell">春</i><i class="season-cell">夏</i></div>
+              <div class="season-row"><span>第四年</span><i class="season-cell">秋</i><i class="season-cell">冬</i><i class="season-cell">春</i><i class="season-cell is-farewell">夏 <small>不计时</small></i></div>
+            </div>
+            <p class="source-line">数字核对自游戏时间系统、Q1–Q16 季度目录与结局判定。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section map-section tone-forest" id="county" aria-labelledby="countyTitle">
+      <div class="section-wrap">
+        <header class="section-head section-head-light reveal">
+          <div class="section-marker"><span>贰</span><p>县城探索</p><i></i></div>
+          <div class="section-title-row">
+            <h2 id="countyTitle">今天没什么事，<br><em>出来吗</em></h2>
+            <p class="section-lead">你可以把主线先搁一搁，骑上路边的电动车，去过一个县城里寻常的下午。也可以去谈试种、走访农户，或者只是逛街、吃饭、喝茶，看看今天谁在。</p>
+          </div>
+        </header>
+
+        <div class="map-layout">
+          <div class="map-board reveal">
+            <div class="map-board-top">
+              <div><span class="map-code">南涧县城 · 导览</span><small>四条纵路 × 四条横路 · 依据游戏规划数据重绘</small></div>
+              <div class="map-compass" aria-hidden="true"><span>北</span><i></i></div>
+            </div>
+            <div class="county-map" id="countyMap" role="group" aria-label="可交互的南涧县城地点导览图"></div>
+            <div class="map-board-bottom"><span id="mapSourceNote">示意图依据游戏县城规划数据重绘，不作为实机截图使用。</span><span>点选编号查看地点</span></div>
+          </div>
+
+          <article class="location-panel reveal" id="locationPanel" aria-live="polite">
+            <div class="location-image-wrap"><img id="locationImage" src="./assets/images/editorial/meeting-room.webp" alt="县政府会议室设计稿" width="1400" height="788" loading="lazy"><span id="locationImageCaption">场景美术 · 县政府会议室设计稿</span></div>
+            <div class="location-copy">
+              <div class="location-title-row"><span id="locationNumber">01</span><div><p id="locationDistrict">行政配套 · 县政府街区</p><h3 id="locationName">县政府街区</h3></div></div>
+              <p class="location-body" id="locationBody"></p>
+              <ul class="location-tags" id="locationDetails" aria-label="这里的游戏地点"></ul>
+              <p class="location-note" id="locationFootnote"></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section people-section tone-sand" id="people" aria-labelledby="peopleTitle">
+      <div class="section-wrap">
+        <header class="section-head reveal">
+          <div class="section-marker"><span>叁</span><p>县城人物志</p><i></i></div>
+          <div class="section-title-row">
+            <h2 id="peopleTitle">县城就这么大，<br><em>瞧瞧今天谁在。</em></h2>
+            <p class="section-lead">这里的人不只在开会时出现。有人要算工钱，有人要管庄园，有人放学不回家，也有人只想凑一场球。</p>
+          </div>
+        </header>
+
+        <div class="people-stage">
+          <div class="people-index" id="peopleIndex" role="tablist" aria-label="选择人物"></div>
+          <div class="portrait-stage reveal">
+            <div class="portrait-arch" aria-hidden="true"></div>
+            <div class="portrait-rings" aria-hidden="true"></div>
+            <span class="portrait-annotation">人物立绘　·　原始游戏美术</span>
+            <img id="characterPortrait" src="./assets/images/portraits/mengyuan.webp" alt="孟远的人物立绘" width="720" height="768">
+            <span class="portrait-count" id="characterCount">01 / 06</span>
+          </div>
+          <article class="character-copy reveal" aria-live="polite">
+            <p class="character-role" id="characterRole">县政府 · 咖啡项目新人</p>
+            <h3 id="characterName">孟远</h3>
+            <i class="ink-rule" aria-hidden="true"></i>
+            <p class="character-body" id="characterBody"></p>
+            <blockquote id="characterMargin"></blockquote>
+            <div class="character-nav"><button type="button" id="characterPrev" aria-label="上一位人物"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"></path></svg></button><span>左右翻看</span><button type="button" id="characterNext" aria-label="下一位人物"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"></path></svg></button></div>
+          </article>
+        </div>
+        <p class="people-footnote reveal">还有街坊、学生、摊主、工人和实践队员。游戏里，他们按自己的日程出门、进店、坐下或散步。</p>
+      </div>
+    </section>
+
+    <section class="section gallery-section tone-ink" id="gallery" aria-labelledby="galleryTitle">
+      <div class="section-wrap">
+        <header class="section-head section-head-light reveal">
+          <div class="section-marker"><span>肆</span><p>游戏画册</p><i></i></div>
+          <div class="section-title-row">
+            <h2 id="galleryTitle">两秒钟的南涧，<br><em>镜头再往左挪一点。</em></h2>
+            <p class="section-lead">陈立给老街咖啡拍宣传片时，想在片子里留两秒钟的街景。这里放游戏原版剧情插画与场景美术，每张都注明来源；正式实机截图和影片还没到位，暂时留空。</p>
+          </div>
+        </header>
+
+        <div class="gallery-tabs reveal" id="galleryTabs" role="tablist" aria-label="切换画册分类"></div>
+        <div class="gallery-contact reveal" id="galleryContact" role="tabpanel" aria-label="画册样片墙"></div>
+        <div class="gallery-empty contact-empty" id="galleryEmpty" hidden>
+          <div class="empty-frame" aria-hidden="true"><span></span><i></i></div>
+          <h3 id="galleryEmptyTitle">实机截图整理中</h3>
+          <p id="galleryEmptyText"></p>
+        </div>
+
+        <div class="film-archive reveal">
+          <div class="film-archive-head"><div><p class="mini-mark">影像档案</p><h3>宣传片与实机演示</h3></div><p>两段视频还在制作。正式发布后会直接放在这里播放。</p></div>
+          <div class="film-cards" id="filmCards"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section music-section tone-paper" id="music" aria-labelledby="musicTitle">
+      <div class="section-wrap">
+        <header class="section-head reveal">
+          <div class="section-marker"><span>伍</span><p>游戏原声</p><i></i></div>
+          <div class="section-title-row">
+            <h2 id="musicTitle">小院晨光，<br><em>和进山的路。</em></h2>
+            <p class="section-lead">《小院晨光》用在主菜单和存档选择，《进山的路》用在序章、车站与季度转场。页面打开时默认静音，点播放才会出声，音量和播放进度都可以自己调。</p>
+          </div>
+        </header>
+
+        <div class="record-player reveal" id="recordPlayer">
+          <div class="vinyl-column">
+            <div class="vinyl-shadow" aria-hidden="true"></div>
+            <div class="vinyl" id="vinylDisc" aria-hidden="true"><span class="vinyl-label"><b>南涧</b><small>原声</small></span><i class="vinyl-shine"></i></div>
+            <div class="tonearm" aria-hidden="true"><i></i></div>
+            <p class="vinyl-foot">D 大调　·　四四拍　·　十六小节</p>
+          </div>
+          <div class="player-panel">
+            <div class="now-playing-head"><span>当前曲目</span><span id="trackIndex">01 / 02</span></div>
+            <h3 id="nowTitle">小院晨光</h3>
+            <p class="now-subtitle" id="nowSubtitle">主菜单与存档选择　·　76 BPM</p>
+            <p class="now-description" id="nowDescription"></p>
+            <div class="player-progress"><span id="timeCurrent">00:00</span><input id="audioProgress" type="range" min="0" max="1000" value="0" step="1" aria-label="播放进度"><span id="timeDuration">00:00</span></div>
+            <div class="player-controls">
+              <button type="button" id="prevTrack" class="round-control" aria-label="上一首"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14M18 6l-9 6 9 6z"></path></svg></button>
+              <button type="button" id="playToggle" class="play-control" aria-label="播放当前曲目"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7z"></path></svg><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM14 5h4v14h-4z"></path></svg></button>
+              <button type="button" id="nextTrack" class="round-control" aria-label="下一首"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14M6 6l9 6-9 6z"></path></svg></button>
+              <button type="button" id="muteToggle" class="mute-control" aria-label="取消静音" aria-pressed="true"><svg class="icon-muted" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM17 9l4 6M21 9l-4 6"></path></svg><svg class="icon-sound" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM16 9c1.5 1.6 1.5 4.4 0 6M19 6c3 3.2 3 8.8 0 12"></path></svg><span id="muteLabel">已静音</span></button>
+              <label class="volume-control"><span>音量</span><input id="volumeRange" type="range" min="0" max="100" value="55" step="1" aria-label="输出音量"></label>
+            </div>
+            <div class="track-list" id="trackList" aria-label="原声曲目"></div>
+          </div>
+        </div>
+        <p class="music-note reveal" id="musicNote"></p>
+      </div>
+    </section>
+
+    <section class="section download-section tone-espresso" id="download" aria-labelledby="downloadTitle">
+      <div class="section-wrap">
+        <header class="section-head section-head-light reveal">
+          <div class="section-marker"><span>陆</span><p>游戏下载</p><i></i></div>
+          <div class="section-title-row">
+            <h2 id="downloadTitle">v0.1.0 已发布，<br><em>Windows 与 macOS 可直接下载。</em></h2>
+            <p class="section-lead" id="downloadSummary"></p>
+          </div>
+        </header>
+
+        <div class="download-shell reveal">
+          <div class="download-top">
+            <div class="icon-slot" id="gameIconSlot"><span aria-hidden="true"><i></i><b></b></span><p id="gameIconLabel">应用图标制作中</p></div>
+            <div class="download-version"><span>当前项目版本</span><strong id="downloadVersion">v0.1.0</strong><small id="downloadReleaseName">首个公开试玩版</small></div>
+            <div class="os-tabs" id="osTabs" role="tablist" aria-label="选择操作系统"><button type="button" role="tab" data-os="windows" aria-selected="true">Windows <small>x64</small></button><button type="button" role="tab" data-os="macos" aria-selected="false">macOS <small>Universal</small></button></div>
+          </div>
+
+          <div class="download-body">
+            <div class="download-main">
+              <p class="download-platform-label" id="downloadPlatformLabel">Windows · 64 位</p>
+              <h3 id="downloadFileName">NanjianNoCoffee-0.1.0-Windows-x64-Setup.exe</h3>
+              <p class="file-name-note" id="fileNameNote">预定文件名 · 发布时核对</p>
+              <a class="download-button" id="downloadPrimary" href="https://github.com/guangnianye/nanjian-no-coffee-release/releases/download/v0.1.0/NanjianNoCoffee-0.1.0-Windows-x64-Setup.exe" download="NanjianNoCoffee-0.1.0-Windows-x64-Setup.exe" role="button" aria-disabled="false"><span class="download-button-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 20h14"></path></svg></span><span><strong id="downloadPrimaryLabel">下载 Windows 完整安装包</strong><small id="downloadPrimarySub">约 1.82 GiB · v0.1.0 · 直接下载，无需登录</small></span></a>
+              <div class="download-alt-links"><a id="releasePageLink" href="https://github.com/guangnianye/nanjian-no-coffee-release/releases" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10M17 7 6 18"></path></svg><span><strong>GitHub Releases</strong><small>查看版本页与公开文件</small></span></a><a id="backupLink" class="is-disabled" href="#download" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v12H4zM4 7l8-4 8 4M9 13h6"></path></svg><span><strong id="backupLabel">备用网盘 · 待公布</strong><small id="backupNote">同版本镜像，安装包公开时同步</small></span></a></div>
+            </div>
+
+            <dl class="download-facts" id="downloadFacts"></dl>
+          </div>
+
+          <div class="download-details">
+            <section><h4><span>01</span>系统要求</h4><ul id="platformRequirements"></ul></section>
+            <section><h4><span>02</span>安装说明</h4><ol id="platformSteps"></ol></section>
+            <section class="changelog-box"><h4><span>03</span>更新日志</h4><div id="changelogList"></div></section>
+          </div>
+
+          <div class="split-download">
+            <div><h4>关于分卷下载</h4><p>最好让玩家直接下载一个完整安装包。如果以后文件太大需要分卷，这里会同时列出每个分卷、文件大小、校验值和合并说明。目前直接提供完整安装包，没有启用分卷。</p></div>
+            <div id="splitParts" class="split-parts"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section guide-section tone-paper" id="guide" aria-labelledby="guideTitle">
+      <div class="section-wrap">
+        <header class="section-head reveal">
+          <div class="section-marker"><span>柒</span><p>试玩指南</p><i></i></div>
+          <div class="section-title-row">
+            <h2 id="guideTitle">慢慢读，<br><em>别赶时间。</em></h2>
+            <p class="section-lead">单人游玩，键盘和鼠标操作，三个本地存档栏位。下面整理了按键、季度时间、主线与支线、存档和安装常见问题。</p>
+          </div>
+        </header>
+
+        <div class="guide-ribbon reveal" aria-label="游戏节奏概览">
+          <article><span>01</span><h3>下车，先认路</h3><p>第一年秋天带有教学指引：车站、县政府、西山村与工作室，先把人和地方认全。</p></article>
+          <article><span>02</span><h3>留意手机，也留意街上</h3><p>后续季度没有常驻任务卡。邀约、门口、人物与现场道具，都是事情的入口。</p></article>
+          <article><span>03</span><h3>把时间花在哪里</h3><p>每季自然探索约十分钟。读对白、看消息会暂停；跨图和活动另行耗时。</p></article>
+          <article><span>04</span><h3>也可以先不管主线</h3><p>主线可以先放一放。打球、吃饭、喝茶、逛街，也能遇到人和事。</p></article>
+        </div>
+
+        <div class="guide-layout">
+          <aside class="controls-sheet reveal">
+            <div class="sheet-heading"><p class="mini-mark">操作速查</p><h3>常用按键</h3></div>
+            <dl class="key-list">
+              <div><dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / <kbd>方向键</kbd></dt><dd>八向移动，双键斜向等速</dd></div>
+              <div><dt><kbd>E</kbd></dt><dd>与人物、门、道具交互，推进对白</dd></div>
+              <div><dt><kbd>M</kbd></dt><dd>打开／关闭手机消息，阅读时暂停季度时间</dd></div>
+              <div><dt><kbd>R</kbd></dt><dd>靠近停放的电动车上车／下车，骑行 4 倍步行速度</dd></div>
+              <div><dt><kbd>Tab</kbd></dt><dd>显示／隐藏县城导览图</dd></div>
+              <div><dt><kbd>Enter</kbd> / <kbd>Space</kbd> / 鼠标左键</dt><dd>继续对白或章节页（以屏幕提示为准）</dd></div>
+              <div><dt><kbd>Esc</kbd></dt><dd>关闭消息；在部分 CG 中按提示跳过当前文字</dd></div>
+              <div><dt><kbd>F5</kbd></dt><dd>在可游玩的室外地图手动存档</dd></div>
+            </dl>
+            <p class="sheet-tip">主菜单和暂停菜单都能打开游戏内“游玩指南”。骑车时不能交互，先按 <kbd>R</kbd> 下车。</p>
+          </aside>
+
+          <div class="faq-list reveal" id="faqList"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section origin-section tone-sand" id="origin" aria-labelledby="originTitle">
+      <div class="section-wrap">
+        <div class="origin-grid">
+          <div class="origin-copy reveal">
+            <div class="section-marker"><span>捌</span><p>创作缘起</p><i></i></div>
+            <h2 id="originTitle">从南涧的调研开始，<br><em>写成四年的县城生活。</em></h2>
+            <p class="origin-lead">《南涧没有咖啡》的故事灵感，来自在南涧对特色农业、白茶与咖啡试种的调研。现实里的南涧有成片茶田、核桃林和冬樱花，也有人正在试种咖啡。</p>
+            <p>调研里有几件很具体的事：一棵咖啡苗从下地到第一批果子要等三年；上山浇一趟水，会耽误半天工；孩子开学交钱的日子，年年都准。种咖啡不是一个季度就能看到结果的事。</p>
+            <p>游戏从孟远到南涧工作写起。他要开会、走访、看苗、试种，也会在食堂、球局和饭桌上认识人。种出咖啡、做出品牌、让农户有稳定进项、让县城喝到本地豆，并不总是同一件事。</p>
+            <p>故事里的人物、对白、事件、合同和发展路径都是虚构的。请不要把某个角色或某个结局，当成对真实个人、机构或某一种做法的判断。</p>
+          </div>
+
+          <div class="origin-visuals reveal">
+            <figure class="origin-picture origin-picture-large"><img src="./assets/images/editorial/coffee-mountains.webp" alt="清晨的小院苗床上，一株咖啡苗在墙上投下整棵树的影子，远处是南涧山峦与梯田" width="1400" height="788" loading="lazy"><figcaption><span>原版主视觉</span>苗圃里的一株小苗，在墙上投下了整棵咖啡树的影子。远处是清晨的南涧。</figcaption></figure>
+            <figure class="origin-picture origin-picture-small"><img src="./assets/images/editorial/q4-nursery-expanded.webp" alt="两只竹编苗篮放在木桌上：左篮原有品种较高大，右篮新引进的咖啡苗较小，背景是山坡" width="1400" height="788" loading="lazy"><figcaption><span>游戏内图 · 苗圃品种对照图</span>左篮是达到定植条件的原有品种，右篮是新引进的苗，仍在观察。</figcaption></figure>
+            <p class="origin-photo-note">两图均为游戏原版插画／游戏内图，不是实景照片。</p>
+          </div>
+        </div>
+
+        <aside class="fiction-note reveal"><strong>关于真实与虚构</strong><p>故事灵感来自在南涧对特色农业、白茶和咖啡试种的调研。<strong>游戏中的人物、对白、事件、合同与发展路径均为虚构</strong>，不代表任何真实个人、机构或发展方案。</p></aside>
+      </div>
+    </section>
+
+    <section class="section team-section tone-forest" id="team" aria-labelledby="teamTitle">
+      <div class="section-wrap">
+        <div class="team-grid">
+          <div class="credits-block reveal">
+            <div class="section-marker"><span>玖</span><p>制作团队</p><i></i></div>
+            <h2 id="teamTitle">制作团队，<br><em>署名名单待确认。</em></h2>
+            <p class="team-note" id="teamNote"></p>
+            <div class="credit-slots" id="teamGroups"></div>
+          </div>
+
+          <div class="feedback-block reveal" id="feedback">
+            <p class="mini-mark">Bug 反馈与体验建议</p>
+            <h3>遇到问题，<br>可以在这里告诉我们。</h3>
+            <p>试玩时遇到报错、卡住、文字或显示问题，可以按模板提交复现步骤。想聊节奏、人物、界面和体验，也可以直接提建议。提交反馈需要 GitHub 账号；下载游戏不需要登录。</p>
+            <div class="feedback-actions"><a class="btn btn-paper" id="bugFeedbackLink" href="https://github.com/guangnianye/nanjian-no-coffee-release/issues/new" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9h8v6a4 4 0 0 1-8 0zM9 9V7a3 3 0 0 1 6 0v2M4 11h4M16 11h4M5 17l3-2M19 17l-3-2M6 7l3 1M18 7l-3 1"></path></svg><span>提交 Bug</span></a><a class="btn btn-line-light" id="suggestionFeedbackLink" href="https://github.com/guangnianye/nanjian-no-coffee-release/issues/new" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v11H9l-5 3zM8 10h8M8 13h5"></path></svg><span>提体验建议</span></a></div>
+            <p class="feedback-small" id="feedbackExtra">GitHub Issues 模板已备好：请写明系统、版本、发生位置与复现步骤；如涉及存档问题，请勿上传包含个人路径的整份用户目录。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand"><div class="footer-title">南涧没有咖啡</div><p>咖啡还没有结果，关于咖啡的故事已经开始了。</p><small>官方网站 · 云南南涧 · 县域生活叙事游戏</small></div>
+      <nav class="footer-nav" aria-label="页脚导航"><a href="#story">在长</a><a href="#county">县城探索</a><a href="#people">人物群像</a><a href="#gallery">游戏画册</a><a href="#music">游戏原声</a><a href="#download">游戏下载</a><a href="#guide">试玩指南</a><a href="#origin">创作缘起</a></nav>
+      <div class="footer-actions"><button type="button" data-share-open><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.3"></circle><circle cx="6" cy="12" r="2.3"></circle><circle cx="18" cy="19" r="2.3"></circle><path d="m8 11 7.7-4.7M8 13l7.7 4.7"></path></svg>分享官网 / 二维码</button><a href="#home">返回顶部 <span aria-hidden="true">↑</span></a></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 《南涧没有咖啡》制作团队。游戏内人物、对白与事件均为虚构；页面所用 Logo、立绘、插画与配乐均为本作原版资源，仅用于官方展示。</p><p>版本与素材核对基准：2026-12-23　·　v0.1.0 已发布</p></div>
+  </footer>
+
+  <aside class="audio-dock" id="audioDock" aria-label="游戏原声快捷播放器" hidden>
+    <span class="dock-disc" aria-hidden="true"></span>
+    <div class="dock-copy"><small>游戏原声</small><strong id="dockTitle">小院晨光</strong></div>
+    <button type="button" id="dockPlay" aria-label="播放或暂停"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7z"></path></svg><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM14 5h4v14h-4z"></path></svg></button>
+    <button type="button" id="dockClose" aria-label="收起快捷播放器"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg></button>
+  </aside>
+
+  <dialog class="modal video-modal" id="videoDialog" aria-labelledby="videoModalTitle">
+    <div class="modal-shell">
+      <button class="modal-close" type="button" data-close-dialog aria-label="关闭"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg></button>
+      <div class="video-player" id="videoContent" hidden></div>
+      <div class="video-placeholder" id="videoPlaceholder"><div class="placeholder-reel" aria-hidden="true"><i></i><span></span></div><p class="mini-mark" id="videoModalLabel">宣传片</p><h3 id="videoModalTitle">宣传片还在剪辑</h3><p id="videoModalDescription"></p><small>正式片源或演示上线后，会直接在此弹窗内播放。</small></div>
+    </div>
+  </dialog>
+
+  <dialog class="modal share-modal" id="shareDialog" aria-labelledby="shareTitle">
+    <div class="modal-shell share-shell">
+      <button class="modal-close" type="button" data-close-dialog aria-label="关闭"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg></button>
+      <div class="share-copy"><p class="mini-mark">分享官网</p><h3 id="shareTitle">分享《南涧没有咖啡》官网</h3><p>复制下面的网址，或让对方直接扫码打开。</p><label for="shareUrl">官网地址</label><div class="share-url-row"><input id="shareUrl" type="text" readonly><button type="button" id="copyLink">复制链接</button></div><div class="share-actions"><button type="button" class="btn btn-ink" id="nativeShare" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M8 8l4-4 4 4M5 13v6h14v-6"></path></svg><span>系统分享</span></button></div><p class="share-status" id="shareStatus" aria-live="polite"></p></div>
+      <div class="qr-side"><div class="qr-frame"><div id="qrCode" aria-label="官网二维码"></div><i class="qr-corner c1"></i><i class="qr-corner c2"></i><i class="qr-corner c3"></i><i class="qr-corner c4"></i></div><strong>扫码打开官网</strong><small id="shareQrCaption">指向当前正式网址</small></div>
+    </div>
+  </dialog>
+
+  <dialog class="modal lightbox-modal" id="lightboxDialog" aria-labelledby="lightboxTitle">
+    <div class="lightbox-shell">
+      <button class="modal-close lightbox-close" type="button" data-close-dialog aria-label="关闭大图"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg></button>
+      <div class="lightbox-image-wrap"><img id="lightboxImage" src="" alt=""></div>
+      <div class="lightbox-footer"><div><span id="lightboxKind">剧情插画</span><h3 id="lightboxTitle"></h3><p id="lightboxCaption"></p></div><div class="lightbox-controls"><button type="button" id="lightboxPrev" aria-label="上一幅"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"></path></svg></button><span id="lightboxCounter">01 / 05</span><button type="button" id="lightboxNext" aria-label="下一幅"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"></path></svg></button></div></div>
+    </div>
+  </dialog>
+
+  <audio id="ostAudio" preload="none" muted></audio>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><div class="noscript-note">本页面的画廊切换、交互地图、二维码分享与原声播放需要启用 JavaScript；文字内容与导航仍可正常阅读。</div></noscript>
+
+  <script src="./assets/vendor/qrcode.js" defer></script>
+  <script src="./assets/js/config.js" defer></script>
+  <script src="./assets/js/app.js" defer></script>
+</body>
+</html>

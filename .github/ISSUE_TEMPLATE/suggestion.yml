@@ -1,0 +1,48 @@
+name: 体验建议
+description: 聊聊节奏、人物、文本、界面与试玩体验
+title: "[建议] "
+labels: ["suggestion"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: 主要涉及
+      multiple: true
+      options:
+        - 剧情与人物
+        - 时间与节奏
+        - 地图与探索
+        - 界面与可读性
+        - 音频与演出
+        - 安装与性能
+        - 官网内容展示
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: 你遇到了什么样的体验
+      description: 请尽量描述具体场景，而不是只给结论；也欢迎写让你觉得别扭或出戏的瞬间。
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你期待看到怎样的变化
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 对应版本（可选）
+      placeholder: "例如 v0.1.0 或官网页面"
+  - type: dropdown
+    id: spoiler
+    attributes:
+      label: 内容是否涉及支线或结局剧透
+      options:
+        - 不涉及剧透
+        - 涉及少量后续内容，已在正文标注
+    validations:
+      required: true
