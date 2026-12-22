@@ -1532,7 +1532,7 @@ body.opening-lock { overflow: hidden; }
 
 /* ---------- 玩家画册：实机、插画与场景美术 ---------- */
 .gallery-contact { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 40px 22px; align-items: start; padding-top: 8px; }
-.gallery-contact .contact-shot { grid-column: auto; margin-top: 0; }
+.gallery-contact .contact-shot { grid-column: auto; width: auto; justify-self: stretch; margin-top: 0; }
 .gallery-contact .contact-shot.size-feature { grid-column: span 7; }
 .gallery-contact .contact-shot.size-narrow { grid-column: span 5; }
 .gallery-contact .contact-shot.size-half { grid-column: span 6; }
@@ -1543,7 +1543,7 @@ body.opening-lock { overflow: hidden; }
 .gallery-contact .contact-copy > span:last-child { max-width: 56ch; }
 
 .gallery-contact.is-sheet { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 34px 20px; }
-.gallery-contact.is-sheet .contact-shot { grid-column: auto; margin-top: 0; }
+.gallery-contact.is-sheet .contact-shot { grid-column: auto; width: auto; justify-self: stretch; margin-top: 0; }
 .gallery-contact.is-sheet .contact-image { padding: 6px; aspect-ratio: 4 / 3; }
 .gallery-contact.is-sheet .contact-image img { width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; }
 .gallery-contact.is-sheet .contact-shot.is-plate .contact-image { background: #f8f1df; }
@@ -1561,7 +1561,7 @@ body.opening-lock { overflow: hidden; }
 
 @media (max-width: 880px) {
   .gallery-contact[data-layout="mosaic"] { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px 18px; }
-  .gallery-contact[data-layout="mosaic"] .contact-shot { grid-column: auto; margin-top: 0; }
+  .gallery-contact[data-layout="mosaic"] .contact-shot { grid-column: auto; width: auto; justify-self: stretch; margin-top: 0; }
   .gallery-contact[data-layout="mosaic"] .contact-image img,
   .gallery-contact[data-layout="mosaic"] .contact-shot.size-feature .contact-image img { aspect-ratio: 16 / 10; }
 }
