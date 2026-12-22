@@ -108,7 +108,7 @@
 
     const header = $("#siteHeader");
     const navLinks = $$(".desktop-nav a");
-    const tracked = ["story", "county", "people", "gallery", "music", "download", "guide", "origin"]
+    const tracked = ["films", "story", "county", "people", "gallery", "music", "download", "guide", "origin"]
       .map((id) => document.getElementById(id))
       .filter(Boolean);
     let scrollTicking = false;
@@ -693,10 +693,9 @@
 
     const filmCards = $("#filmCards");
     if (filmCards) {
-      const playableFilms = CFG.gallery.films.filter((film) => film.src);
       const filmArchive = $("#filmArchive");
-      if (filmArchive) filmArchive.hidden = playableFilms.length === 0;
-      filmCards.innerHTML = playableFilms.map((film) => `<button type="button" class="film-card" data-film="${escapeHTML(film.id)}"><span class="film-reel${film.poster ? " has-poster" : ""}" aria-hidden="true">${film.poster ? `<img src="${escapeHTML(film.poster)}" alt="" loading="lazy" width="640" height="360">` : ""}<span></span></span><span><span class="film-meta"><i></i>${escapeHTML(film.meta || film.label)}</span><h4>${escapeHTML(film.title || film.label)}</h4><p>${escapeHTML(film.description || "")}</p></span></button>`).join("");
+      if (filmArchive) filmArchive.hidden = CFG.gallery.films.length === 0;
+      filmCards.innerHTML = CFG.gallery.films.map((film) => `<button type="button" class="film-card${film.src ? "" : " is-pending"}" data-film="${escapeHTML(film.id)}"><span class="film-reel${film.poster ? " has-poster" : ""}" aria-hidden="true">${film.poster ? `<img src="${escapeHTML(film.poster)}" alt="" loading="lazy" width="640" height="360">` : ""}<span></span></span><span><span class="film-meta"><i></i>${escapeHTML(film.meta || film.label)}</span><h4>${escapeHTML(film.title || film.label)}</h4>${film.description ? `<p>${escapeHTML(film.description)}</p>` : ""}</span></button>`).join("");
       filmCards.addEventListener("click", (event) => {
         const button = event.target.closest("button[data-film]");
         if (button) openVideo(button.dataset.film);
@@ -719,7 +718,7 @@
     if (!film || !dialog || !player || !placeholder) return;
     $("#videoModalLabel").textContent = film.label;
     $("#videoModalTitle").textContent = film.title || `${film.label}待补充`;
-    $("#videoModalDescription").textContent = film.description || "正式片源尚未提供。";
+    $("#videoModalDescription").textContent = film.description || (film.src ? "" : "敬请期待。");
     player.innerHTML = "";
     if (film.src) {
       placeholder.hidden = true;

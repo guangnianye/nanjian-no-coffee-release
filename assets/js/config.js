@@ -843,52 +843,22 @@ window.NANJIAN_SITE = {
       {
         "id": "trailer",
         "label": "宣传片",
-        "title": "宣传片暂缺",
-        "meta": "暂缺",
-        "description": "官方宣传片尚未发布。",
+        "title": "游戏宣传片",
+        "meta": "待发布",
+        "description": "",
         "type": "file",
         "src": null,
         "poster": null
       },
       {
-        "id": "arrival",
+        "id": "demo",
         "label": "实机演示",
-        "title": "抵达南涧",
-        "meta": "南涧客运站 · 初见吴言",
-        "description": "班车停在山脚下，孟远拖着行李箱走进南涧客运站。",
+        "title": "实机演示",
+        "meta": "56 秒 · 原声",
+        "description": "",
         "type": "file",
-        "src": "assets/video/arrival-station.mp4",
-        "poster": "assets/images/screenshots/arrival-station.webp"
-      },
-      {
-        "id": "xishan",
-        "label": "实机演示",
-        "title": "西山村漫步",
-        "meta": "村道 · 院坝与乡邻",
-        "description": "沿着山坡村道走进西山村，院坝里聚着乡邻，电动车停成一排。",
-        "type": "file",
-        "src": "assets/video/xishan-village.mp4",
-        "poster": "assets/images/screenshots/xishan-village.webp"
-      },
-      {
-        "id": "coffee-house",
-        "label": "实机演示",
-        "title": "老街咖啡馆",
-        "meta": "推门入座 · 午后暖光",
-        "description": "推开老街咖啡馆的门，吧台、木桌和窗边的阳光一起迎面而来。",
-        "type": "file",
-        "src": "assets/video/old-street-coffee.mp4",
-        "poster": "assets/images/screenshots/old-street-coffee.webp"
-      },
-      {
-        "id": "festival",
-        "label": "实机演示",
-        "title": "樱花谷咖啡文化节",
-        "meta": "冬日 · 展棚与游人",
-        "description": "冬樱开满山谷，本地咖啡、奶茶和小吃摊沿广场排开，游人络绎不绝。",
-        "type": "file",
-        "src": "assets/video/sakura-festival.mp4",
-        "poster": "assets/images/screenshots/festival-third.webp"
+        "src": "assets/video/gameplay-demo.mp4",
+        "poster": "assets/images/editorial/cover-main-menu.webp"
       }
     ]
   },

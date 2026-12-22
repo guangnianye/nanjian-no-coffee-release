@@ -22,7 +22,7 @@
 
 本站是无需构建的静态站点：`index.html` + `assets/css/styles.css` + `assets/js/config.js` + `assets/js/app.js`，二维码生成库已本地打包，不依赖外部 CDN。
 
-页面以“南涧县域小报”为视觉线索：开场后依次为「在长」「今天没什么事，出来吗」「人物群像」「两秒钟的南涧」「游戏原声」，随后进入报尾的发行、反馈与分享栏。首页封面与报尾都提供 Windows、macOS 完整安装包的直接下载入口。
+页面以“南涧县域小报”为视觉线索：开场后先进入「宣传片与实机演示」，再依次为「南涧四年」「今天没什么事，出来吗」「人物群像」「两秒钟的南涧」「游戏原声」，随后进入报尾的发行、反馈与分享栏。首页封面与报尾都提供 Windows、macOS 完整安装包的直接下载入口。
 
 ```powershell
 python -m http.server 8080
@@ -65,7 +65,7 @@ python -m http.server 8080
 }
 ```
 
-当前画册已接入「抵达南涧」「西山村漫步」「老街咖啡馆」「樱花谷咖啡文化节」四段实机演示。官方宣传片仍在制作，`trailer.src` 保持 `null`，页面不会显示空宣传片占位；成片发布后填入直链即可播放。
+影像区保持两栏：左侧为官方宣传片，当前暂缺且 `trailer.src` 保持 `null`；右侧为 56 秒完整实机演示，点开后在弹窗内直接播放并保留原声。官方宣传片成片发布后，把文件地址填入 `trailer.src` 即可替换左侧占位。
 
 ### 更新截图与插画
 
@@ -93,7 +93,7 @@ assets/images/props/        6 张透明道具美术
 assets/images/locations/    地图地点配图
 assets/images/editorial/    首页主菜单封面、开场抵达南涧插画
 assets/images/portraits/    六位主要人物原版立绘裁切
-assets/video/               四段 720p 实机演示（本地 MP4，点击弹窗播放）
+assets/video/               56 秒完整实机演示（720p 本地 MP4，点击弹窗播放）
 assets/audio/               两首项目原创配乐（OGG + MP3 兼容）
 assets/vendor/              qrcode-generator 1.4.4（MIT）
 assets/images/og-cover.jpg  社交分享预览图 1200×630

@@ -1557,6 +1557,13 @@ body.opening-lock { overflow: hidden; }
 .film-reel.has-poster::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(7, 16, 12, .08), rgba(7, 16, 12, .34)); }
 .film-reel.has-poster > span { z-index: 2; }
 .film-card:hover .film-reel.has-poster img { transform: scale(1.035); }
+.gallery-section .film-archive { margin-top: 0; margin-bottom: clamp(42px, 5vw, 64px); padding-top: clamp(22px, 3vw, 32px); }
+.gallery-section .film-archive-head { margin-bottom: 18px; }
+.gallery-section .film-archive-head h3 { font-size: clamp(25px, 2.5vw, 34px); }
+.film-section { padding-top: clamp(24px, 3.2vw, 38px); padding-bottom: clamp(54px, 6vw, 82px); color: var(--ink); background: #f2efe5 !important; border-top: 1px solid var(--ink); }
+.film-section .film-archive { margin: 0; padding-top: 0; border-top: 0; }
+.film-section .film-archive-head { margin-bottom: 18px; }
+.film-section .film-archive-head h3 { font-size: clamp(28px, 3vw, 40px); }
 .lightbox-modal.is-plate .lightbox-image-wrap { padding: 30px; background: #f2efe5; }
 .lightbox-modal.is-plate .lightbox-image-wrap img { width: auto; height: 100%; }
 
