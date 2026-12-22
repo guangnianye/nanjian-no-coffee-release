@@ -1564,6 +1564,19 @@ body.opening-lock { overflow: hidden; }
 .film-section .film-archive { margin: 0; padding-top: 0; border-top: 0; }
 .film-section .film-archive-head { margin-bottom: 18px; }
 .film-section .film-archive-head h3 { font-size: clamp(28px, 3vw, 40px); }
+.film-section .film-cards { gap: 22px; }
+.film-section .film-card { position: relative; display: block; aspect-ratio: 16 / 9; padding: 0; overflow: hidden; border: 1px solid var(--line-strong); background: #0b1813; color: var(--paper); }
+.film-section .film-card.is-pending .film-reel { background: radial-gradient(circle at 50% 42%, rgba(215, 183, 122, .18), transparent 27%), repeating-radial-gradient(circle at 50% 50%, transparent 0 24px, rgba(215, 183, 122, .1) 25px 26px), #0a1410; }
+.film-section .film-reel { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; border: 0; }
+.film-section .film-reel::before { width: 78px; height: 78px; }
+.film-section .film-reel > span { width: 58px; height: 58px; z-index: 2; }
+.film-section .film-reel > span::after { margin-left: 3px; border-top-width: 8px; border-bottom-width: 8px; border-left-width: 13px; }
+.film-section .film-reel.has-poster::after { background: linear-gradient(180deg, rgba(5, 12, 9, .02) 34%, rgba(5, 12, 9, .78) 100%); }
+.film-section .film-card.is-pending .film-reel::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(5, 12, 9, .02) 34%, rgba(5, 12, 9, .68) 100%); }
+.film-section .film-card > span:last-child { position: absolute; z-index: 3; left: clamp(18px, 2vw, 28px); right: 20px; bottom: clamp(16px, 2vw, 24px); display: flex; flex-direction: column; align-items: flex-start; padding: 0; color: #fff8e9; text-shadow: 0 2px 12px rgba(0, 0, 0, .45); }
+.film-section .film-meta { color: rgba(255, 248, 233, .78); }
+.film-section .film-meta i { background: var(--gold-soft); }
+.film-section .film-card h4 { margin: 5px 0 0; color: #fff8e9; font-size: clamp(28px, 2.8vw, 42px); line-height: 1.15; }
 .lightbox-modal.is-plate .lightbox-image-wrap { padding: 30px; background: #f2efe5; }
 .lightbox-modal.is-plate .lightbox-image-wrap img { width: auto; height: 100%; }
 

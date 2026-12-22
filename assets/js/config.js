@@ -405,8 +405,111 @@ window.NANJIAN_SITE = {
     }
   ],
   "gallery": {
-    "defaultTab": "screenshots",
+    "defaultTab": "illustrations",
     "tabs": [
+      {
+        "id": "illustrations",
+        "label": "剧情插画",
+        "layout": "mosaic",
+        "items": [
+          {
+            "id": "q12-ride",
+            "src": "assets/images/illustrations/q12-ride.webp",
+            "size": "feature",
+            "title": "骑车回县城",
+            "caption": "几个人骑着电动车沿盘山路回县城，路边是茶山和远处的村舍。",
+            "alt": "几个人骑着电动车沿山间公路前行，远处是茶山、村舍和晚霞"
+          },
+          {
+            "id": "q12-valley",
+            "src": "assets/images/illustrations/q12-valley.webp",
+            "size": "narrow",
+            "title": "山坡上的下午",
+            "caption": "夏天的山坡上，朋友们坐在树荫下，远处是茶垄和层叠的山。",
+            "alt": "四位年轻人坐在草坡树荫下，背对画面望向远处的茶山和群峰"
+          },
+          {
+            "id": "q15-picking",
+            "src": "assets/images/illustrations/q15-picking.webp",
+            "size": "third",
+            "title": "摘下红透的咖啡果",
+            "caption": "孟远提着小篮站在咖啡树旁，枝头已经结满红果。",
+            "alt": "孟远提着竹篮，在咖啡树旁摘看红透的咖啡果"
+          },
+          {
+            "id": "first-set",
+            "src": "assets/images/illustrations/first-set.webp",
+            "size": "third",
+            "title": "第一场演出",
+            "caption": "夜里的咖啡馆，小乐队弹唱起来，暖黄的灯把木墙和吧台都照亮了。",
+            "alt": "夜晚的咖啡馆里，小乐队坐在暖黄灯光下弹唱演出"
+          },
+          {
+            "id": "breakfast-table",
+            "src": "assets/images/illustrations/breakfast-table.webp",
+            "size": "third",
+            "title": "米线铺的早晨",
+            "caption": "清早的小店里，一碗热汤刚端上桌，县城的一天从这里开始。",
+            "alt": "清晨的米线铺里，一位姑娘坐在木桌旁，一位青年提着茶壶走来"
+          },
+          {
+            "id": "q15-gathering",
+            "src": "assets/images/illustrations/q15-gathering.webp",
+            "size": "half",
+            "title": "西山村院坝开席",
+            "caption": "西山村院坝开席。乡亲们围桌坐下，天色渐暗，灯串亮起来，土灶冒着热气。",
+            "alt": "傍晚的西山村院坝里摆开多桌宴席，乡亲们端菜、入座、交谈"
+          },
+          {
+            "id": "q15-fireside",
+            "src": "assets/images/illustrations/q15-fireside.webp",
+            "size": "half",
+            "title": "火堆边",
+            "caption": "入夜后，几个人围着火堆坐下来，慢慢说话。",
+            "alt": "夜晚的院坝里，几个人围坐在柴火旁说话，火星从火堆里升起"
+          },
+          {
+            "id": "q12-dusk",
+            "src": "assets/images/illustrations/q12-dusk.webp",
+            "size": "third",
+            "title": "傍晚的村路",
+            "caption": "夕阳把山坡照成金色，几个人说说笑笑，沿着村路往回走。",
+            "alt": "夕阳下的山间草坡上，几位年轻人背着包说笑同行"
+          },
+          {
+            "id": "q12-photos",
+            "src": "assets/images/illustrations/q12-photos.webp",
+            "size": "third",
+            "title": "一起看旧照片",
+            "caption": "四个年轻人挤在木栏边看照片，笑成一团。",
+            "alt": "四个年轻人聚在木栏边，一起低头看手里的照片"
+          },
+          {
+            "id": "noodle-shop",
+            "src": "assets/images/illustrations/noodle-shop-table.webp",
+            "size": "third",
+            "title": "小店里的一桌热面",
+            "caption": "小店里拼起一张桌，几碗热面、几碟小菜，边吃边聊。",
+            "alt": "小城的米线铺里，四个人围坐木桌吃面聊天"
+          },
+          {
+            "id": "q15-feast",
+            "src": "assets/images/illustrations/q15-feast.webp",
+            "size": "half",
+            "title": "丰收长桌宴",
+            "caption": "院坝的长桌旁，大家举筷、添汤、说着这一年的事。",
+            "alt": "西山村院坝的圆桌旁，乡亲们笑着夹菜、添汤、闲话家常"
+          },
+          {
+            "id": "q15-clapping",
+            "src": "assets/images/illustrations/q15-clapping.webp",
+            "size": "half",
+            "title": "场边拍手",
+            "caption": "火堆边跳起打歌，孟远留在场边，跟着节拍拍手。",
+            "alt": "夜晚的院坝里，乡亲们围着火堆打歌，孟远坐在场边拍手"
+          }
+        ]
+      },
       {
         "id": "screenshots",
         "label": "实机截图",
@@ -577,109 +680,6 @@ window.NANJIAN_SITE = {
         ]
       },
       {
-        "id": "illustrations",
-        "label": "剧情插画",
-        "layout": "mosaic",
-        "items": [
-          {
-            "id": "q12-ride",
-            "src": "assets/images/illustrations/q12-ride.webp",
-            "size": "feature",
-            "title": "骑车回县城",
-            "caption": "几个人骑着电动车沿盘山路回县城，路边是茶山和远处的村舍。",
-            "alt": "几个人骑着电动车沿山间公路前行，远处是茶山、村舍和晚霞"
-          },
-          {
-            "id": "q12-valley",
-            "src": "assets/images/illustrations/q12-valley.webp",
-            "size": "narrow",
-            "title": "山坡上的下午",
-            "caption": "夏天的山坡上，朋友们坐在树荫下，远处是茶垄和层叠的山。",
-            "alt": "四位年轻人坐在草坡树荫下，背对画面望向远处的茶山和群峰"
-          },
-          {
-            "id": "q15-picking",
-            "src": "assets/images/illustrations/q15-picking.webp",
-            "size": "third",
-            "title": "摘下红透的咖啡果",
-            "caption": "孟远提着小篮站在咖啡树旁，枝头已经结满红果。",
-            "alt": "孟远提着竹篮，在咖啡树旁摘看红透的咖啡果"
-          },
-          {
-            "id": "first-set",
-            "src": "assets/images/illustrations/first-set.webp",
-            "size": "third",
-            "title": "第一场演出",
-            "caption": "夜里的咖啡馆，小乐队弹唱起来，暖黄的灯把木墙和吧台都照亮了。",
-            "alt": "夜晚的咖啡馆里，小乐队坐在暖黄灯光下弹唱演出"
-          },
-          {
-            "id": "breakfast-table",
-            "src": "assets/images/illustrations/breakfast-table.webp",
-            "size": "third",
-            "title": "米线铺的早晨",
-            "caption": "清早的小店里，一碗热汤刚端上桌，县城的一天从这里开始。",
-            "alt": "清晨的米线铺里，一位姑娘坐在木桌旁，一位青年提着茶壶走来"
-          },
-          {
-            "id": "q15-gathering",
-            "src": "assets/images/illustrations/q15-gathering.webp",
-            "size": "half",
-            "title": "西山村院坝开席",
-            "caption": "西山村院坝开席。乡亲们围桌坐下，天色渐暗，灯串亮起来，土灶冒着热气。",
-            "alt": "傍晚的西山村院坝里摆开多桌宴席，乡亲们端菜、入座、交谈"
-          },
-          {
-            "id": "q15-fireside",
-            "src": "assets/images/illustrations/q15-fireside.webp",
-            "size": "half",
-            "title": "火堆边",
-            "caption": "入夜后，几个人围着火堆坐下来，慢慢说话。",
-            "alt": "夜晚的院坝里，几个人围坐在柴火旁说话，火星从火堆里升起"
-          },
-          {
-            "id": "q12-dusk",
-            "src": "assets/images/illustrations/q12-dusk.webp",
-            "size": "third",
-            "title": "傍晚的村路",
-            "caption": "夕阳把山坡照成金色，几个人说说笑笑，沿着村路往回走。",
-            "alt": "夕阳下的山间草坡上，几位年轻人背着包说笑同行"
-          },
-          {
-            "id": "q12-photos",
-            "src": "assets/images/illustrations/q12-photos.webp",
-            "size": "third",
-            "title": "一起看旧照片",
-            "caption": "四个年轻人挤在木栏边看照片，笑成一团。",
-            "alt": "四个年轻人聚在木栏边，一起低头看手里的照片"
-          },
-          {
-            "id": "noodle-shop",
-            "src": "assets/images/illustrations/noodle-shop-table.webp",
-            "size": "third",
-            "title": "小店里的一桌热面",
-            "caption": "小店里拼起一张桌，几碗热面、几碟小菜，边吃边聊。",
-            "alt": "小城的米线铺里，四个人围坐木桌吃面聊天"
-          },
-          {
-            "id": "q15-feast",
-            "src": "assets/images/illustrations/q15-feast.webp",
-            "size": "half",
-            "title": "丰收长桌宴",
-            "caption": "院坝的长桌旁，大家举筷、添汤、说着这一年的事。",
-            "alt": "西山村院坝的圆桌旁，乡亲们笑着夹菜、添汤、闲话家常"
-          },
-          {
-            "id": "q15-clapping",
-            "src": "assets/images/illustrations/q15-clapping.webp",
-            "size": "half",
-            "title": "场边拍手",
-            "caption": "火堆边跳起打歌，孟远留在场边，跟着节拍拍手。",
-            "alt": "夜晚的院坝里，乡亲们围着火堆打歌，孟远坐在场边拍手"
-          }
-        ]
-      },
-      {
         "id": "scenes",
         "label": "场景美术",
         "layout": "sheet",
@@ -843,7 +843,7 @@ window.NANJIAN_SITE = {
       {
         "id": "trailer",
         "label": "宣传片",
-        "title": "游戏宣传片",
+        "title": "宣传片",
         "meta": "待发布",
         "description": "",
         "type": "file",

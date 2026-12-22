@@ -210,7 +210,7 @@
     enter.addEventListener("click", () => {
       document.body.classList.remove("opening-lock", "opening-cover");
       if (header) header.classList.remove("is-opening");
-      $("#story").scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
+      ($("#films") || $("#story")).scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
     });
     startTyping();
   }
