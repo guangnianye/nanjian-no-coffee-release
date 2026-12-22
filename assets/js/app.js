@@ -693,7 +693,10 @@
 
     const filmCards = $("#filmCards");
     if (filmCards) {
-      filmCards.innerHTML = CFG.gallery.films.map((film) => `<button type="button" class="film-card" data-film="${escapeHTML(film.id)}"><span class="film-reel" aria-hidden="true"><span></span></span><span><span class="film-meta"><i></i>${escapeHTML(film.meta || film.label)}</span><h4>${escapeHTML(film.title || film.label)}</h4><p>${escapeHTML(film.description || "")}</p></span></button>`).join("");
+      const playableFilms = CFG.gallery.films.filter((film) => film.src);
+      const filmArchive = $("#filmArchive");
+      if (filmArchive) filmArchive.hidden = playableFilms.length === 0;
+      filmCards.innerHTML = playableFilms.map((film) => `<button type="button" class="film-card" data-film="${escapeHTML(film.id)}"><span class="film-reel${film.poster ? " has-poster" : ""}" aria-hidden="true">${film.poster ? `<img src="${escapeHTML(film.poster)}" alt="" loading="lazy" width="640" height="360">` : ""}<span></span></span><span><span class="film-meta"><i></i>${escapeHTML(film.meta || film.label)}</span><h4>${escapeHTML(film.title || film.label)}</h4><p>${escapeHTML(film.description || "")}</p></span></button>`).join("");
       filmCards.addEventListener("click", (event) => {
         const button = event.target.closest("button[data-film]");
         if (button) openVideo(button.dataset.film);

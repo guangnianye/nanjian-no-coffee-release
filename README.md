@@ -65,7 +65,7 @@ python -m http.server 8080
 }
 ```
 
-当前画册只展示已完成的图片内容；未填写 `src` 的视频条目不会出现在页面中。
+当前画册已接入「抵达南涧」「西山村漫步」「老街咖啡馆」「樱花谷咖啡文化节」四段实机演示。官方宣传片仍在制作，`trailer.src` 保持 `null`，页面不会显示空宣传片占位；成片发布后填入直链即可播放。
 
 ### 更新截图与插画
 
@@ -93,6 +93,7 @@ assets/images/props/        6 张透明道具美术
 assets/images/locations/    地图地点配图
 assets/images/editorial/    首页主菜单封面、开场抵达南涧插画
 assets/images/portraits/    六位主要人物原版立绘裁切
+assets/video/               四段 720p 实机演示（本地 MP4，点击弹窗播放）
 assets/audio/               两首项目原创配乐（OGG + MP3 兼容）
 assets/vendor/              qrcode-generator 1.4.4（MIT）
 assets/images/og-cover.jpg  社交分享预览图 1200×630

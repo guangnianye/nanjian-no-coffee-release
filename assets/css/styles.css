@@ -1552,6 +1552,11 @@ body.opening-lock { overflow: hidden; }
 .gallery-contact.is-sheet .contact-copy strong { font-size: clamp(18px, 1.45vw, 22px); }
 .gallery-contact.is-sheet .contact-copy > span:last-child { font-size: 12px; line-height: 1.72; }
 .zoom-badge { background: rgba(21, 21, 21, .78); color: #f7f3e8; }
+.film-reel.has-poster::before { display: none; }
+.film-reel.has-poster img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(.84) contrast(1.03); transition: transform .45s var(--ease); }
+.film-reel.has-poster::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(7, 16, 12, .08), rgba(7, 16, 12, .34)); }
+.film-reel.has-poster > span { z-index: 2; }
+.film-card:hover .film-reel.has-poster img { transform: scale(1.035); }
 .lightbox-modal.is-plate .lightbox-image-wrap { padding: 30px; background: #f2efe5; }
 .lightbox-modal.is-plate .lightbox-image-wrap img { width: auto; height: 100%; }
 
