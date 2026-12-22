@@ -115,7 +115,12 @@
 
     function updateOnScroll() {
       const y = window.scrollY || window.pageYOffset;
-      if (header) header.classList.toggle("is-scrolled", y > 26);
+      const opening = $("#home");
+      const openingEnd = opening ? opening.offsetTop + opening.offsetHeight - 120 : 0;
+      if (header) {
+        header.classList.toggle("is-scrolled", y > Math.max(26, openingEnd));
+        if (!document.body.classList.contains("opening-lock")) header.classList.toggle("is-opening", y < openingEnd);
+      }
       const line = y + window.innerHeight * 0.36;
       let currentId = "";
       tracked.forEach((section) => {
@@ -148,6 +153,66 @@
       }, { threshold: 0.08, rootMargin: "0px 0px -5% 0px" });
       revealItems.forEach((item) => revealObserver.observe(item));
     }
+  }
+
+  /* =====================================================
+     游戏开场：黑底逐字序章 → 原版苗床标题页
+     ===================================================== */
+  function initOpening() {
+    const opening = $("#home");
+    const prologue = $("#openingPrologue");
+    const typeEl = $("#openingType");
+    const next = $("#openingNext");
+    const cover = $("#openingCover");
+    const enter = $("#openingEnter");
+    const header = $("#siteHeader");
+    if (!opening || !prologue || !typeEl || !next || !cover || !enter) return;
+
+    const fullText = "中国 · 大理 · 南涧\n\n这里有跳菜，有无量山。\n有大片大片的冬樱花。\n有成片成片的茶田。\n\n现在，\n有一群人想在这里种点咖啡。";
+    let index = 0;
+    let complete = false;
+    let timer = null;
+
+    document.body.classList.add("opening-lock");
+    if (header) header.classList.add("is-opening");
+
+    function finishTyping() {
+      window.clearInterval(timer);
+      typeEl.textContent = fullText;
+      complete = true;
+      next.classList.add("is-ready");
+    }
+
+    function startTyping() {
+      if (prefersReducedMotion) { finishTyping(); return; }
+      typeEl.textContent = "";
+      timer = window.setInterval(() => {
+        index += 1;
+        typeEl.textContent = fullText.slice(0, index);
+        if (index >= fullText.length) finishTyping();
+      }, 46);
+    }
+
+    function showCover() {
+      prologue.hidden = true;
+      cover.hidden = false;
+      document.body.classList.add("opening-cover");
+      enter.focus({ preventScroll: true });
+    }
+
+    function advance() {
+      if (!complete) { finishTyping(); return; }
+      showCover();
+    }
+
+    // 整屏都可继续：点文字、黑底或右下角提示都会触发；按钮自身的点击不重复冒泡。
+    prologue.addEventListener("click", advance);
+    enter.addEventListener("click", () => {
+      document.body.classList.remove("opening-lock", "opening-cover");
+      if (header) header.classList.remove("is-opening");
+      $("#story").scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
+    });
+    startTyping();
   }
 
   /* =====================================================
@@ -341,7 +406,7 @@
     }).join("")}</div>`;
 
     const image = $("#locationImage");
-    const imageCaption = $("#locationImageCaption");
+    const imageWrap = image ? image.closest(".location-image-wrap") : null;
     const number = $("#locationNumber");
     const district = $("#locationDistrict");
     const name = $("#locationName");
@@ -352,9 +417,9 @@
     let currentId = null;
 
     function applyLocation(loc) {
+      if (imageWrap) imageWrap.hidden = false;
       image.src = loc.image;
       image.alt = loc.imageAlt;
-      imageCaption.textContent = loc.imageCaption;
       number.textContent = loc.number;
       district.textContent = loc.district;
       name.textContent = loc.name;
@@ -554,6 +619,7 @@
       lightboxCaption.textContent = item.caption;
       lightboxKind.textContent = tab.label;
       lightboxCounter.textContent = `${pad(state.galleryIndex + 1)} / ${pad(tab.items.length)}`;
+      lightbox.classList.toggle("is-plate", Boolean(item.plate));
     }
 
     function showGalleryItem(nextIndex) {
@@ -582,6 +648,8 @@
         button.setAttribute("aria-selected", active ? "true" : "false");
       });
       const pending = !tab.items.length;
+      sheetEl.classList.toggle("is-sheet", tab.layout === "sheet");
+      sheetEl.dataset.layout = tab.layout || "mosaic";
       sheetEl.hidden = pending;
       if (empty) empty.hidden = !pending;
       if (pending) {
@@ -593,7 +661,11 @@
         return;
       }
       sheetEl.setAttribute("aria-label", `${tab.label}样片墙，共 ${tab.items.length} 幅`);
-      sheetEl.innerHTML = tab.items.map((item, i) => `<button type="button" class="contact-shot" data-gallery-index="${i}" aria-label="放大查看：${escapeHTML(item.title)}"><span class="contact-image"><img src="${escapeHTML(item.src)}" alt="${escapeHTML(item.alt)}" loading="lazy" width="1400" height="788"><span class="zoom-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.3 15.3 5 5M8 10.5h5M10.5 8v5"></path></svg>放大</span></span><span class="contact-copy"><span class="contact-index">${pad(i + 1)} / ${pad(tab.items.length)}</span><strong>${escapeHTML(item.title)}</strong><span>${escapeHTML(item.caption)}</span></span></button>`).join("");
+      sheetEl.innerHTML = tab.items.map((item, i) => {
+        const sizeClass = item.size ? ` size-${escapeHTML(item.size)}` : "";
+        const plateClass = item.plate ? " is-plate" : "";
+        return `<button type="button" class="contact-shot${sizeClass}${plateClass}" data-gallery-index="${i}" aria-label="放大查看：${escapeHTML(item.title)}"><span class="contact-image"><img src="${escapeHTML(item.src)}" alt="${escapeHTML(item.alt)}" loading="lazy" width="1600" height="900"><span class="zoom-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.3 15.3 5 5M8 10.5h5M10.5 8v5"></path></svg>放大</span></span><span class="contact-copy"><span class="contact-index">${pad(i + 1)} / ${pad(tab.items.length)}</span><strong>${escapeHTML(item.title)}</strong><span>${escapeHTML(item.caption)}</span></span></button>`;
+      }).join("");
       state.galleryIndex = 0;
     }
 
@@ -696,9 +768,7 @@
 
     const tracks = CFG.music.tracks;
     const el = {
-      title: $("#nowTitle"), subtitle: $("#nowSubtitle"), description: $("#nowDescription"),
-      index: $("#trackIndex"), current: $("#timeCurrent"), duration: $("#timeDuration"),
-      progress: $("#audioProgress"), play: $("#playToggle"), prev: $("#prevTrack"), next: $("#nextTrack"),
+      nowTitle: $("#nowTitle"), play: $("#playToggle"), playLabel: $("#playLabel"),
       mute: $("#muteToggle"), muteLabel: $("#muteLabel"), volume: $("#volumeRange"), list: $("#trackList"),
       dockTitle: $("#dockTitle"), dockPlay: $("#dockPlay"), dockClose: $("#dockClose"), navLabel: $("#audioNavLabel")
     };
@@ -720,33 +790,29 @@
       audioTrigger.classList.toggle("is-playing", playing);
       audioTrigger.setAttribute("aria-pressed", playing ? "true" : "false");
       el.navLabel.textContent = playing ? "原声中" : "原声";
+      el.play.setAttribute("aria-label", playing ? "暂停当前曲目" : "播放当前曲目");
+      if (el.playLabel) el.playLabel.textContent = playing ? "暂停" : "播放";
       el.mute.setAttribute("aria-pressed", state.audioMuted ? "true" : "false");
       el.mute.setAttribute("aria-label", state.audioMuted ? "取消静音" : "静音");
       el.muteLabel.textContent = state.audioMuted ? "已静音" : "有声";
-      el.play.setAttribute("aria-label", playing ? "暂停当前曲目" : "播放当前曲目");
       el.dockPlay.setAttribute("aria-label", playing ? "暂停当前曲目" : "播放当前曲目");
-    }
-
-    function renderTrackList() {
-      el.list.innerHTML = tracks.map((item, i) => `<button type="button" data-track="${i}" class="${i === state.audioTrack ? "is-active" : ""}" aria-label="播放 ${escapeHTML(item.title)}"><span>${pad(i + 1)}</span><span><strong>${escapeHTML(item.title)}</strong><small>${escapeHTML(item.subtitle)}</small></span><em>${formatTime(item.duration)}</em></button>`).join("");
+      $$("button[data-track]", el.list).forEach((button, i) => {
+        const active = i === state.audioTrack;
+        button.classList.toggle("is-active", active);
+        const action = $(".track-action", button);
+        if (action) action.textContent = active ? (playing ? "播放中" : "已选") : "选择";
+      });
     }
 
     function setTrackUI() {
       const item = track();
-      el.title.textContent = item.title;
-      el.subtitle.textContent = item.subtitle;
-      el.description.textContent = item.description;
-      el.index.textContent = `${pad(state.audioTrack + 1)} / ${pad(tracks.length)}`;
-      el.current.textContent = "00:00";
-      el.duration.textContent = formatTime(item.duration);
-      el.progress.value = "0";
-      el.dockTitle.textContent = item.title;
-      $$("button[data-track]", el.list).forEach((button, i) => button.classList.toggle("is-active", i === state.audioTrack));
+      if (el.nowTitle) el.nowTitle.textContent = item.title;
+      if (el.dockTitle) el.dockTitle.textContent = item.title;
+      updateAudioUI();
     }
 
     function loadTrack(index, autoplay) {
       state.audioTrack = mod(index, tracks.length);
-      state.audioFailed = false;
       const item = track();
       audio.pause();
       audio.innerHTML = "";
@@ -762,7 +828,6 @@
       audio.muted = state.audioMuted;
       audio.volume = state.audioVolume;
       setTrackUI();
-      updateAudioUI();
       if (autoplay) playAudio();
     }
 
@@ -774,29 +839,14 @@
         audio.muted = false;
         const promise = audio.play();
         if (promise && typeof promise.catch === "function") {
-          promise.catch(() => {
-            state.audioFailed = true;
-            updateAudioUI();
-            showToast("当前浏览器未能开始播放原声，请再点一次播放。");
-          });
+          promise.catch(() => showToast("当前浏览器未能开始播放，请再点一次播放。"));
         }
       }
       updateAudioUI();
     }
 
-    function pauseAudio() {
-      audio.pause();
-      updateAudioUI();
-    }
-
-    function togglePlayback() {
-      if (isPlaying()) pauseAudio(); else playAudio();
-    }
-
-    function switchTrack(step) {
-      const shouldPlay = isPlaying();
-      loadTrack(state.audioTrack + step, shouldPlay);
-    }
+    function pauseAudio() { audio.pause(); updateAudioUI(); }
+    function togglePlayback() { if (isPlaying()) pauseAudio(); else playAudio(); }
 
     audioTrigger.addEventListener("click", () => {
       dock.hidden = false;
@@ -805,17 +855,11 @@
     });
     el.play.addEventListener("click", togglePlayback);
     el.dockPlay.addEventListener("click", togglePlayback);
-    el.prev.addEventListener("click", () => switchTrack(-1));
-    el.next.addEventListener("click", () => switchTrack(1));
     el.list.addEventListener("click", (event) => {
       const button = event.target.closest("button[data-track]");
       if (!button) return;
       const index = Number(button.dataset.track);
-      if (index === state.audioTrack) {
-        if (isPlaying()) pauseAudio(); else playAudio();
-      } else {
-        loadTrack(index, true);
-      }
+      if (index === state.audioTrack) togglePlayback(); else loadTrack(index, true);
     });
     el.mute.addEventListener("click", () => {
       state.audioMuted = !state.audioMuted;
@@ -825,40 +869,18 @@
     el.volume.addEventListener("input", () => {
       state.audioVolume = clamp(Number(el.volume.value) / 100, 0, 1);
       audio.volume = state.audioVolume;
-      if (state.audioVolume > 0 && audio.muted) {
-        state.audioMuted = false;
-        audio.muted = false;
-      }
+      if (state.audioVolume > 0 && audio.muted) { state.audioMuted = false; audio.muted = false; }
       updateAudioUI();
-    });
-    el.progress.addEventListener("input", () => {
-      const duration = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : track().duration;
-      if (duration > 0) audio.currentTime = (Number(el.progress.value) / 1000) * duration;
     });
     el.dockClose.addEventListener("click", () => {
       dock.hidden = true;
       audioTrigger.setAttribute("aria-expanded", "false");
     });
-
     audio.addEventListener("play", updateAudioUI);
     audio.addEventListener("pause", updateAudioUI);
-    audio.addEventListener("loadedmetadata", () => {
-      if (Number.isFinite(audio.duration) && audio.duration > 0) el.duration.textContent = formatTime(audio.duration);
-      updateAudioUI();
-    });
-    audio.addEventListener("timeupdate", () => {
-      const fallback = track().duration;
-      const duration = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : fallback;
-      if (duration > 0) el.progress.value = String(Math.round(audio.currentTime / duration * 1000));
-      el.current.textContent = formatTime(audio.currentTime);
-    });
-    audio.addEventListener("error", () => {
-      state.audioFailed = true;
-      updateAudioUI();
-      showToast("原声音频加载失败，请检查网络后重试。");
-    });
+    audio.addEventListener("error", () => showToast("音频加载失败，请检查网络后重试。"));
 
-    renderTrackList();
+    el.list.innerHTML = tracks.map((item, i) => `<button type="button" data-track="${i}" aria-label="播放：${escapeHTML(item.title)}"><span class="track-number">${pad(i + 1)}</span><span class="track-copy"><strong>${escapeHTML(item.title)}</strong><small>${escapeHTML(item.subtitle)}</small></span><i class="track-action">选择</i></button>`).join("");
     loadTrack(state.audioTrack, false);
   }
 
@@ -1166,6 +1188,7 @@
   }
 
   function init() {
+    initOpening();
     initBasics();
     initMobileMenu();
     initDialogs();

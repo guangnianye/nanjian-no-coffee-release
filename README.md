@@ -22,7 +22,7 @@
 
 本站是无需构建的静态站点：`index.html` + `assets/css/styles.css` + `assets/js/config.js` + `assets/js/app.js`，二维码生成库已本地打包，不依赖外部 CDN。
 
-页面按“南涧县域小报／副刊”编排：正文从报头开始，依次为「在长」「今天没什么事，出来吗」「人物群像」「两秒钟的南涧」「游戏原声」，随后进入报尾的发行、反馈与分享栏。下载入口位于报头和报尾，不再另设长篇下载或指南区块。
+页面以“南涧县域小报”为视觉线索：开场后依次为「在长」「今天没什么事，出来吗」「人物群像」「两秒钟的南涧」「游戏原声」，随后进入报尾的发行、反馈与分享栏。首页封面与报尾都提供 Windows、macOS 完整安装包的直接下载入口。
 
 ```powershell
 python -m http.server 8080
@@ -39,10 +39,10 @@ python -m http.server 8080
 | 新版本号、发布日期、大小、SHA-256、完整包下载地址、更新日志 | `downloads` |
 | 备用网盘地址 | `downloads.backup.url`；未启用时保持 `null` |
 | 分卷下载（仅在大文件确需分卷时） | 对应平台的 `parts`，每项写 `label`、`fileName`、`url`、`sizeBytes`、`sha256` |
-| 正式实机截图 | `gallery.tabs` 中 `id: "screenshots"` 的 `items` |
-| 剧情插画、场景美术 | `gallery.tabs` 中 `illustrations`、`scenes` 的 `items` |
+| 实机截图 | `gallery.tabs` 中 `id: "screenshots"` 的 `items`；`size` 控制拼贴占比 |
+| 剧情插画、场景美术 | `gallery.tabs` 中 `illustrations`、`scenes` 的 `items`；`scenes` 使用四列图谱，`plate: true` 用于透明建筑与道具图 |
 | 宣传片、实机演示 | `gallery.films`；文件直链填 `src` 并设 `type: "file"`，嵌入页设 `type: "iframe"`，可选 `poster` |
-| 游戏应用图标 | `brand.gameIcon.src` 与 `alt`，同时替换 `assets/images/brand/favicon.svg` |
+| 游戏应用图标 | `brand.gameIcon.src` 与 `alt`，同时替换 `assets/images/brand/game-icon.png` |
 | 制作团队、反馈入口、分享文案 | `team`、`feedback`、`share` |
 
 ### 发布新安装包
@@ -65,17 +65,17 @@ python -m http.server 8080
 }
 ```
 
-未填写 `src` 时，页面始终保持明确的“片源待补充”状态，不播放伪造内容。
+当前画册只展示已完成的图片内容；未填写 `src` 的视频条目不会出现在页面中。
 
 ### 更新截图与插画
 
-原图先压缩为 WebP（插画建议最长边 1400–1600 px，质量 80–86），放入 `assets/images/editorial/`，再在 `config.js` 对应分类追加对象：
+原图先压缩为 WebP（建议最长边 1400–1600 px，质量 80–86），再按用途放入 `assets/images/screenshots/`、`illustrations/`、`scenes/`、`buildings/`、`props/` 或 `locations/`，并在 `config.js` 对应分类追加对象：
 
 ```js
-{ id: "shot-01", src: "assets/images/editorial/shot-01.webp", title: "画面标题", caption: "准确说明画面内容与出处", alt: "无障碍描述" }
+{ id: "shot-01", src: "assets/images/screenshots/shot-01.webp", title: "画面标题", caption: "面向玩家的一句话说明", alt: "无障碍描述" }
 ```
 
-素材说明必须来自对应版本的素材清单、剧本或实际运行画面，不按文件名猜测场景含义。
+画册标题与说明保持玩家视角，不写素材来源、制作状态或内部备注。
 
 ## 目录
 
@@ -84,8 +84,14 @@ index.html                  页面语义结构
 assets/css/styles.css       全部样式与响应式
 assets/js/config.js         集中配置（版本、下载、画廊、视频、原声、人物等）
 assets/js/app.js            交互逻辑
-assets/images/brand/        标题 Logo、临时站点 favicon
-assets/images/editorial/    已筛选并压缩的原版插画、场景图
+assets/images/brand/        标题 Logo、咖啡枝应用图标
+assets/images/screenshots/  18 张最新版实机画面
+assets/images/illustrations/ 12 张剧情插画
+assets/images/scenes/       8 张环境场景美术
+assets/images/buildings/    6 张透明建筑美术
+assets/images/props/        6 张透明道具美术
+assets/images/locations/    地图地点配图
+assets/images/editorial/    首页主菜单封面
 assets/images/portraits/    六位主要人物原版立绘裁切
 assets/audio/               两首项目原创配乐（OGG + MP3 兼容）
 assets/vendor/              qrcode-generator 1.4.4（MIT）

@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="南涧没有咖啡网站标记">
-  <rect width="64" height="64" rx="9" fill="#17362c"/>
-  <path d="M0 43 19 24l9 10 10-15 26 24v21H0Z" fill="#f1ead8"/>
-  <path d="m0 52 21-15 10 8 13-12 20 12v19H0Z" fill="#214b3b"/>
-  <circle cx="46" cy="17" r="7" fill="#dfa241"/>
-  <path d="M21 49V33m0 6c-5 0-7-4-7-8 5 0 7 3 7 8Zm0-7c4 0 7-3 7-7-5 0-7 3-7 7Z" fill="none" stroke="#ad4b2a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
