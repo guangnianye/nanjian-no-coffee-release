@@ -22,6 +22,8 @@
 
 本站是无需构建的静态站点：`index.html` + `assets/css/styles.css` + `assets/js/config.js` + `assets/js/app.js`，二维码生成库已本地打包，不依赖外部 CDN。
 
+页面按“南涧县域小报／副刊”编排：正文从报头开始，依次为「在长」「今天没什么事，出来吗」「人物群像」「两秒钟的南涧」「游戏原声」，随后进入报尾的发行、反馈与分享栏。下载入口位于报头和报尾，不再另设长篇下载或指南区块。
+
 ```powershell
 python -m http.server 8080
 ```

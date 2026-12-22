@@ -876,6 +876,31 @@
     const steps = $("#platformSteps");
     const changelog = $("#changelogList");
     const splitParts = $("#splitParts");
+    // 正文只到原声，下载入口位于首屏与报尾；这两处也由 downloads 配置驱动。
+    $$("[data-os-link]").forEach((link) => {
+      const platform = data.platforms[link.dataset.osLink];
+      if (!platform) return;
+      const ready = Boolean(platform.url && platform.status !== "packaging");
+      link.href = ready ? platform.url : "#colophon";
+      if (ready && platform.fileName) link.setAttribute("download", platform.fileName); else link.removeAttribute("download");
+    });
+    $$("[data-colophon-download]").forEach((link) => {
+      const platform = data.platforms[link.dataset.colophonDownload];
+      if (!platform) return;
+      const ready = Boolean(platform.url && platform.status !== "packaging");
+      if (ready) {
+        link.href = platform.url;
+        if (platform.fileName) link.setAttribute("download", platform.fileName);
+        const detail = $("[data-download-detail]", link);
+        if (detail && platform.sizeBytes) detail.textContent = `${Number(platform.sizeBytes).toLocaleString("en-US")} 字节　·　约 ${formatBytes(platform.sizeBytes)}`;
+      }
+    });
+    const heroWin = data.platforms.windows;
+    const heroMac = data.platforms.macos;
+    if (heroWin && $("#heroWindowsNote")) $("#heroWindowsNote").textContent = heroWin.url && heroWin.status !== "packaging" ? `${formatBytes(heroWin.sizeBytes) || "可直接下载"} · v${heroWin.version}` : (heroWin.statusLabel || "准备中");
+    if (heroMac && $("#heroMacNote")) $("#heroMacNote").textContent = heroMac.url && heroMac.status !== "packaging" ? `Universal · ${formatBytes(heroMac.sizeBytes) || "可直接下载"}` : `Universal · ${heroMac.statusLabel || "准备中"}`;
+    const meta = $("#heroReleaseMeta");
+    if (meta) meta.textContent = `v${data.version} · ${data.releaseName} · ${data.statusLabel}`;
     if (!osTabs || !primary || !facts) return;
 
     if (releaseLink && data.releasesPage) releaseLink.href = data.releasesPage;

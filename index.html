@@ -64,9 +64,7 @@
         <a href="#people">人物</a>
         <a href="#gallery">画册</a>
         <a href="#music">原声</a>
-        <a href="#download">下载</a>
-        <a href="#guide">指南</a>
-        <a href="#origin">缘起</a>
+        <a href="#colophon">报尾</a>
       </nav>
 
       <div class="nav-actions">
@@ -91,12 +89,9 @@
       <a href="#people"><span>03</span>人物群像</a>
       <a href="#gallery"><span>04</span>游戏画册</a>
       <a href="#music"><span>05</span>游戏原声</a>
-      <a href="#download"><span>06</span>游戏下载</a>
-      <a href="#guide"><span>07</span>试玩指南</a>
-      <a href="#origin"><span>08</span>创作缘起</a>
       <div class="mobile-menu-actions">
         <button type="button" data-share-open>分享官网</button>
-        <a href="#team">团队与反馈</a>
+        <a href="#colophon">发行与反馈</a>
       </div>
     </nav>
   </header>
@@ -117,11 +112,11 @@
             <p class="hero-intro" id="heroIntro">你叫孟远，大学刚毕业。四年时间，陪这座云南小城等一杯自己种的咖啡。</p>
 
             <div class="hero-actions" aria-label="主要入口">
-              <a class="btn btn-primary hero-download" href="#download" data-os-link="windows">
+              <a class="btn btn-primary hero-download" href="https://github.com/guangnianye/nanjian-no-coffee-release/releases/download/v0.1.0/NanjianNoCoffee-0.1.0-Windows-x64-Setup.exe" download="NanjianNoCoffee-0.1.0-Windows-x64-Setup.exe" data-os-link="windows">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"></path></svg>
                 <span><strong>Windows 下载</strong><small id="heroWindowsNote">约 1.82 GiB</small></span>
               </a>
-              <a class="btn btn-hero-soft hero-download" href="#download" data-os-link="macos">
+              <a class="btn btn-hero-soft hero-download" href="https://github.com/guangnianye/nanjian-no-coffee-release/releases/download/v0.1.0/NanjianNoCoffee-0.1.0-macOS-universal.zip" download="NanjianNoCoffee-0.1.0-macOS-universal.zip" data-os-link="macos">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="1.5"></rect><path d="M8 20h8M12 17v3"></path></svg>
                 <span><strong>macOS 下载</strong><small id="heroMacNote">Universal · 约 1.87 GiB</small></span>
               </a>
@@ -230,9 +225,9 @@
       </div>
     </section>
 
-    <section class="section map-section tone-forest" id="county" aria-labelledby="countyTitle">
+    <section class="section map-section tone-sand" id="county" aria-labelledby="countyTitle">
       <div class="section-wrap">
-        <header class="section-head section-head-light reveal">
+        <header class="section-head reveal">
           <div class="section-marker"><span>贰</span><p>县城探索</p><i></i></div>
           <div class="section-title-row">
             <h2 id="countyTitle">今天没什么事，<br><em>出来吗</em></h2>
@@ -295,9 +290,9 @@
       </div>
     </section>
 
-    <section class="section gallery-section tone-ink" id="gallery" aria-labelledby="galleryTitle">
+    <section class="section gallery-section tone-paper" id="gallery" aria-labelledby="galleryTitle">
       <div class="section-wrap">
-        <header class="section-head section-head-light reveal">
+        <header class="section-head reveal">
           <div class="section-marker"><span>肆</span><p>游戏画册</p><i></i></div>
           <div class="section-title-row">
             <h2 id="galleryTitle">两秒钟的南涧，<br><em>镜头再往左挪一点。</em></h2>
@@ -357,139 +352,26 @@
       </div>
     </section>
 
-    <section class="section download-section tone-espresso" id="download" aria-labelledby="downloadTitle">
-      <div class="section-wrap">
-        <header class="section-head section-head-light reveal">
-          <div class="section-marker"><span>陆</span><p>游戏下载</p><i></i></div>
-          <div class="section-title-row">
-            <h2 id="downloadTitle">v0.1.0 已发布，<br><em>Windows 与 macOS 可直接下载。</em></h2>
-            <p class="section-lead" id="downloadSummary"></p>
-          </div>
-        </header>
-
-        <div class="download-shell reveal">
-          <div class="download-top">
-            <div class="icon-slot" id="gameIconSlot"><span aria-hidden="true"><i></i><b></b></span><p id="gameIconLabel">应用图标制作中</p></div>
-            <div class="download-version"><span>当前项目版本</span><strong id="downloadVersion">v0.1.0</strong><small id="downloadReleaseName">首个公开试玩版</small></div>
-            <div class="os-tabs" id="osTabs" role="tablist" aria-label="选择操作系统"><button type="button" role="tab" data-os="windows" aria-selected="true">Windows <small>x64</small></button><button type="button" role="tab" data-os="macos" aria-selected="false">macOS <small>Universal</small></button></div>
-          </div>
-
-          <div class="download-body">
-            <div class="download-main">
-              <p class="download-platform-label" id="downloadPlatformLabel">Windows · 64 位</p>
-              <h3 id="downloadFileName">NanjianNoCoffee-0.1.0-Windows-x64-Setup.exe</h3>
-              <p class="file-name-note" id="fileNameNote">预定文件名 · 发布时核对</p>
-              <a class="download-button" id="downloadPrimary" href="https://github.com/guangnianye/nanjian-no-coffee-release/releases/download/v0.1.0/NanjianNoCoffee-0.1.0-Windows-x64-Setup.exe" download="NanjianNoCoffee-0.1.0-Windows-x64-Setup.exe" role="button" aria-disabled="false"><span class="download-button-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 20h14"></path></svg></span><span><strong id="downloadPrimaryLabel">下载 Windows 完整安装包</strong><small id="downloadPrimarySub">约 1.82 GiB · v0.1.0 · 直接下载，无需登录</small></span></a>
-              <div class="download-alt-links"><a id="releasePageLink" href="https://github.com/guangnianye/nanjian-no-coffee-release/releases" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10M17 7 6 18"></path></svg><span><strong>GitHub Releases</strong><small>查看版本页与公开文件</small></span></a><a id="backupLink" class="is-disabled" href="#download" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v12H4zM4 7l8-4 8 4M9 13h6"></path></svg><span><strong id="backupLabel">备用网盘 · 待公布</strong><small id="backupNote">同版本镜像，安装包公开时同步</small></span></a></div>
-            </div>
-
-            <dl class="download-facts" id="downloadFacts"></dl>
-          </div>
-
-          <div class="download-details">
-            <section><h4><span>01</span>系统要求</h4><ul id="platformRequirements"></ul></section>
-            <section><h4><span>02</span>安装说明</h4><ol id="platformSteps"></ol></section>
-            <section class="changelog-box"><h4><span>03</span>更新日志</h4><div id="changelogList"></div></section>
-          </div>
-
-          <div class="split-download">
-            <div><h4>关于分卷下载</h4><p>最好让玩家直接下载一个完整安装包。如果以后文件太大需要分卷，这里会同时列出每个分卷、文件大小、校验值和合并说明。目前直接提供完整安装包，没有启用分卷。</p></div>
-            <div id="splitParts" class="split-parts"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section guide-section tone-paper" id="guide" aria-labelledby="guideTitle">
-      <div class="section-wrap">
-        <header class="section-head reveal">
-          <div class="section-marker"><span>柒</span><p>试玩指南</p><i></i></div>
-          <div class="section-title-row">
-            <h2 id="guideTitle">慢慢读，<br><em>别赶时间。</em></h2>
-            <p class="section-lead">单人游玩，键盘和鼠标操作，三个本地存档栏位。下面整理了按键、季度时间、主线与支线、存档和安装常见问题。</p>
-          </div>
-        </header>
-
-        <div class="guide-ribbon reveal" aria-label="游戏节奏概览">
-          <article><span>01</span><h3>下车，先认路</h3><p>第一年秋天带有教学指引：车站、县政府、西山村与工作室，先把人和地方认全。</p></article>
-          <article><span>02</span><h3>留意手机，也留意街上</h3><p>后续季度没有常驻任务卡。邀约、门口、人物与现场道具，都是事情的入口。</p></article>
-          <article><span>03</span><h3>把时间花在哪里</h3><p>每季自然探索约十分钟。读对白、看消息会暂停；跨图和活动另行耗时。</p></article>
-          <article><span>04</span><h3>也可以先不管主线</h3><p>主线可以先放一放。打球、吃饭、喝茶、逛街，也能遇到人和事。</p></article>
-        </div>
-
-        <div class="guide-layout">
-          <aside class="controls-sheet reveal">
-            <div class="sheet-heading"><p class="mini-mark">操作速查</p><h3>常用按键</h3></div>
-            <dl class="key-list">
-              <div><dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / <kbd>方向键</kbd></dt><dd>八向移动，双键斜向等速</dd></div>
-              <div><dt><kbd>E</kbd></dt><dd>与人物、门、道具交互，推进对白</dd></div>
-              <div><dt><kbd>M</kbd></dt><dd>打开／关闭手机消息，阅读时暂停季度时间</dd></div>
-              <div><dt><kbd>R</kbd></dt><dd>靠近停放的电动车上车／下车，骑行 4 倍步行速度</dd></div>
-              <div><dt><kbd>Tab</kbd></dt><dd>显示／隐藏县城导览图</dd></div>
-              <div><dt><kbd>Enter</kbd> / <kbd>Space</kbd> / 鼠标左键</dt><dd>继续对白或章节页（以屏幕提示为准）</dd></div>
-              <div><dt><kbd>Esc</kbd></dt><dd>关闭消息；在部分 CG 中按提示跳过当前文字</dd></div>
-              <div><dt><kbd>F5</kbd></dt><dd>在可游玩的室外地图手动存档</dd></div>
-            </dl>
-            <p class="sheet-tip">主菜单和暂停菜单都能打开游戏内“游玩指南”。骑车时不能交互，先按 <kbd>R</kbd> 下车。</p>
-          </aside>
-
-          <div class="faq-list reveal" id="faqList"></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section origin-section tone-sand" id="origin" aria-labelledby="originTitle">
-      <div class="section-wrap">
-        <div class="origin-grid">
-          <div class="origin-copy reveal">
-            <div class="section-marker"><span>捌</span><p>创作缘起</p><i></i></div>
-            <h2 id="originTitle">从南涧的调研开始，<br><em>写成四年的县城生活。</em></h2>
-            <p class="origin-lead">《南涧没有咖啡》的故事灵感，来自在南涧对特色农业、白茶与咖啡试种的调研。现实里的南涧有成片茶田、核桃林和冬樱花，也有人正在试种咖啡。</p>
-            <p>调研里有几件很具体的事：一棵咖啡苗从下地到第一批果子要等三年；上山浇一趟水，会耽误半天工；孩子开学交钱的日子，年年都准。种咖啡不是一个季度就能看到结果的事。</p>
-            <p>游戏从孟远到南涧工作写起。他要开会、走访、看苗、试种，也会在食堂、球局和饭桌上认识人。种出咖啡、做出品牌、让农户有稳定进项、让县城喝到本地豆，并不总是同一件事。</p>
-            <p>故事里的人物、对白、事件、合同和发展路径都是虚构的。请不要把某个角色或某个结局，当成对真实个人、机构或某一种做法的判断。</p>
-          </div>
-
-          <div class="origin-visuals reveal">
-            <figure class="origin-picture origin-picture-large"><img src="./assets/images/editorial/coffee-mountains.webp" alt="清晨的小院苗床上，一株咖啡苗在墙上投下整棵树的影子，远处是南涧山峦与梯田" width="1400" height="788" loading="lazy"><figcaption><span>原版主视觉</span>苗圃里的一株小苗，在墙上投下了整棵咖啡树的影子。远处是清晨的南涧。</figcaption></figure>
-            <figure class="origin-picture origin-picture-small"><img src="./assets/images/editorial/q4-nursery-expanded.webp" alt="两只竹编苗篮放在木桌上：左篮原有品种较高大，右篮新引进的咖啡苗较小，背景是山坡" width="1400" height="788" loading="lazy"><figcaption><span>游戏内图 · 苗圃品种对照图</span>左篮是达到定植条件的原有品种，右篮是新引进的苗，仍在观察。</figcaption></figure>
-            <p class="origin-photo-note">两图均为游戏原版插画／游戏内图，不是实景照片。</p>
-          </div>
-        </div>
-
-        <aside class="fiction-note reveal"><strong>关于真实与虚构</strong><p>故事灵感来自在南涧对特色农业、白茶和咖啡试种的调研。<strong>游戏中的人物、对白、事件、合同与发展路径均为虚构</strong>，不代表任何真实个人、机构或发展方案。</p></aside>
-      </div>
-    </section>
-
-    <section class="section team-section tone-forest" id="team" aria-labelledby="teamTitle">
-      <div class="section-wrap">
-        <div class="team-grid">
-          <div class="credits-block reveal">
-            <div class="section-marker"><span>玖</span><p>制作团队</p><i></i></div>
-            <h2 id="teamTitle">制作团队，<br><em>署名名单待确认。</em></h2>
-            <p class="team-note" id="teamNote"></p>
-            <div class="credit-slots" id="teamGroups"></div>
-          </div>
-
-          <div class="feedback-block reveal" id="feedback">
-            <p class="mini-mark">Bug 反馈与体验建议</p>
-            <h3>遇到问题，<br>可以在这里告诉我们。</h3>
-            <p>试玩时遇到报错、卡住、文字或显示问题，可以按模板提交复现步骤。想聊节奏、人物、界面和体验，也可以直接提建议。提交反馈需要 GitHub 账号；下载游戏不需要登录。</p>
-            <div class="feedback-actions"><a class="btn btn-paper" id="bugFeedbackLink" href="https://github.com/guangnianye/nanjian-no-coffee-release/issues/new" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9h8v6a4 4 0 0 1-8 0zM9 9V7a3 3 0 0 1 6 0v2M4 11h4M16 11h4M5 17l3-2M19 17l-3-2M6 7l3 1M18 7l-3 1"></path></svg><span>提交 Bug</span></a><a class="btn btn-line-light" id="suggestionFeedbackLink" href="https://github.com/guangnianye/nanjian-no-coffee-release/issues/new" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v11H9l-5 3zM8 10h8M8 13h5"></path></svg><span>提体验建议</span></a></div>
-            <p class="feedback-small" id="feedbackExtra">GitHub Issues 模板已备好：请写明系统、版本、发生位置与复现步骤；如涉及存档问题，请勿上传包含个人路径的整份用户目录。</p>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-main">
-      <div class="footer-brand"><div class="footer-title">南涧没有咖啡</div><p>咖啡还没有结果，关于咖啡的故事已经开始了。</p><small>官方网站 · 云南南涧 · 县域生活叙事游戏</small></div>
-      <nav class="footer-nav" aria-label="页脚导航"><a href="#story">在长</a><a href="#county">县城探索</a><a href="#people">人物群像</a><a href="#gallery">游戏画册</a><a href="#music">游戏原声</a><a href="#download">游戏下载</a><a href="#guide">试玩指南</a><a href="#origin">创作缘起</a></nav>
-      <div class="footer-actions"><button type="button" data-share-open><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.3"></circle><circle cx="6" cy="12" r="2.3"></circle><circle cx="18" cy="19" r="2.3"></circle><path d="m8 11 7.7-4.7M8 13l7.7 4.7"></path></svg>分享官网 / 二维码</button><a href="#home">返回顶部 <span aria-hidden="true">↑</span></a></div>
+  <footer class="site-footer newspaper-footer" id="colophon">
+    <div class="colophon-dateline"><span>南涧县咖啡项目纪事</span><i></i><span>第 01 期　·　v0.1.0</span><i></i><span>2026-12-23</span></div>
+    <div class="colophon-title-row"><div class="footer-title">南涧没有咖啡</div><p>咖啡还没有结果，关于咖啡的故事已经开始了。</p></div>
+    <div class="colophon-grid">
+      <section class="colophon-release">
+        <p class="mini-mark">公开发行</p>
+        <h3>v0.1.0 首个公开试玩版</h3>
+        <p>两个完整安装包由 GitHub Release 直接提供，无需登录 GitHub。安装包自带运行环境，不必另装 Godot 或 .NET。</p>
+        <div class="colophon-downloads">
+          <a data-colophon-download="windows" href="https://github.com/guangnianye/nanjian-no-coffee-release/releases/download/v0.1.0/NanjianNoCoffee-0.1.0-Windows-x64-Setup.exe" download="NanjianNoCoffee-0.1.0-Windows-x64-Setup.exe"><strong>Windows x64 安装包</strong><span data-download-detail>1,948,796,155 字节　·　约 1.81 GiB</span><small>从 GitHub Release 直接下载 ↓</small></a>
+          <a data-colophon-download="macos" href="https://github.com/guangnianye/nanjian-no-coffee-release/releases/download/v0.1.0/NanjianNoCoffee-0.1.0-macOS-universal.zip" download="NanjianNoCoffee-0.1.0-macOS-universal.zip"><strong>macOS Universal 压缩包</strong><span data-download-detail>2,011,788,640 字节　·　约 1.87 GiB</span><small>从 GitHub Release 直接下载 ↓</small></a>
+        </div>
+        <details class="checksum-details"><summary>SHA-256 与安装提示</summary><dl><div><dt>Windows x64</dt><dd><code>0956fdf03e5a99818aa8f8f704db1613f4a0f5f6d5888c624ab168dfd06c76e7</code></dd></div><div><dt>macOS Universal</dt><dd><code>44150236331a017e444730d01795cd0b16bbedbd65820a25a63f4d1af3e53c15</code></dd></div></dl><p>Windows 安装包未做发行者签名；macOS 包使用临时签名，尚未完成 Apple 公证，也未在真实 Mac 上完成启动验证。首次打开若被 Gatekeeper 拦截，可在 Finder 中按住 Control 点击应用并选择“打开”。</p></details>
+      </section>
+      <section class="colophon-index"><p class="mini-mark">本期目录</p><a href="#story"><span>01</span>在长</a><a href="#county"><span>02</span>今天没什么事，出来吗</a><a href="#people"><span>03</span>人物群像</a><a href="#gallery"><span>04</span>两秒钟的南涧</a><a href="#music"><span>05</span>游戏原声</a><a href="#home"><span>↑</span>返回报头</a></section>
+      <section class="colophon-contact"><p class="mini-mark">读者来信</p><h3>Bug 反馈与体验建议</h3><p>试玩中遇到报错、卡住或显示问题，可以按模板写明系统、版本与复现步骤。提交反馈需要 GitHub 账号；下载游戏不需要登录。</p><div class="colophon-links"><a id="bugFeedbackLink" href="https://github.com/guangnianye/nanjian-no-coffee-release/issues/new" target="_blank" rel="noopener noreferrer">提交 Bug</a><a id="suggestionFeedbackLink" href="https://github.com/guangnianye/nanjian-no-coffee-release/issues/new" target="_blank" rel="noopener noreferrer">提体验建议</a><button type="button" data-share-open>复制链接 / 二维码分享</button></div></section>
     </div>
-    <div class="footer-bottom"><p>© 2026 《南涧没有咖啡》制作团队。游戏内人物、对白与事件均为虚构；页面所用 Logo、立绘、插画与配乐均为本作原版资源，仅用于官方展示。</p><p>版本与素材核对基准：2026-12-23　·　v0.1.0 已发布</p></div>
+    <div class="footer-bottom"><p>© 2026 《南涧没有咖啡》制作团队。故事灵感来自在南涧对特色农业、白茶与咖啡试种的调研；人物、对白与事件均为虚构。页面所用 Logo、立绘、插画与配乐均为本作原版资源，仅用于官方展示。</p><p>版本与素材核对基准：2026-12-23　·　v0.1.0 已发布</p></div>
   </footer>
 
   <aside class="audio-dock" id="audioDock" aria-label="游戏原声快捷播放器" hidden>
