@@ -1606,3 +1606,38 @@ body.opening-lock { overflow: hidden; }
   .gallery-contact[data-layout="mosaic"] { grid-template-columns: 1fr; gap: 31px; }
 }
 
+/* ---------- 手机端排版精修 ---------- */
+@media (max-width: 680px) {
+  .paper-name { padding: 14px 0 11px; font-size: clamp(29px, 8.6vw, 42px); letter-spacing: .035em; white-space: nowrap; }
+  .film-section { padding-bottom: 46px; }
+  .film-section .film-archive-head { margin-bottom: 14px; }
+  .film-section .film-archive-head h3 { font-size: 28px; }
+  .film-section .film-cards { gap: 14px; }
+  .film-section .film-card > span:last-child { left: 17px; right: 14px; bottom: 14px; }
+  .film-section .film-card h4 { margin-top: 3px; font-size: 27px; }
+  .film-section .film-card .film-meta { font-size: 10px; }
+  .film-section .film-reel::before { width: 66px; height: 66px; }
+  .film-section .film-reel > span { width: 50px; height: 50px; }
+
+  .people-index { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); overflow: visible; border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong); }
+  .people-index button { width: auto; padding: 12px 10px 12px 12px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .people-index button:nth-child(odd) { border-right: 1px solid var(--line); }
+  .people-index button:nth-last-child(-n + 2) { border-bottom: 0; }
+  .people-index button::before { top: 0; right: auto; bottom: 0; left: 0; width: 3px; height: auto; transform: scaleY(0); }
+  .people-index button.is-active::before { transform: scaleY(1); }
+  .people-index button:hover, .people-index button.is-active { padding-left: 12px; }
+  .people-index button strong { font-size: 22px; }
+  .people-index button small { font-size: 9.5px; }
+}
+
+@media (max-width: 420px) {
+  .number-ledger { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .number-ledger article, .number-ledger article:nth-child(odd) { padding: 18px 14px 20px; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+  .number-ledger article:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .number-ledger article:nth-child(even) { padding-right: 0; }
+  .number-ledger article:nth-child(-n + 2) { border-top: 0; }
+  .number-ledger .num { font-size: clamp(46px, 14vw, 62px); }
+  .number-ledger h4 { margin: 10px 0 7px; font-size: 18px; }
+  .number-ledger p { font-size: 11.5px; line-height: 1.78; }
+}
+
