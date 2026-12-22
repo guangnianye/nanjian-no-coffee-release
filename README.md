@@ -30,6 +30,8 @@ python -m http.server 8080
 
 然后打开 <http://127.0.0.1:8080/>。直接双击 `index.html` 也可预览，但建议用本地 HTTP 服务检查音频与相对路径。
 
+GitHub Pages 对 HTML、CSS 与 JS 默认缓存约 10 分钟。发布样式或交互改动时，同步更新 `index.html` 中 `styles.css`、`config.js`、`app.js` 的 `?v=` 版本号；浏览器仍留有旧页面时按其一次强制刷新即可。
+
 ## 更新指南
 
 所有经常变动的信息集中在 [`assets/js/config.js`](assets/js/config.js)：
