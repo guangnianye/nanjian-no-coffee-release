@@ -28,6 +28,7 @@
     audioFailed: false,
     preloadedSources: new Set(),
     preloadedImages: [],
+    videoCache: new Map(),
     toastTimer: null
   };
 
@@ -599,6 +600,26 @@
     });
   }
 
+  /* 视频按需预热：开场时只取元数据，悬停/按下/聚焦时再准备缓冲，点击后复用同一元素。 */
+  function warmVideo(id, eager) {
+    const film = CFG.gallery.films.find((item) => item.id === id);
+    if (!film || !film.src || film.type === "iframe" || film.type === "embed") return null;
+    let video = state.videoCache.get(film.id);
+    if (!video) {
+      video = document.createElement("video");
+      video.playsInline = true;
+      video.preload = "metadata";
+      if (film.poster) video.poster = film.poster;
+      video.src = film.src;
+      state.videoCache.set(film.id, video);
+      video.load();
+    }
+    if (eager && video.preload !== "auto") {
+      video.preload = "auto";
+    }
+    return video;
+  }
+
   /* =====================================================
      画册：分类、切换、放大、影片占位
      ===================================================== */
@@ -724,6 +745,14 @@
         const button = event.target.closest("button[data-film]");
         if (button) openVideo(button.dataset.film);
       });
+      const warmFilmCard = (event) => {
+        const button = event.target.closest("button[data-film]");
+        if (button) warmVideo(button.dataset.film, true);
+      };
+      filmCards.addEventListener("pointerover", warmFilmCard);
+      filmCards.addEventListener("pointerdown", warmFilmCard);
+      filmCards.addEventListener("focusin", warmFilmCard);
+      CFG.gallery.films.filter((film) => film.src).forEach((film) => warmVideo(film.id, false));
     }
 
     $$("[data-open-video]").forEach((button) => button.addEventListener("click", () => openVideo(button.dataset.openVideo)));
@@ -759,24 +788,31 @@
         iframe.loading = "lazy";
         player.appendChild(iframe);
       } else {
-        const video = document.createElement("video");
+        const hasSources = Array.isArray(film.sources) && film.sources.length > 0;
+        const warmed = hasSources ? null : warmVideo(film.id, true);
+        const video = warmed || document.createElement("video");
         video.controls = true;
         video.playsInline = true;
         video.autoplay = true;
-        video.preload = "metadata";
-        if (film.poster) video.poster = film.poster;
-        if (Array.isArray(film.sources) && film.sources.length) {
+        video.preload = "auto";
+        if (film.poster && !video.poster) video.poster = film.poster;
+        if (hasSources) {
           film.sources.forEach((source) => {
             const sourceEl = document.createElement("source");
             sourceEl.src = source.src;
             sourceEl.type = source.type || "";
             video.appendChild(sourceEl);
           });
-        } else {
+        } else if (!warmed) {
           video.src = film.src;
           if (film.mime) video.type = film.mime;
         }
         player.appendChild(video);
+        if (video.readyState >= 1 && video.currentTime > 0) {
+          try { video.currentTime = 0; } catch (error) { /* 忽略尚未可定位的状态 */ }
+        }
+        const playback = video.play();
+        if (playback && typeof playback.catch === "function") playback.catch(() => {});
       }
     } else {
       player.hidden = true;
