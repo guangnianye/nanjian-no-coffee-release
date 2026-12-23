@@ -1641,3 +1641,178 @@ body.opening-lock { overflow: hidden; }
   .number-ledger p { font-size: 11.5px; line-height: 1.78; }
 }
 
+/* ---------- 新闻纸精修：纸纤维、油墨与印刷细节 ---------- */
+:root {
+  --paper: #f0ebdf;
+  --paper-deep: #e3dbcb;
+  --sand: #e7dfd0;
+  --ink: #181613;
+  --ink-soft: #3d3933;
+  --ink-faint: #746d62;
+  --clay: #982e25;
+  --clay-deep: #701f19;
+  --gold: #9d773f;
+  --gold-soft: #d1ad70;
+  --line: rgba(24, 22, 19, .19);
+  --line-strong: rgba(24, 22, 19, .48);
+  --newsprint-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.86' numOctaves='2' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)' opacity='.16'/%3E%3C/svg%3E");
+}
+
+body { background: #d8d0c1; }
+
+.site-header, .site-header.is-scrolled {
+  background-color: #f2ede2 !important;
+  background-image: var(--newsprint-grain);
+  background-size: 220px 220px;
+  background-blend-mode: multiply;
+  border-bottom: 3px double var(--ink);
+  box-shadow: 0 3px 0 rgba(24, 22, 19, .05);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.story-section, .map-section, .people-section, .gallery-section, .music-section, .film-section {
+  background-color: #f0ebdf !important;
+  background-image:
+    var(--newsprint-grain),
+    radial-gradient(ellipse 62% 34% at 14% 8%, rgba(112, 88, 55, .075), transparent 72%),
+    radial-gradient(ellipse 58% 40% at 86% 88%, rgba(112, 88, 55, .06), transparent 70%),
+    linear-gradient(180deg, rgba(255, 255, 255, .22), rgba(107, 91, 67, .045)) !important;
+  background-size: 220px 220px, auto, auto, auto !important;
+  background-repeat: repeat, no-repeat, no-repeat, no-repeat !important;
+  background-blend-mode: multiply, normal, normal, normal !important;
+}
+
+.map-section, .people-section, .gallery-section, .music-section { border-top: 4px double var(--ink); }
+.film-section { border-top: 1px solid var(--ink); }
+.story-section { border-top: 1px solid var(--ink); }
+
+.folio-line {
+  margin-top: 10px;
+  margin-bottom: 28px;
+  padding: 7px 0 6px;
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  color: var(--ink-soft);
+  font-family: var(--font-serif);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+.section-marker span {
+  color: #fbf5e8;
+  background: var(--clay);
+  box-shadow: inset 0 0 0 1px rgba(255, 248, 232, .24), 2px 2px 0 rgba(24, 22, 19, .14);
+}
+.section h2 {
+  letter-spacing: -.022em;
+  text-shadow: .35px 0 0 rgba(24, 22, 19, .1);
+  text-wrap: balance;
+}
+.section-lead { color: var(--ink-soft); }
+
+/* 版头与标题：压印油墨的细微不平整 */
+.paper-topline { color: var(--ink-soft); border-color: var(--ink); }
+.paper-name {
+  color: #15130f;
+  text-shadow: .7px 0 0 rgba(21, 19, 15, .26), -.4px 0 0 rgba(21, 19, 15, .1);
+}
+.paper-subline { color: var(--ink-soft); border-color: var(--ink); }
+
+/* 正文、图注与对话版块 */
+.editorial-copy { color: #302c27; }
+.editorial-copy .editorial-emphasis {
+  margin-top: 2em;
+  padding: 17px 0 16px;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  border-left: 0;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: clamp(17px, 1.25vw, 19px);
+  line-height: 1.9;
+}
+.story-figure-main, .story-figure-wide {
+  padding: 7px;
+  background-color: #f8f3e8;
+  background-image: var(--newsprint-grain);
+  background-size: 220px 220px;
+  background-blend-mode: multiply;
+  border: 1px solid var(--ink);
+  box-shadow: 3px 3px 0 rgba(24, 22, 19, .09);
+}
+.story-figure img { filter: saturate(.88) contrast(1.045) sepia(.035); }
+.story-figure figcaption {
+  margin-top: 7px;
+  padding: 8px 2px 2px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-family: var(--font-serif);
+  font-size: 11.5px;
+  letter-spacing: .025em;
+}
+.exchange-dialogue { background: rgba(24, 22, 19, .025) !important; box-shadow: inset 0 0 0 1px rgba(24, 22, 19, .035); }
+.game-beats { border-top: 4px double var(--ink); }
+.number-ledger { border-top: 4px double var(--ink); }
+.number-ledger .num { color: var(--clay-deep); text-shadow: .5px 0 0 rgba(24, 22, 19, .12); }
+
+/* 地图、人物与画册：统一成同一张新闻纸上的图文版 */
+.map-board, .location-panel {
+  background-color: #f7f1e5 !important;
+  background-image: var(--newsprint-grain), linear-gradient(180deg, rgba(255, 255, 255, .16), rgba(111, 92, 65, .035)) !important;
+  background-size: 220px 220px, auto !important;
+  background-blend-mode: multiply, normal !important;
+  border-color: var(--ink);
+}
+.location-panel { box-shadow: 3px 3px 0 rgba(24, 22, 19, .08); }
+.location-body, .character-body { color: #302c27; }
+.portrait-stage { box-shadow: 5px 5px 0 rgba(24, 22, 19, .1); }
+.portrait-stage::after { opacity: .26; }
+.ink-rule { height: 2px; box-shadow: 0 4px 0 rgba(24, 22, 19, .12); }
+
+.gallery-tabs { border-top: 4px double var(--ink); border-bottom: 1px solid var(--ink); }
+.contact-image, .contact-shot:nth-child(even) .contact-image {
+  background-color: #f7f1e5;
+  background-image: var(--newsprint-grain);
+  background-size: 220px 220px;
+  background-blend-mode: multiply;
+  border-color: var(--ink);
+  box-shadow: 3px 3px 0 rgba(24, 22, 19, .09);
+}
+.contact-image img { filter: saturate(.84) contrast(1.055) sepia(.035); }
+.gallery-contact.is-sheet .contact-shot.is-plate .contact-image img { filter: saturate(.92) contrast(1.025) sepia(.025); }
+.film-section .film-card { box-shadow: 4px 4px 0 rgba(24, 22, 19, .12); }
+
+.music-simple, .record-player {
+  background-color: #f7f1e5 !important;
+  background-image: var(--newsprint-grain) !important;
+  background-size: 220px 220px !important;
+  background-blend-mode: multiply !important;
+  border-top: 4px double var(--ink);
+}
+.music-console {
+  background-color: #eee7d9;
+  background-image: var(--newsprint-grain);
+  background-size: 220px 220px;
+  background-blend-mode: multiply;
+}
+.music-simple .track-list button.is-active { background: rgba(152, 46, 37, .065); }
+
+.newspaper-footer {
+  background-color: #e7dfcf !important;
+  background-image: var(--newsprint-grain), linear-gradient(180deg, #ece5d7, #e0d7c6) !important;
+  background-size: 220px 220px, auto !important;
+  background-blend-mode: multiply, normal !important;
+  border-top: 5px double var(--ink);
+}
+
+@media (max-width: 680px) {
+  .story-figure-main, .story-figure-wide { padding: 5px; box-shadow: 2px 2px 0 rgba(24, 22, 19, .08); }
+  .story-figure figcaption { margin-top: 5px; padding-top: 7px; font-size: 11px; }
+  .gallery-tabs { border-top-width: 3px; }
+  .contact-image, .contact-shot:nth-child(even) .contact-image { box-shadow: 2px 2px 0 rgba(24, 22, 19, .08); }
+  .film-section .film-card { box-shadow: 3px 3px 0 rgba(24, 22, 19, .11); }
+  .location-panel { box-shadow: 2px 2px 0 rgba(24, 22, 19, .07); }
+}
+
