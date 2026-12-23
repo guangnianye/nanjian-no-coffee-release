@@ -31,7 +31,7 @@
 
   <link rel="icon" href="./assets/images/brand/game-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="./assets/images/brand/game-icon.png">
-  <link rel="stylesheet" href="./assets/css/styles.css?v=20261223-14">
+  <link rel="stylesheet" href="./assets/css/styles.css?v=20261223-15">
   <script>
     document.documentElement.classList.add('js', 'opening-lock');
     if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
@@ -67,12 +67,10 @@
 
       <nav class="desktop-nav" aria-label="主导航">
         <a href="#films">影像</a>
-        <a href="#story">南涧四年</a>
-        <a href="#county">县城</a>
+        <a href="#story">故事</a>
         <a href="#people">人物</a>
         <a href="#gallery">画册</a>
-        <a href="#music">原声</a>
-        <a href="#colophon">报尾</a>
+        <a href="#colophon">下载</a>
       </nav>
 
       <div class="nav-actions">
@@ -93,14 +91,13 @@
     <nav class="mobile-menu" id="mobileMenu" aria-label="移动端导航" hidden>
       <div class="mobile-menu-index">目录</div>
       <a href="#films"><span>01</span>影像</a>
-      <a href="#story"><span>02</span>南涧四年</a>
-      <a href="#county"><span>03</span>县城探索</a>
-      <a href="#people"><span>04</span>人物群像</a>
-      <a href="#gallery"><span>05</span>游戏画册</a>
-      <a href="#music"><span>06</span>游戏原声</a>
+      <a href="#story"><span>02</span>故事</a>
+      <a href="#people"><span>03</span>人物</a>
+      <a href="#gallery"><span>04</span>画册</a>
+      <a href="#colophon"><span>05</span>下载试玩版</a>
       <div class="mobile-menu-actions">
         <button type="button" data-share-open>分享官网</button>
-        <a href="#colophon">发行与反馈</a>
+        <a href="#music">播放原声</a>
       </div>
     </nav>
   </header>
@@ -138,7 +135,11 @@
       <div class="section-wrap">
         <div class="film-archive reveal" id="filmArchive" hidden>
           <div class="film-archive-head">
-            <h3 id="filmsTitle">影像</h3>
+            <div class="film-intro-copy">
+              <h3 id="filmsTitle">影像</h3>
+              <p>大学毕业的孟远来到云南南涧，用四年时间陪一座小城等一杯自己种的咖啡。</p>
+            </div>
+            <a class="film-download" href="#colophon"><strong>下载试玩版</strong><small>Windows / macOS</small></a>
           </div>
           <div class="film-cards" id="filmCards"></div>
         </div>
@@ -152,9 +153,8 @@
           <div class="paper-name">南涧县咖啡项目纪事</div>
           <div class="paper-subline"><span>咖啡还没有结果，关于咖啡的故事已经开始了</span></div>
         </div>
-        <div class="folio-line"><span>南涧县咖啡项目纪事</span><i></i><span>第 02 版　·　南涧四年</span></div>
         <header class="section-head reveal">
-          <div class="section-marker"><span>壹</span><p>南涧四年</p><i></i></div>
+          <p class="chapter-label">南涧四年</p>
           <div class="section-title-row">
             <h2 id="storyTitle" class="story-title">咖啡还没有结果，<br><em>关于咖啡的故事已经开始了。</em></h2>
             <p class="section-lead">孟远大学刚毕业，到南涧县政府参与咖啡项目。四年里，他要开会、上山、走访农户，也要在这座县城里过日子。</p>
@@ -216,9 +216,8 @@
 
     <section class="section map-section tone-sand" id="county" aria-labelledby="countyTitle">
       <div class="section-wrap">
-        <div class="folio-line"><span>南涧县咖啡项目纪事</span><i></i><span>第 03 版　·　县城</span></div>
         <header class="section-head reveal">
-          <div class="section-marker"><span>贰</span><p>县城探索</p><i></i></div>
+          <p class="chapter-label">县城探索</p>
           <div class="section-title-row">
             <h2 id="countyTitle">今天没什么事，<br><em>出来吗</em></h2>
             <p class="section-lead">你可以把主线先搁一搁，骑上路边的电动车，去过一个县城里寻常的下午。也可以去谈试种、走访农户，或者只是逛街、吃饭、喝茶，看看今天谁在。</p>
@@ -250,9 +249,8 @@
 
     <section class="section people-section tone-sand" id="people" aria-labelledby="peopleTitle">
       <div class="section-wrap">
-        <div class="folio-line"><span>南涧县咖啡项目纪事</span><i></i><span>第 04 版　·　人物群像</span></div>
         <header class="section-head reveal">
-          <div class="section-marker"><span>叁</span><p>县城人物志</p><i></i></div>
+          <p class="chapter-label">县城人物志</p>
           <div class="section-title-row">
             <h2 id="peopleTitle">县城就这么大，<br><em>瞧瞧今天谁在。</em></h2>
             <p class="section-lead">这里的人不只在开会时出现。有人要算工钱，有人要管庄园，有人放学不回家，也有人只想凑一场球。</p>
@@ -282,9 +280,8 @@
 
     <section class="section gallery-section tone-paper" id="gallery" aria-labelledby="galleryTitle">
       <div class="section-wrap">
-        <div class="folio-line"><span>南涧县咖啡项目纪事</span><i></i><span>第 05 版　·　游戏画册</span></div>
         <header class="section-head reveal">
-          <div class="section-marker"><span>肆</span><p>游戏画册</p><i></i></div>
+          <p class="chapter-label">游戏画册</p>
           <div class="section-title-row">
             <h2 id="galleryTitle">两秒钟的南涧，<br><em>镜头再往左挪一点。</em></h2>
             <p class="section-lead">陈立给老街咖啡拍宣传片时，想在片子里留两秒钟的街景。镜头再往左挪一点，就是孟远熟悉的南涧：有街巷、院坝、咖啡树，也有在这里过日子的人。</p>
@@ -293,6 +290,7 @@
 
         <div class="gallery-tabs reveal" id="galleryTabs" role="tablist" aria-label="切换画册分类"></div>
         <div class="gallery-contact reveal" id="galleryContact" role="tabpanel" aria-label="游戏画册"></div>
+        <button class="gallery-more" id="galleryMore" type="button" aria-expanded="false"></button>
         <div class="gallery-empty contact-empty" id="galleryEmpty" hidden>
           <div class="empty-frame" aria-hidden="true"><span></span><i></i></div>
           <h3 id="galleryEmptyTitle">更多画面正在路上</h3>
@@ -303,11 +301,10 @@
 
     <section class="section music-section tone-paper" id="music" aria-labelledby="musicTitle">
       <div class="section-wrap">
-        <div class="folio-line"><span>南涧县咖啡项目纪事</span><i></i><span>第 06 版　·　游戏原声</span></div>
         <header class="section-head reveal">
-          <div class="section-marker"><span>伍</span><p>游戏原声</p><i></i></div>
+          <p class="chapter-label">游戏原声</p>
           <div class="section-title-row">
-            <h2 id="musicTitle">游戏原声</h2>
+            <h2 id="musicTitle">小院晨光，<br><em>和进山的路。</em></h2>
             <p class="section-lead">两首配乐，陪你在南涧慢慢走。默认静音，点播放再听。</p>
           </div>
         </header>
@@ -339,8 +336,7 @@
         </div>
         <details class="checksum-details"><summary>SHA-256 与安装提示</summary><dl><div><dt>Windows 版（x64）</dt><dd><code>0956fdf03e5a99818aa8f8f704db1613f4a0f5f6d5888c624ab168dfd06c76e7</code></dd></div><div><dt>macOS 版（Intel / Apple 芯片）</dt><dd><code>44150236331a017e444730d01795cd0b16bbedbd65820a25a63f4d1af3e53c15</code></dd></div></dl><p>Windows 版暂未做发行者签名。macOS 版目前使用临时签名，尚未完成 Apple 公证，也还没在真实 Mac 上启动验证；首次打开若被系统拦截，可在 Finder 中按住 Control 点击应用并选择“打开”，或到“系统设置 → 隐私与安全性”里允许打开。</p></details>
       </section>
-      <section class="colophon-index"><p class="mini-mark">本期目录</p><a href="#films"><span>01</span>影像</a><a href="#story"><span>02</span>南涧四年</a><a href="#county"><span>03</span>今天没什么事，出来吗</a><a href="#people"><span>04</span>人物群像</a><a href="#gallery"><span>05</span>两秒钟的南涧</a><a href="#music"><span>06</span>游戏原声</a><a href="#home"><span>↑</span>返回报头</a></section>
-      <section class="colophon-contact"><p class="mini-mark">读者来信</p><h3>问题反馈与建议</h3><p>试玩时遇到报错、卡住或显示异常，欢迎告诉我们当时的情况、使用的系统和版本。提交反馈需要 GitHub 账号；下载和游玩不需要。</p><div class="colophon-links"><a id="bugFeedbackLink" href="https://github.com/guangnianye/nanjian-no-coffee-release/issues/new" target="_blank" rel="noopener noreferrer">反馈问题</a><a id="suggestionFeedbackLink" href="https://github.com/guangnianye/nanjian-no-coffee-release/issues/new" target="_blank" rel="noopener noreferrer">提出建议</a><button type="button" data-share-open>复制链接 / 二维码分享</button></div></section>
+      <section class="colophon-contact"><p class="mini-mark">读者来信</p><h3>问题反馈与建议</h3><p>遇到问题或有建议，欢迎告诉我们。提交反馈需要 GitHub 账号；下载和游玩不需要。</p><div class="colophon-links"><a id="bugFeedbackLink" href="https://github.com/guangnianye/nanjian-no-coffee-release/issues/new" target="_blank" rel="noopener noreferrer">反馈问题</a><a id="suggestionFeedbackLink" href="https://github.com/guangnianye/nanjian-no-coffee-release/issues/new" target="_blank" rel="noopener noreferrer">提出建议</a><button type="button" data-share-open>复制链接 / 分享官网</button></div></section>
     </div>
     <div class="footer-bottom"><p>© 2026 《南涧没有咖啡》制作团队。故事中的人物与情节均为虚构。</p><p>v0.1.0　·　2026-12-23 发布</p></div>
   </footer>
@@ -382,7 +378,7 @@
   <noscript><div class="noscript-note">启用 JavaScript 后，可以切换画册、点选地图、播放原声和分享官网；正文仍可直接阅读。</div></noscript>
 
   <script src="./assets/vendor/qrcode.js" defer></script>
-  <script src="./assets/js/config.js?v=20261223-14" defer></script>
-  <script src="./assets/js/app.js?v=20261223-14" defer></script>
+  <script src="./assets/js/config.js?v=20261223-15" defer></script>
+  <script src="./assets/js/app.js?v=20261223-15" defer></script>
 </body>
 </html>

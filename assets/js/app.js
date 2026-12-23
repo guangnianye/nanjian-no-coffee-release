@@ -125,7 +125,7 @@
 
     const header = $("#siteHeader");
     const navLinks = $$(".desktop-nav a");
-    const tracked = ["films", "story", "county", "people", "gallery", "music", "download", "guide", "origin"]
+    const tracked = ["films", "story", "people", "gallery", "colophon"]
       .map((id) => document.getElementById(id))
       .filter(Boolean);
     let scrollTicking = false;
@@ -143,6 +143,7 @@
       tracked.forEach((section) => {
         if (section.offsetTop <= line) currentId = section.id;
       });
+      if (window.innerHeight + y >= document.documentElement.scrollHeight - 2) currentId = "colophon";
       if (y < 120) currentId = "";
       navLinks.forEach((link) => link.classList.toggle("is-current", link.getAttribute("href") === `#${currentId}`));
       scrollTicking = false;
@@ -665,6 +666,7 @@
   function initGallery() {
     const tabsEl = $("#galleryTabs");
     const sheetEl = $("#galleryContact");
+    const more = $("#galleryMore");
     const empty = $("#galleryEmpty");
     const lightbox = $("#lightboxDialog");
     const lightboxImage = $("#lightboxImage");
@@ -675,6 +677,7 @@
     const lightboxPrev = $("#lightboxPrev");
     const lightboxNext = $("#lightboxNext");
     if (!tabsEl || !sheetEl) return;
+    let galleryExpanded = false;
 
     tabsEl.innerHTML = CFG.gallery.tabs.map((tab) => `<button type="button" role="tab" data-gallery-tab="${escapeHTML(tab.id)}" aria-selected="false"><span>${escapeHTML(tab.label)}</span><small>${tab.items && tab.items.length ? pad(tab.items.length) : "待补"}</small></button>`).join("");
 
@@ -726,12 +729,20 @@
       preloadImages(tab.items.slice(0, 6).map((item) => item.src), false);
       state.galleryTab = tabId;
       state.galleryIndex = 0;
+      galleryExpanded = false;
+      sheetEl.classList.remove("show-all");
       $$("button[data-gallery-tab]", tabsEl).forEach((button) => {
         const active = button.dataset.galleryTab === tabId;
         button.classList.toggle("is-active", active);
         button.setAttribute("aria-selected", active ? "true" : "false");
       });
       const pending = !tab.items.length;
+      const extraCount = Math.max(0, tab.items.length - 6);
+      if (more) {
+        more.classList.toggle("has-more", extraCount > 0);
+        more.setAttribute("aria-expanded", "false");
+        more.textContent = extraCount > 0 ? `展开其余 ${extraCount} 张` : "";
+      }
       sheetEl.classList.toggle("is-sheet", tab.layout === "sheet");
       sheetEl.dataset.layout = tab.layout || "mosaic";
       sheetEl.hidden = pending;
@@ -748,7 +759,8 @@
       sheetEl.innerHTML = tab.items.map((item, i) => {
         const sizeClass = item.size ? ` size-${escapeHTML(item.size)}` : "";
         const plateClass = item.plate ? " is-plate" : "";
-        return `<button type="button" class="contact-shot${sizeClass}${plateClass}" data-gallery-index="${i}" aria-label="放大查看：${escapeHTML(item.title)}"><span class="contact-image"><img src="${escapeHTML(item.src)}" alt="${escapeHTML(item.alt)}" loading="lazy" width="1600" height="900"><span class="zoom-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.3 15.3 5 5M8 10.5h5M10.5 8v5"></path></svg>放大</span></span><span class="contact-copy"><span class="contact-index">${pad(i + 1)} / ${pad(tab.items.length)}</span><strong>${escapeHTML(item.title)}</strong><span>${escapeHTML(item.caption)}</span></span></button>`;
+        const extraClass = i >= 6 ? " is-mobile-extra" : "";
+        return `<button type="button" class="contact-shot${sizeClass}${plateClass}${extraClass}" data-gallery-index="${i}" aria-label="放大查看：${escapeHTML(item.title)}"><span class="contact-image"><img src="${escapeHTML(item.src)}" alt="${escapeHTML(item.alt)}" loading="lazy" width="1600" height="900"><span class="zoom-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.3 15.3 5 5M8 10.5h5M10.5 8v5"></path></svg>放大</span></span><span class="contact-copy"><span class="contact-index">${pad(i + 1)} / ${pad(tab.items.length)}</span><strong>${escapeHTML(item.title)}</strong><span>${escapeHTML(item.caption)}</span></span></button>`;
       }).join("");
       state.galleryIndex = 0;
     }
@@ -761,6 +773,15 @@
       const button = event.target.closest("button[data-gallery-index]");
       if (button) openLightboxAt(Number(button.dataset.galleryIndex));
     });
+    if (more) {
+      more.addEventListener("click", () => {
+        galleryExpanded = !galleryExpanded;
+        sheetEl.classList.toggle("show-all", galleryExpanded);
+        const extraCount = Math.max(0, currentTab().items.length - 6);
+        more.setAttribute("aria-expanded", galleryExpanded ? "true" : "false");
+        more.textContent = galleryExpanded ? "收起" : `展开其余 ${extraCount} 张`;
+      });
+    }
     if (lightboxPrev) lightboxPrev.addEventListener("click", () => showGalleryItem(state.galleryIndex - 1));
     if (lightboxNext) lightboxNext.addEventListener("click", () => showGalleryItem(state.galleryIndex + 1));
     if (lightbox) {
