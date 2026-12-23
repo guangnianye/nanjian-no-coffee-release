@@ -842,8 +842,8 @@ window.NANJIAN_SITE = {
     "films": [
       {
         "id": "trailer",
-        "label": "宣传片",
-        "title": "宣传片",
+        "label": "影像",
+        "title": "这里将有咖啡",
         "meta": "57 秒 · 1080p 原声",
         "description": "",
         "type": "file",
