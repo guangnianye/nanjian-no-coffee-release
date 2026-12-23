@@ -1886,6 +1886,10 @@ body { background: #cbbd9f; }
 .gallery-tabs button::after { transition: right .18s var(--ease); }
 dialog.modal[open] { animation-duration: .16s; }
 
+/* 人物立绘保留原版彩色，仅留很轻的印刷颗粒 */
+.portrait-stage img { filter: saturate(.96) contrast(1.04) sepia(.03) drop-shadow(0 12px 15px rgba(43, 34, 18, .2)); mix-blend-mode: normal; }
+.portrait-stage::after { opacity: .14; }
+
 /* ---------- 开场防误滑：渲染前即锁定，脚本接管后才显示逐字文字 ---------- */
 html.opening-lock, html.opening-lock body { height: 100%; overflow: hidden !important; overscroll-behavior: none; }
 html.opening-lock body { position: fixed; inset: 0; width: 100%; touch-action: none; }
