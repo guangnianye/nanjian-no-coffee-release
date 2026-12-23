@@ -1892,3 +1892,24 @@ html.opening-lock body { position: fixed; inset: 0; width: 100%; touch-action: n
 .js .opening-type { visibility: hidden; opacity: 0; }
 .js .opening.is-typing .opening-type { visibility: visible; opacity: 1; transition: opacity .28s ease; }
 
+/* ---------- 视频流畅播放：去掉全屏模糊，提供原画下载入口 ---------- */
+.video-modal::backdrop { background: rgba(4, 11, 8, .94) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+.video-original-link {
+  position: absolute;
+  z-index: 6;
+  top: 12px;
+  left: 12px;
+  padding: 8px 12px;
+  border: 1px solid rgba(241, 234, 216, .38);
+  background: rgba(8, 21, 16, .76);
+  color: var(--paper);
+  font-size: 11px;
+  line-height: 1.2;
+  letter-spacing: .04em;
+  transition: background-color .2s, border-color .2s;
+}
+.video-original-link:hover { border-color: var(--gold-soft); background: rgba(8, 21, 16, .94); }
+@media (max-width: 680px) {
+  .video-original-link { top: 9px; left: 9px; padding: 7px 9px; font-size: 10px; }
+}
+

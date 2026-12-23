@@ -810,7 +810,20 @@
     const dialog = $("#videoDialog");
     const player = $("#videoContent");
     const placeholder = $("#videoPlaceholder");
+    const originalLink = $("#videoOriginalLink");
     if (!film || !dialog || !player || !placeholder) return;
+    if (originalLink) {
+      if (film.originalSrc) {
+        originalLink.href = film.originalSrc;
+        originalLink.textContent = film.originalLabel || "下载原画";
+        originalLink.hidden = false;
+      } else {
+        originalLink.removeAttribute("href");
+        originalLink.hidden = true;
+      }
+    }
+    const siteAudio = $("#ostAudio");
+    if (siteAudio && !siteAudio.paused) siteAudio.pause();
     $("#videoModalLabel").textContent = film.label;
     $("#videoModalTitle").textContent = film.title || `${film.label}待补充`;
     $("#videoModalDescription").textContent = film.description || (film.src ? "" : "敬请期待。");
@@ -1281,6 +1294,7 @@
     const dialog = $("#videoDialog");
     const player = $("#videoContent");
     const placeholder = $("#videoPlaceholder");
+    const originalLink = $("#videoOriginalLink");
     if (!dialog || !player || !placeholder) return;
     dialog.addEventListener("close", () => {
       const media = $("video", player);
@@ -1288,6 +1302,7 @@
       player.innerHTML = "";
       player.hidden = true;
       placeholder.hidden = false;
+      if (originalLink) originalLink.hidden = true;
     });
   }
 

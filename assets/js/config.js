@@ -844,11 +844,13 @@ window.NANJIAN_SITE = {
         "id": "trailer",
         "label": "影像",
         "title": "这里将有咖啡",
-        "meta": "57 秒 · 1080p 原声",
+        "meta": "57 秒 · 原声",
         "description": "",
         "type": "file",
-        "src": "https://github.com/guangnianye/nanjian-no-coffee-release/releases/download/v0.1.0/NanjianNoCoffee-0.1.0-Trailer-1080p30.mp4",
-        "poster": "assets/images/editorial/story-arrival.webp"
+        "src": "assets/video/trailer-web.mp4",
+        "poster": "assets/images/editorial/story-arrival.webp",
+        "originalSrc": "https://github.com/guangnianye/nanjian-no-coffee-release/releases/download/v0.1.0/NanjianNoCoffee-0.1.0-Trailer-1080p30.mp4",
+        "originalLabel": "下载原画 · 1080p / 103 MB"
       },
       {
         "id": "demo",
