@@ -26,6 +26,8 @@
     audioVolume: clamp(Number(CFG.music.defaultVolume) || 0.55, 0, 1),
     audioMuted: CFG.music.defaultMuted !== false,
     audioFailed: false,
+    preloadedSources: new Set(),
+    preloadedImages: [],
     toastTimer: null
   };
 
@@ -36,6 +38,20 @@
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;")
       .replace(/'/g, "&#039;");
+  }
+
+  function preloadImage(src, decode) {
+    if (!src || state.preloadedSources.has(src)) return;
+    state.preloadedSources.add(src);
+    const img = new Image();
+    img.decoding = "async";
+    img.src = src;
+    state.preloadedImages.push(img);
+    if (decode && typeof img.decode === "function") img.decode().catch(() => {});
+  }
+
+  function preloadImages(sources, decode) {
+    sources.forEach((src) => preloadImage(src, decode));
   }
 
   function formatTime(seconds) {
@@ -399,6 +415,7 @@
     const panel = $("#locationPanel");
     const data = CFG.countyMap;
     if (!map || !panel || !data.locations.length) return;
+    preloadImages(data.locations.map((loc) => loc.image), true);
 
     map.innerHTML = buildMapSVG(data) + `<div class="map-markers">${data.locations.map((loc) => {
       const edgeClass = loc.y < 13 ? " is-top" : loc.y > 85 ? " is-bottom" : "";
@@ -445,7 +462,7 @@
         applyLocation(loc);
       } else {
         panel.classList.add("is-swapping");
-        swapTimer = window.setTimeout(() => applyLocation(loc), 170);
+        swapTimer = window.setTimeout(() => applyLocation(loc), 55);
       }
     }
 
@@ -477,6 +494,7 @@
     const copy = $(".character-copy");
     const image = $("#characterPortrait");
     if (!people.length || !indexEl || !stage || !copy || !image) return;
+    preloadImages(people.map((person) => person.portrait), true);
 
     indexEl.innerHTML = people.map((person, i) => `<button type="button" role="tab" id="person-tab-${escapeHTML(person.id)}" aria-controls="personPanel" aria-selected="false" data-character="${i}"><strong>${escapeHTML(person.name)}</strong><small>${escapeHTML(person.role)}</small><span>${pad(i + 1)}</span></button>`).join("");
 
@@ -519,7 +537,7 @@
       } else {
         stage.classList.add("is-changing");
         copy.classList.add("is-changing");
-        state.characterTimer = window.setTimeout(() => applyCharacter(i), 165);
+        state.characterTimer = window.setTimeout(() => applyCharacter(i), 55);
       }
     }
 
@@ -620,6 +638,10 @@
       lightboxKind.textContent = tab.label;
       lightboxCounter.textContent = `${pad(state.galleryIndex + 1)} / ${pad(tab.items.length)}`;
       lightbox.classList.toggle("is-plate", Boolean(item.plate));
+      [state.galleryIndex - 1, state.galleryIndex + 1].forEach((idx) => {
+        const neighbor = tab.items[mod(idx, tab.items.length)];
+        if (neighbor) preloadImage(neighbor.src, false);
+      });
     }
 
     function showGalleryItem(nextIndex) {
@@ -640,6 +662,8 @@
     function selectGalleryTab(tabId) {
       const tab = CFG.gallery.tabs.find((item) => item.id === tabId);
       if (!tab) return;
+      if (tabId === state.galleryTab && sheetEl.childElementCount) return;
+      preloadImages(tab.items.slice(0, 6).map((item) => item.src), false);
       state.galleryTab = tabId;
       state.galleryIndex = 0;
       $$("button[data-gallery-tab]", tabsEl).forEach((button) => {
@@ -708,6 +732,9 @@
     if (heroTrailerSmall && trailer) heroTrailerSmall.textContent = trailer.src ? "立即播放" : (trailer.meta || "片源待补充");
 
     selectGalleryTab(CFG.gallery.defaultTab || CFG.gallery.tabs[0].id);
+    const warmGalleryTabs = () => CFG.gallery.tabs.forEach((tab) => preloadImages(tab.items.slice(0, 6).map((item) => item.src), false));
+    if ("requestIdleCallback" in window) window.requestIdleCallback(warmGalleryTabs, { timeout: 700 });
+    else window.setTimeout(warmGalleryTabs, 350);
   }
 
   function openVideo(id) {

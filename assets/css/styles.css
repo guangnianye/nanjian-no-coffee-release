@@ -1876,3 +1876,13 @@ body { background: #cbbd9f; }
   .story-section, .map-section, .people-section, .gallery-section, .music-section, .film-section { box-shadow: inset 6px 0 14px -12px rgba(67, 44, 19, .48), inset -6px 0 14px -12px rgba(67, 44, 19, .48); }
 }
 
+/* ---------- 图片切换提速：更短的淡入与跟手反馈 ---------- */
+.location-panel { transition: opacity .16s ease, transform .16s ease; }
+.location-panel.is-swapping { opacity: .68; transform: translateY(3px); }
+.portrait-stage img { transition: opacity .14s ease, transform .24s var(--ease); }
+.portrait-stage.is-changing img { transform: translateX(-48%) translateY(4px); }
+.character-body, .character-copy blockquote { transition: opacity .12s ease, transform .12s ease; }
+.character-copy.is-changing .character-body, .character-copy.is-changing blockquote { transform: translateY(3px); }
+.gallery-tabs button::after { transition: right .18s var(--ease); }
+dialog.modal[open] { animation-duration: .16s; }
+
