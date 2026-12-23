@@ -1886,3 +1886,9 @@ body { background: #cbbd9f; }
 .gallery-tabs button::after { transition: right .18s var(--ease); }
 dialog.modal[open] { animation-duration: .16s; }
 
+/* ---------- 开场防误滑：渲染前即锁定，脚本接管后才显示逐字文字 ---------- */
+html.opening-lock, html.opening-lock body { height: 100%; overflow: hidden !important; overscroll-behavior: none; }
+html.opening-lock body { position: fixed; inset: 0; width: 100%; touch-action: none; }
+.js .opening-type { visibility: hidden; opacity: 0; }
+.js .opening.is-typing .opening-type { visibility: visible; opacity: 1; transition: opacity .28s ease; }
+

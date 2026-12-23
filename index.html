@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="opening-lock">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -31,8 +31,11 @@
 
   <link rel="icon" href="./assets/images/brand/game-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="./assets/images/brand/game-icon.png">
-  <link rel="stylesheet" href="./assets/css/styles.css?v=20261223-11">
-  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="./assets/css/styles.css?v=20261223-12">
+  <script>
+    document.documentElement.classList.add('js', 'opening-lock');
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  </script>
 
   <script type="application/ld+json">
   {
@@ -378,7 +381,7 @@
   <noscript><div class="noscript-note">启用 JavaScript 后，可以切换画册、点选地图、播放原声和分享官网；正文仍可直接阅读。</div></noscript>
 
   <script src="./assets/vendor/qrcode.js" defer></script>
-  <script src="./assets/js/config.js?v=20261223-11" defer></script>
-  <script src="./assets/js/app.js?v=20261223-11" defer></script>
+  <script src="./assets/js/config.js?v=20261223-12" defer></script>
+  <script src="./assets/js/app.js?v=20261223-12" defer></script>
 </body>
 </html>

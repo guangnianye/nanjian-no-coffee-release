@@ -189,25 +189,64 @@
     let index = 0;
     let complete = false;
     let timer = null;
+    let fallbackTimer = null;
+    let locked = true;
 
+    document.documentElement.classList.add("opening-lock");
     document.body.classList.add("opening-lock");
+    window.scrollTo(0, 0);
     if (header) header.classList.add("is-opening");
+
+    const scrollKeys = new Set(["ArrowUp", "ArrowDown", "PageUp", "PageDown", "Home", "End", " ", "Spacebar"]);
+    function blockScroll(event) {
+      if (!locked) return;
+      if (event.type === "keydown") {
+        if (!scrollKeys.has(event.key)) return;
+        const target = event.target;
+        if (target && typeof target.closest === "function" && target.closest("button, a, input, textarea, select")) return;
+      }
+      event.preventDefault();
+    }
+    function keepAtTop() {
+      if (!locked) return;
+      if (window.scrollY || document.documentElement.scrollTop || document.body.scrollTop) {
+        window.scrollTo(0, 0);
+        document.documentElement.scrollTop = 0;
+        document.body.scrollTop = 0;
+      }
+    }
+    function unlockOpening() {
+      locked = false;
+      document.documentElement.classList.remove("opening-lock");
+      document.body.classList.remove("opening-lock", "opening-cover");
+      window.removeEventListener("wheel", blockScroll);
+      window.removeEventListener("touchmove", blockScroll);
+      window.removeEventListener("keydown", blockScroll, true);
+      window.removeEventListener("scroll", keepAtTop);
+    }
+    window.addEventListener("wheel", blockScroll, { passive: false });
+    window.addEventListener("touchmove", blockScroll, { passive: false });
+    window.addEventListener("keydown", blockScroll, true);
+    window.addEventListener("scroll", keepAtTop, { passive: true });
 
     function finishTyping() {
       window.clearInterval(timer);
+      window.clearTimeout(fallbackTimer);
       typeEl.textContent = fullText;
       complete = true;
       next.classList.add("is-ready");
     }
 
     function startTyping() {
-      if (prefersReducedMotion) { finishTyping(); return; }
       typeEl.textContent = "";
+      if (prefersReducedMotion) { opening.classList.add("is-typing"); finishTyping(); return; }
+      opening.classList.add("is-typing");
       timer = window.setInterval(() => {
         index += 1;
         typeEl.textContent = fullText.slice(0, index);
         if (index >= fullText.length) finishTyping();
       }, 46);
+      fallbackTimer = window.setTimeout(() => { if (!complete) finishTyping(); }, 5000);
     }
 
     function showCover() {
@@ -225,7 +264,7 @@
     // 整屏都可继续：点文字、黑底或右下角提示都会触发；按钮自身的点击不重复冒泡。
     prologue.addEventListener("click", advance);
     enter.addEventListener("click", () => {
-      document.body.classList.remove("opening-lock", "opening-cover");
+      unlockOpening();
       if (header) header.classList.remove("is-opening");
       ($("#films") || $("#story")).scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
     });
