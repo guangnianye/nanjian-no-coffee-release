@@ -843,12 +843,12 @@ window.NANJIAN_SITE = {
       {
         "id": "trailer",
         "label": "宣传片",
-        "title": "宣传片",
-        "meta": "敬请期待",
+        "title": "电影预告片",
+        "meta": "57 秒 · 1080p 原声",
         "description": "",
         "type": "file",
-        "src": null,
-        "poster": null
+        "src": "https://github.com/guangnianye/nanjian-no-coffee-release/releases/download/v0.1.0/NanjianNoCoffee-0.1.0-Trailer-1080p30.mp4",
+        "poster": "assets/images/editorial/story-arrival.webp"
       },
       {
         "id": "demo",
