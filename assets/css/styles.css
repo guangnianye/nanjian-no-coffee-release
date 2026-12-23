@@ -1643,44 +1643,51 @@ body.opening-lock { overflow: hidden; }
 
 /* ---------- 新闻纸精修：纸纤维、油墨与印刷细节 ---------- */
 :root {
-  --paper: #f0ebdf;
-  --paper-deep: #e3dbcb;
-  --sand: #e7dfd0;
-  --ink: #181613;
-  --ink-soft: #3d3933;
-  --ink-faint: #746d62;
-  --clay: #982e25;
-  --clay-deep: #701f19;
-  --gold: #9d773f;
-  --gold-soft: #d1ad70;
-  --line: rgba(24, 22, 19, .19);
-  --line-strong: rgba(24, 22, 19, .48);
-  --newsprint-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.86' numOctaves='2' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)' opacity='.16'/%3E%3C/svg%3E");
+  --paper: #e9dec5;
+  --paper-deep: #d9caa8;
+  --sand: #e2d5b8;
+  --ink: #1b1712;
+  --ink-soft: #3a332a;
+  --ink-faint: #6c6050;
+  --clay: #8f2e23;
+  --clay-deep: #681c16;
+  --gold: #936d38;
+  --gold-soft: #d0a864;
+  --line: rgba(43, 33, 21, .22);
+  --line-strong: rgba(43, 33, 21, .54);
+  --newsprint-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.88' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23g)' opacity='.3'/%3E%3C/svg%3E");
+  --newsprint-mottle: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='m' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.018 .042' numOctaves='3' seed='14' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='360' height='360' filter='url(%23m)' opacity='.22'/%3E%3C/svg%3E");
 }
 
-body { background: #d8d0c1; }
+body { background: #cbbd9f; }
 
 .site-header, .site-header.is-scrolled {
-  background-color: #f2ede2 !important;
-  background-image: var(--newsprint-grain);
-  background-size: 220px 220px;
-  background-blend-mode: multiply;
-  border-bottom: 3px double var(--ink);
-  box-shadow: 0 3px 0 rgba(24, 22, 19, .05);
+  background-color: #ebe0c7 !important;
+  background-image: var(--newsprint-grain), var(--newsprint-mottle), linear-gradient(180deg, #eee4cd, #e5d7b8) !important;
+  background-size: 240px 240px, 360px 360px, auto !important;
+  background-blend-mode: multiply, multiply, normal !important;
+  border-bottom: 4px double var(--ink);
+  box-shadow: 0 3px 0 rgba(43, 33, 21, .09);
   -webkit-backdrop-filter: none;
   backdrop-filter: none;
 }
 
 .story-section, .map-section, .people-section, .gallery-section, .music-section, .film-section {
-  background-color: #f0ebdf !important;
+  background-color: #e8dcc1 !important;
   background-image:
     var(--newsprint-grain),
-    radial-gradient(ellipse 62% 34% at 14% 8%, rgba(112, 88, 55, .075), transparent 72%),
-    radial-gradient(ellipse 58% 40% at 86% 88%, rgba(112, 88, 55, .06), transparent 70%),
-    linear-gradient(180deg, rgba(255, 255, 255, .22), rgba(107, 91, 67, .045)) !important;
-  background-size: 220px 220px, auto, auto, auto !important;
-  background-repeat: repeat, no-repeat, no-repeat, no-repeat !important;
-  background-blend-mode: multiply, normal, normal, normal !important;
+    var(--newsprint-mottle),
+    radial-gradient(ellipse 72% 46% at 0% 0%, rgba(111, 72, 28, .23), transparent 68%),
+    radial-gradient(ellipse 62% 44% at 100% 100%, rgba(106, 68, 28, .2), transparent 70%),
+    radial-gradient(ellipse 78% 56% at 50% 44%, rgba(255, 247, 222, .44), transparent 74%),
+    linear-gradient(180deg, rgba(255, 255, 255, .08), rgba(95, 69, 35, .09)),
+    linear-gradient(180deg, transparent 49.82%, rgba(93, 65, 32, .12) 49.96%, rgba(255, 251, 232, .3) 50.04%, transparent 50.22%),
+    linear-gradient(90deg, transparent 49.84%, rgba(93, 65, 32, .09) 49.96%, rgba(255, 251, 232, .24) 50.04%, transparent 50.18%),
+    linear-gradient(180deg, #eee3ca 0%, #e7d9bb 46%, #decaa5 100%) !important;
+  background-size: 240px 240px, 360px 360px, auto, auto, auto, auto, auto, auto, auto !important;
+  background-repeat: repeat, repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat !important;
+  background-blend-mode: multiply, multiply, normal, normal, normal, normal, normal, normal, normal !important;
+  box-shadow: inset 12px 0 22px -20px rgba(67, 44, 19, .58), inset -12px 0 22px -20px rgba(67, 44, 19, .58), inset 0 18px 28px -28px rgba(67, 44, 19, .48), inset 0 -20px 30px -28px rgba(67, 44, 19, .48);
 }
 
 .map-section, .people-section, .gallery-section, .music-section { border-top: 4px double var(--ink); }
@@ -1702,11 +1709,14 @@ body { background: #d8d0c1; }
 .section-marker span {
   color: #fbf5e8;
   background: var(--clay);
-  box-shadow: inset 0 0 0 1px rgba(255, 248, 232, .24), 2px 2px 0 rgba(24, 22, 19, .14);
+  border: 1px solid rgba(59, 19, 13, .58);
+  box-shadow: inset 0 0 0 1px rgba(255, 248, 232, .24), 2px 2px 0 rgba(43, 33, 21, .17);
+  transform: rotate(-1.2deg);
 }
 .section h2 {
   letter-spacing: -.022em;
-  text-shadow: .35px 0 0 rgba(24, 22, 19, .1);
+  -webkit-text-stroke: .22px currentColor;
+  text-shadow: .55px 0 0 rgba(43, 33, 21, .16), -.3px 0 0 rgba(43, 33, 21, .08);
   text-wrap: balance;
 }
 .section-lead { color: var(--ink-soft); }
@@ -1714,10 +1724,11 @@ body { background: #d8d0c1; }
 /* 版头与标题：压印油墨的细微不平整 */
 .paper-topline { color: var(--ink-soft); border-color: var(--ink); }
 .paper-name {
-  color: #15130f;
-  text-shadow: .7px 0 0 rgba(21, 19, 15, .26), -.4px 0 0 rgba(21, 19, 15, .1);
+  color: #17130e;
+  -webkit-text-stroke: .4px #17130e;
+  text-shadow: .9px 0 0 rgba(23, 19, 14, .34), -.5px 0 0 rgba(23, 19, 14, .12), 0 1px 0 rgba(255, 248, 226, .28);
 }
-.paper-subline { color: var(--ink-soft); border-color: var(--ink); }
+.paper-subline { color: var(--ink-soft); border-color: var(--ink); border-top-width: 4px; border-top-style: double; letter-spacing: .14em; }
 
 /* 正文、图注与对话版块 */
 .editorial-copy { color: #302c27; }
@@ -1735,14 +1746,28 @@ body { background: #d8d0c1; }
 }
 .story-figure-main, .story-figure-wide {
   padding: 7px;
-  background-color: #f8f3e8;
-  background-image: var(--newsprint-grain);
-  background-size: 220px 220px;
-  background-blend-mode: multiply;
+  background-color: #efe4ca;
+  background-image: var(--newsprint-grain), var(--newsprint-mottle), linear-gradient(180deg, rgba(255, 252, 238, .28), rgba(105, 76, 36, .08));
+  background-size: 240px 240px, 360px 360px, auto;
+  background-blend-mode: multiply, multiply, normal;
   border: 1px solid var(--ink);
-  box-shadow: 3px 3px 0 rgba(24, 22, 19, .09);
+  box-shadow: 4px 4px 0 rgba(43, 33, 21, .13);
 }
-.story-figure img { filter: saturate(.88) contrast(1.045) sepia(.035); }
+.story-figure-main::after, .story-figure-wide::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  top: 8px;
+  right: 8px;
+  left: 8px;
+  aspect-ratio: 16 / 9;
+  pointer-events: none;
+  background-image: radial-gradient(circle, rgba(24, 18, 10, .25) .55px, transparent .78px);
+  background-size: 3px 3px;
+  mix-blend-mode: multiply;
+  opacity: .34;
+}
+.story-figure img { filter: sepia(.16) saturate(.78) contrast(1.09) brightness(.985); }
 .story-figure figcaption {
   margin-top: 7px;
   padding: 8px 2px 2px;
@@ -1750,6 +1775,7 @@ body { background: #d8d0c1; }
   color: var(--ink-soft);
   font-family: var(--font-serif);
   font-size: 11.5px;
+  font-weight: 600;
   letter-spacing: .025em;
 }
 .exchange-dialogue { background: rgba(24, 22, 19, .025) !important; box-shadow: inset 0 0 0 1px rgba(24, 22, 19, .035); }
@@ -1759,10 +1785,10 @@ body { background: #d8d0c1; }
 
 /* 地图、人物与画册：统一成同一张新闻纸上的图文版 */
 .map-board, .location-panel {
-  background-color: #f7f1e5 !important;
-  background-image: var(--newsprint-grain), linear-gradient(180deg, rgba(255, 255, 255, .16), rgba(111, 92, 65, .035)) !important;
-  background-size: 220px 220px, auto !important;
-  background-blend-mode: multiply, normal !important;
+  background-color: #efe3c8 !important;
+  background-image: var(--newsprint-grain), var(--newsprint-mottle), radial-gradient(ellipse 80% 60% at 80% 10%, rgba(255, 250, 232, .38), transparent 68%), linear-gradient(180deg, rgba(255, 252, 238, .24), rgba(105, 76, 36, .09)) !important;
+  background-size: 240px 240px, 360px 360px, auto, auto !important;
+  background-blend-mode: multiply, multiply, normal, normal !important;
   border-color: var(--ink);
 }
 .location-panel { box-shadow: 3px 3px 0 rgba(24, 22, 19, .08); }
@@ -1773,46 +1799,80 @@ body { background: #d8d0c1; }
 
 .gallery-tabs { border-top: 4px double var(--ink); border-bottom: 1px solid var(--ink); }
 .contact-image, .contact-shot:nth-child(even) .contact-image {
-  background-color: #f7f1e5;
-  background-image: var(--newsprint-grain);
-  background-size: 220px 220px;
-  background-blend-mode: multiply;
+  position: relative;
+  background-color: #eee2c7;
+  background-image: var(--newsprint-grain), var(--newsprint-mottle), linear-gradient(180deg, rgba(255, 250, 233, .22), rgba(97, 70, 33, .09));
+  background-size: 240px 240px, 360px 360px, auto;
+  background-blend-mode: multiply, multiply, normal;
   border-color: var(--ink);
-  box-shadow: 3px 3px 0 rgba(24, 22, 19, .09);
+  box-shadow: 4px 4px 0 rgba(43, 33, 21, .13);
 }
-.contact-image img { filter: saturate(.84) contrast(1.055) sepia(.035); }
-.gallery-contact.is-sheet .contact-shot.is-plate .contact-image img { filter: saturate(.92) contrast(1.025) sepia(.025); }
+.contact-image::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  inset: 7px;
+  pointer-events: none;
+  background-image: radial-gradient(circle, rgba(24, 18, 10, .22) .5px, transparent .72px);
+  background-size: 3px 3px;
+  mix-blend-mode: multiply;
+  opacity: .3;
+}
+.contact-image .zoom-badge { z-index: 4; }
+.contact-image img { filter: sepia(.14) saturate(.76) contrast(1.09) brightness(.985); }
+.gallery-contact.is-sheet .contact-shot.is-plate .contact-image img { filter: sepia(.08) saturate(.88) contrast(1.04) brightness(.99); }
 .film-section .film-card { box-shadow: 4px 4px 0 rgba(24, 22, 19, .12); }
 
 .music-simple, .record-player {
-  background-color: #f7f1e5 !important;
-  background-image: var(--newsprint-grain) !important;
-  background-size: 220px 220px !important;
-  background-blend-mode: multiply !important;
+  background-color: #eee2c7 !important;
+  background-image: var(--newsprint-grain), var(--newsprint-mottle), linear-gradient(180deg, rgba(255, 252, 238, .25), rgba(105, 76, 36, .08)) !important;
+  background-size: 240px 240px, 360px 360px, auto !important;
+  background-blend-mode: multiply, multiply, normal !important;
   border-top: 4px double var(--ink);
 }
 .music-console {
-  background-color: #eee7d9;
-  background-image: var(--newsprint-grain);
-  background-size: 220px 220px;
-  background-blend-mode: multiply;
+  background-color: #e8dcc2;
+  background-image: var(--newsprint-grain), var(--newsprint-mottle), linear-gradient(180deg, rgba(255, 251, 235, .2), rgba(103, 75, 37, .08));
+  background-size: 240px 240px, 360px 360px, auto;
+  background-blend-mode: multiply, multiply, normal;
 }
 .music-simple .track-list button.is-active { background: rgba(152, 46, 37, .065); }
 
 .newspaper-footer {
-  background-color: #e7dfcf !important;
-  background-image: var(--newsprint-grain), linear-gradient(180deg, #ece5d7, #e0d7c6) !important;
-  background-size: 220px 220px, auto !important;
-  background-blend-mode: multiply, normal !important;
+  background-color: #d9caaa !important;
+  background-image: var(--newsprint-grain), var(--newsprint-mottle), radial-gradient(ellipse 60% 80% at 0% 100%, rgba(91, 58, 25, .2), transparent 70%), linear-gradient(180deg, #e1d3b3, #d1bd97) !important;
+  background-size: 240px 240px, 360px 360px, auto, auto !important;
+  background-blend-mode: multiply, multiply, normal, normal !important;
   border-top: 5px double var(--ink);
+  box-shadow: inset 0 22px 30px -28px rgba(67, 44, 19, .52), inset 12px 0 22px -20px rgba(67, 44, 19, .5), inset -12px 0 22px -20px rgba(67, 44, 19, .5);
+}
+
+.section-lead {
+  font-family: var(--font-serif);
+  font-size: 16.5px;
+  line-height: 1.95;
+}
+.folio-line { border-top-width: 2px; border-bottom-width: 1px; }
+.music-simple .track-list button.is-active { background: linear-gradient(90deg, rgba(143, 46, 35, .1), rgba(143, 46, 35, .035)); }
+
+/* 桌面正文使用真正的报纸双栏与栏线 */
+@media (min-width: 1180px) {
+  .editorial-copy { max-width: none; column-count: 2; column-gap: 34px; column-rule: 1px solid rgba(43, 33, 21, .28); font-size: 18.5px; line-height: 1.95; }
+  .editorial-copy p { margin-bottom: 1.05em; }
+  .editorial-copy .editorial-emphasis { break-inside: avoid; margin-top: 1.05em; padding: 13px 0 12px; font-size: 16.5px; line-height: 1.82; }
+  .editorial-copy .drop-cap::first-letter { text-shadow: .7px 0 0 rgba(43, 33, 21, .2); }
 }
 
 @media (max-width: 680px) {
-  .story-figure-main, .story-figure-wide { padding: 5px; box-shadow: 2px 2px 0 rgba(24, 22, 19, .08); }
+  .story-figure-main, .story-figure-wide { padding: 5px; box-shadow: 2px 2px 0 rgba(43, 33, 21, .11); }
+  .story-figure-main::after, .story-figure-wide::after { top: 6px; right: 6px; left: 6px; opacity: .28; }
   .story-figure figcaption { margin-top: 5px; padding-top: 7px; font-size: 11px; }
+  .section-lead { font-size: 15px; line-height: 1.88; }
   .gallery-tabs { border-top-width: 3px; }
-  .contact-image, .contact-shot:nth-child(even) .contact-image { box-shadow: 2px 2px 0 rgba(24, 22, 19, .08); }
-  .film-section .film-card { box-shadow: 3px 3px 0 rgba(24, 22, 19, .11); }
-  .location-panel { box-shadow: 2px 2px 0 rgba(24, 22, 19, .07); }
+  .contact-image, .contact-shot:nth-child(even) .contact-image { box-shadow: 2px 2px 0 rgba(43, 33, 21, .11); }
+  .contact-image::after { inset: 5px; opacity: .24; }
+  .film-section .film-card { box-shadow: 3px 3px 0 rgba(43, 33, 21, .14); }
+  .location-panel { box-shadow: 2px 2px 0 rgba(43, 33, 21, .09); }
+  .story-section, .map-section, .people-section, .gallery-section, .music-section, .film-section { box-shadow: inset 6px 0 14px -12px rgba(67, 44, 19, .48), inset -6px 0 14px -12px rgba(67, 44, 19, .48); }
 }
 
