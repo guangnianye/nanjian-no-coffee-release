@@ -843,7 +843,7 @@ window.NANJIAN_SITE = {
       {
         "id": "trailer",
         "label": "宣传片",
-        "title": "电影预告片",
+        "title": "宣传片",
         "meta": "57 秒 · 1080p 原声",
         "description": "",
         "type": "file",
