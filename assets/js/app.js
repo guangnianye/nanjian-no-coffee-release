@@ -1092,7 +1092,7 @@
     if (feedback.email) {
       const extra = $("#feedbackExtra");
       if (extra) {
-        extra.textContent = `也可以通过邮件反馈：${feedback.email}。提交 Bug 时请写明系统、版本、发生位置与复现步骤；如涉及存档问题，请勿上传包含个人路径的整份用户目录。`;
+        extra.textContent = `也可以通过邮件反馈：${feedback.email}。请尽量写清使用的系统、版本，以及问题出现前你正在做什么；存档相关的问题，请不要发送包含个人路径的整个文件夹。`;
       }
     }
   }
@@ -1111,7 +1111,7 @@
     if (!dialog || !urlInput) return;
     urlInput.value = url;
     const caption = $("#shareQrCaption");
-    if (caption) caption.textContent = url.replace(/^https?:\/\//, "").replace(/\/$/, "");
+    if (caption) caption.textContent = "南涧没有咖啡 · 官方网站";
 
     if (qrCode && typeof window.qrcode === "function") {
       try {
@@ -1120,10 +1120,10 @@
         qr.make();
         qrCode.innerHTML = qr.createSvgTag({ cellSize: 8, margin: 4, scalable: true });
       } catch (error) {
-        qrCode.innerHTML = `<p style="font-size:12px;padding:12px">二维码生成失败，请直接复制链接。</p>`;
+        qrCode.innerHTML = `<p style="font-size:12px;padding:12px">二维码暂时没生成，直接复制上面的链接也一样。</p>`;
       }
     } else if (qrCode) {
-      qrCode.innerHTML = `<p style="font-size:12px;padding:12px">二维码组件未加载，请直接复制链接。</p>`;
+      qrCode.innerHTML = `<p style="font-size:12px;padding:12px">二维码暂时没生成，直接复制上面的链接也一样。</p>`;
     }
 
     if (typeof navigator.share === "function" && nativeButton) {

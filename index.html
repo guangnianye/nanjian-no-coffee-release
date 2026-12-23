@@ -28,7 +28,7 @@
 
   <link rel="icon" href="./assets/images/brand/game-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="./assets/images/brand/game-icon.png">
-  <link rel="stylesheet" href="./assets/css/styles.css?v=20261223-5">
+  <link rel="stylesheet" href="./assets/css/styles.css?v=20261223-6">
   <script>document.documentElement.classList.add('js');</script>
 
   <script type="application/ld+json">
@@ -124,7 +124,7 @@
             <a data-os-link="macos" href="https://github.com/guangnianye/nanjian-no-coffee-release/releases/download/v0.1.0/NanjianNoCoffee-0.1.0-macOS-universal.zip" download="NanjianNoCoffee-0.1.0-macOS-universal.zip">macOS Universal 下载</a>
           </div>
         </div>
-        <p class="opening-cover-foot"><span>v0.1.0 · 首个公开试玩版</span><span>完整安装包无需登录 GitHub</span></p>
+        <p class="opening-cover-foot"><span>v0.1.0 · 首个公开试玩版</span><span>Windows / macOS 均可直接下载</span></p>
       </div>
     </section>
 
@@ -192,16 +192,16 @@
 
         <div class="game-beats">
           <div class="beats-heading reveal">
-            <p class="mini-mark">玩法与时间</p>
+            <p class="mini-mark">在南涧的四年</p>
             <h3>时间按季度往前走</h3>
-            <p>咖啡项目是主线。除此之外，你还要在县城里走动、见人、吃饭、处理工作和邀约。每季自然探索约十分钟；读对白、想选项、看消息和插画时，时间会停下来，换图和一部分活动会另算耗时。</p>
+            <p>咖啡项目是主线，但日子不只剩开会和上山。你可以在县城里走动、见人、吃饭、赴约，也可以回住处歇一会儿。每季大约有十分钟自由探索时间；读对白、做选择、看消息和插画时，时间会暂停，换图和部分活动会另算耗时。</p>
           </div>
 
-          <div class="number-ledger reveal" aria-label="游戏核心数字">
+          <div class="number-ledger reveal" aria-label="南涧四年的关键数字">
             <article><span class="num">04</span><h4>年</h4><p>从第一年秋天到第四年夏天，孟远在南涧工作、生活四年。</p></article>
-            <article><span class="num">16</span><h4>个季度</h4><p>正文完整写到第十六个季度。前十五季推进项目，最后一季用来道别。</p></article>
-            <article><span class="num">600</span><h4>秒 / 每季</h4><p>前十五季每季约有十分钟自然探索时间。对白、选项、手机消息和插画会暂停计时。</p></article>
-            <article><span class="num">23</span><h4>种结局</h4><p>结局按种苗、采收、销售、店面和人物状态等实际结果判定，也有提前离开的结局。</p></article>
+            <article><span class="num">16</span><h4>个季度</h4><p>从第一年秋天走到第四年夏天，一共十六个季度。最后一季，用来好好道别。</p></article>
+            <article><span class="num">600</span><h4>秒 / 每季</h4><p>前十五季，每季大约有十分钟自由探索时间；读对白、做选择、看消息和看插画时，时间会暂停。</p></article>
+            <article><span class="num">23</span><h4>种结局</h4><p>种苗、采收、销售、店面和人物关系，会把故事带向不同的结局；也可能提前离开南涧。</p></article>
           </div>
 
         </div>
@@ -225,8 +225,8 @@
               <div><span class="map-code">南涧县城 · 导览</span><small>四纵四横 · 十六个街区</small></div>
               <div class="map-compass" aria-hidden="true"><span>北</span><i></i></div>
             </div>
-            <div class="county-map" id="countyMap" role="group" aria-label="可交互的南涧县城地点导览图"></div>
-            <div class="map-board-bottom"><span id="mapSourceNote">四纵四横道路，十六个街区。</span><span>点选编号查看地点</span></div>
+            <div class="county-map" id="countyMap" role="group" aria-label="南涧县城地点导览图"></div>
+            <div class="map-board-bottom"><span id="mapSourceNote">县政府、咖啡小街、樱花谷、西山村，都在这张图上。</span><span>点选编号，看看每个地方</span></div>
           </div>
 
           <article class="location-panel reveal" id="locationPanel" aria-live="polite">
@@ -234,7 +234,7 @@
             <div class="location-copy">
               <div class="location-title-row"><span id="locationNumber">01</span><div><p id="locationDistrict">行政配套 · 县政府街区</p><h3 id="locationName">县政府街区</h3></div></div>
               <p class="location-body" id="locationBody"></p>
-              <ul class="location-tags" id="locationDetails" aria-label="这里的游戏地点"></ul>
+              <ul class="location-tags" id="locationDetails" aria-label="这里能去的地方"></ul>
               <p class="location-note" id="locationFootnote"></p>
             </div>
           </article>
@@ -270,7 +270,7 @@
             <div class="character-nav"><button type="button" id="characterPrev" aria-label="上一位人物"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"></path></svg></button><span>左右翻看</span><button type="button" id="characterNext" aria-label="下一位人物"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"></path></svg></button></div>
           </article>
         </div>
-        <p class="people-footnote reveal">还有街坊、学生、摊主、工人和实践队员。游戏里，他们按自己的日程出门、进店、坐下或散步。</p>
+        <p class="people-footnote reveal">还有街坊、学生、摊主、工人和实践队员。他们各过各的日子，也会在街角、店里和饭桌旁与你碰上。</p>
       </div>
     </section>
 
@@ -286,10 +286,10 @@
         </header>
 
         <div class="gallery-tabs reveal" id="galleryTabs" role="tablist" aria-label="切换画册分类"></div>
-        <div class="gallery-contact reveal" id="galleryContact" role="tabpanel" aria-label="画册样片墙"></div>
+        <div class="gallery-contact reveal" id="galleryContact" role="tabpanel" aria-label="游戏画册"></div>
         <div class="gallery-empty contact-empty" id="galleryEmpty" hidden>
           <div class="empty-frame" aria-hidden="true"><span></span><i></i></div>
-          <h3 id="galleryEmptyTitle">实机截图整理中</h3>
+          <h3 id="galleryEmptyTitle">更多画面正在路上</h3>
           <p id="galleryEmptyText"></p>
         </div>
       </div>
@@ -302,16 +302,16 @@
           <div class="section-marker"><span>伍</span><p>游戏原声</p><i></i></div>
           <div class="section-title-row">
             <h2 id="musicTitle">游戏原声</h2>
-            <p class="section-lead">两首配乐陪你在南涧慢慢走。页面默认静音，点播放再听。</p>
+            <p class="section-lead">两首配乐，陪你在南涧慢慢走。默认静音，点播放再听。</p>
           </div>
         </header>
         <div class="music-simple reveal" id="recordPlayer">
-          <div class="track-list" id="trackList" aria-label="原声曲目"></div>
+          <div class="track-list" id="trackList" aria-label="配乐曲目"></div>
           <div class="music-console">
             <div class="music-now"><span>当前曲目</span><strong id="nowTitle">小院晨光</strong></div>
             <button type="button" id="playToggle" class="music-play" aria-label="播放当前曲目"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7z"></path></svg><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM14 5h4v14h-4z"></path></svg><span id="playLabel">播放</span></button>
             <button type="button" id="muteToggle" class="mute-control" aria-label="取消静音" aria-pressed="true"><svg class="icon-muted" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM17 9l4 6M21 9l-4 6"></path></svg><svg class="icon-sound" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM16 9c1.5 1.6 1.5 4.4 0 6M19 6c3 3.2 3 8.8 0 12"></path></svg><span id="muteLabel">已静音</span></button>
-            <label class="volume-control"><span>音量</span><input id="volumeRange" type="range" min="0" max="100" value="55" step="1" aria-label="输出音量"></label>
+            <label class="volume-control"><span>音量</span><input id="volumeRange" type="range" min="0" max="100" value="55" step="1" aria-label="音量"></label>
           </div>
         </div>
       </div>
@@ -326,17 +326,17 @@
       <section class="colophon-release">
         <p class="mini-mark">公开发行</p>
         <h3>v0.1.0 首个公开试玩版</h3>
-        <p>两个完整安装包由 GitHub Release 直接提供，无需登录 GitHub。安装包自带运行环境，不必另装 Godot 或 .NET。</p>
+        <p>Windows 与 macOS 都提供完整安装包，点一下就能直接下载，无需登录 GitHub，也不用另外安装运行环境。</p>
         <div class="colophon-downloads">
-          <a data-colophon-download="windows" href="https://github.com/guangnianye/nanjian-no-coffee-release/releases/download/v0.1.0/NanjianNoCoffee-0.1.0-Windows-x64-Setup.exe" download="NanjianNoCoffee-0.1.0-Windows-x64-Setup.exe"><strong>Windows x64 安装包</strong><span data-download-detail>1,948,796,155 字节　·　约 1.81 GiB</span><small>从 GitHub Release 直接下载 ↓</small></a>
-          <a data-colophon-download="macos" href="https://github.com/guangnianye/nanjian-no-coffee-release/releases/download/v0.1.0/NanjianNoCoffee-0.1.0-macOS-universal.zip" download="NanjianNoCoffee-0.1.0-macOS-universal.zip"><strong>macOS Universal 压缩包</strong><span data-download-detail>2,011,788,640 字节　·　约 1.87 GiB</span><small>从 GitHub Release 直接下载 ↓</small></a>
+          <a data-colophon-download="windows" href="https://github.com/guangnianye/nanjian-no-coffee-release/releases/download/v0.1.0/NanjianNoCoffee-0.1.0-Windows-x64-Setup.exe" download="NanjianNoCoffee-0.1.0-Windows-x64-Setup.exe"><strong>Windows 版 · x64</strong><span data-download-detail>1,948,796,155 字节　·　约 1.81 GiB</span><small>点击直接下载 ↓</small></a>
+          <a data-colophon-download="macos" href="https://github.com/guangnianye/nanjian-no-coffee-release/releases/download/v0.1.0/NanjianNoCoffee-0.1.0-macOS-universal.zip" download="NanjianNoCoffee-0.1.0-macOS-universal.zip"><strong>macOS 版 · Intel / Apple 芯片</strong><span data-download-detail>2,011,788,640 字节　·　约 1.87 GiB</span><small>点击直接下载 ↓</small></a>
         </div>
-        <details class="checksum-details"><summary>SHA-256 与安装提示</summary><dl><div><dt>Windows x64</dt><dd><code>0956fdf03e5a99818aa8f8f704db1613f4a0f5f6d5888c624ab168dfd06c76e7</code></dd></div><div><dt>macOS Universal</dt><dd><code>44150236331a017e444730d01795cd0b16bbedbd65820a25a63f4d1af3e53c15</code></dd></div></dl><p>Windows 安装包未做发行者签名；macOS 包使用临时签名，尚未完成 Apple 公证，也未在真实 Mac 上完成启动验证。首次打开若被 Gatekeeper 拦截，可在 Finder 中按住 Control 点击应用并选择“打开”。</p></details>
+        <details class="checksum-details"><summary>SHA-256 与安装提示</summary><dl><div><dt>Windows 版（x64）</dt><dd><code>0956fdf03e5a99818aa8f8f704db1613f4a0f5f6d5888c624ab168dfd06c76e7</code></dd></div><div><dt>macOS 版（Intel / Apple 芯片）</dt><dd><code>44150236331a017e444730d01795cd0b16bbedbd65820a25a63f4d1af3e53c15</code></dd></div></dl><p>Windows 版暂未做发行者签名。macOS 版目前使用临时签名，尚未完成 Apple 公证，也还没在真实 Mac 上启动验证；首次打开若被系统拦截，可在 Finder 中按住 Control 点击应用并选择“打开”，或到“系统设置 → 隐私与安全性”里允许打开。</p></details>
       </section>
       <section class="colophon-index"><p class="mini-mark">本期目录</p><a href="#films"><span>01</span>宣传片与实机演示</a><a href="#story"><span>02</span>南涧四年</a><a href="#county"><span>03</span>今天没什么事，出来吗</a><a href="#people"><span>04</span>人物群像</a><a href="#gallery"><span>05</span>两秒钟的南涧</a><a href="#music"><span>06</span>游戏原声</a><a href="#home"><span>↑</span>返回报头</a></section>
-      <section class="colophon-contact"><p class="mini-mark">读者来信</p><h3>Bug 反馈与体验建议</h3><p>试玩中遇到报错、卡住或显示问题，可以按模板写明系统、版本与复现步骤。提交反馈需要 GitHub 账号；下载游戏不需要登录。</p><div class="colophon-links"><a id="bugFeedbackLink" href="https://github.com/guangnianye/nanjian-no-coffee-release/issues/new" target="_blank" rel="noopener noreferrer">提交 Bug</a><a id="suggestionFeedbackLink" href="https://github.com/guangnianye/nanjian-no-coffee-release/issues/new" target="_blank" rel="noopener noreferrer">提体验建议</a><button type="button" data-share-open>复制链接 / 二维码分享</button></div></section>
+      <section class="colophon-contact"><p class="mini-mark">读者来信</p><h3>问题反馈与建议</h3><p>试玩时遇到报错、卡住或显示异常，欢迎告诉我们当时的情况、使用的系统和版本。提交反馈需要 GitHub 账号；下载和游玩不需要。</p><div class="colophon-links"><a id="bugFeedbackLink" href="https://github.com/guangnianye/nanjian-no-coffee-release/issues/new" target="_blank" rel="noopener noreferrer">反馈问题</a><a id="suggestionFeedbackLink" href="https://github.com/guangnianye/nanjian-no-coffee-release/issues/new" target="_blank" rel="noopener noreferrer">提出建议</a><button type="button" data-share-open>复制链接 / 二维码分享</button></div></section>
     </div>
-    <div class="footer-bottom"><p>© 2026 《南涧没有咖啡》制作团队。人物、对白与事件均为虚构。</p><p>v0.1.0　·　2026-12-23 发布</p></div>
+    <div class="footer-bottom"><p>© 2026 《南涧没有咖啡》制作团队。故事中的人物与情节均为虚构。</p><p>v0.1.0　·　2026-12-23 发布</p></div>
   </footer>
 
   <aside class="audio-dock" id="audioDock" aria-label="游戏原声快捷播放器" hidden>
@@ -358,7 +358,7 @@
     <div class="modal-shell share-shell">
       <button class="modal-close" type="button" data-close-dialog aria-label="关闭"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg></button>
       <div class="share-copy"><p class="mini-mark">分享官网</p><h3 id="shareTitle">分享《南涧没有咖啡》官网</h3><p>复制下面的网址，或让对方直接扫码打开。</p><label for="shareUrl">官网地址</label><div class="share-url-row"><input id="shareUrl" type="text" readonly><button type="button" id="copyLink">复制链接</button></div><div class="share-actions"><button type="button" class="btn btn-ink" id="nativeShare" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M8 8l4-4 4 4M5 13v6h14v-6"></path></svg><span>系统分享</span></button></div><p class="share-status" id="shareStatus" aria-live="polite"></p></div>
-      <div class="qr-side"><div class="qr-frame"><div id="qrCode" aria-label="官网二维码"></div><i class="qr-corner c1"></i><i class="qr-corner c2"></i><i class="qr-corner c3"></i><i class="qr-corner c4"></i></div><strong>扫码打开官网</strong><small id="shareQrCaption">指向当前正式网址</small></div>
+      <div class="qr-side"><div class="qr-frame"><div id="qrCode" aria-label="官网二维码"></div><i class="qr-corner c1"></i><i class="qr-corner c2"></i><i class="qr-corner c3"></i><i class="qr-corner c4"></i></div><strong>扫码打开官网</strong><small id="shareQrCaption">发给朋友，或换台设备接着看</small></div>
     </div>
   </dialog>
 
@@ -372,10 +372,10 @@
 
   <audio id="ostAudio" preload="none" muted></audio>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <noscript><div class="noscript-note">本页面的画廊切换、交互地图、二维码分享与原声播放需要启用 JavaScript；文字内容与导航仍可正常阅读。</div></noscript>
+  <noscript><div class="noscript-note">启用 JavaScript 后，可以切换画册、点选地图、播放原声和分享官网；正文仍可直接阅读。</div></noscript>
 
   <script src="./assets/vendor/qrcode.js" defer></script>
-  <script src="./assets/js/config.js?v=20261223-5" defer></script>
-  <script src="./assets/js/app.js?v=20261223-5" defer></script>
+  <script src="./assets/js/config.js?v=20261223-6" defer></script>
+  <script src="./assets/js/app.js?v=20261223-6" defer></script>
 </body>
 </html>

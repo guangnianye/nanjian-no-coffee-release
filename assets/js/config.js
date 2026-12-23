@@ -30,7 +30,7 @@ window.NANJIAN_SITE = {
     "eyebrow": "县城导览",
     "title": "今天没什么事，出来吗",
     "intro": "四条纵路、四条横路，围出十六个街区。点选地图上的地点，看看此刻的南涧。",
-    "sourceNote": "四纵四横 · 十六个街区",
+    "sourceNote": "县政府、咖啡小街、樱花谷、西山村，都在这张图上。",
     "zones": [
       {
         "name": "普通街区",
@@ -449,7 +449,7 @@ window.NANJIAN_SITE = {
             "src": "assets/images/illustrations/breakfast-table.webp",
             "size": "third",
             "title": "米线铺的早晨",
-            "caption": "清早的小店里，一碗热汤刚端上桌，县城的一天从这里开始。",
+            "caption": "清早的小店刚开门，木桌旁已经有人坐下，县城的一天慢慢开始。",
             "alt": "清晨的米线铺里，一位姑娘坐在木桌旁，一位青年提着茶壶走来"
           },
           {
@@ -497,7 +497,7 @@ window.NANJIAN_SITE = {
             "src": "assets/images/illustrations/q15-feast.webp",
             "size": "half",
             "title": "丰收长桌宴",
-            "caption": "院坝的长桌旁，大家举筷、添汤、说着这一年的事。",
+            "caption": "院坝的圆桌旁，大家举筷、添汤、说着这一年的事。",
             "alt": "西山村院坝的圆桌旁，乡亲们笑着夹菜、添汤、闲话家常"
           },
           {
@@ -520,7 +520,7 @@ window.NANJIAN_SITE = {
             "src": "assets/images/screenshots/arrival-station.webp",
             "title": "抵达南涧",
             "caption": "班车停在客运站前，山城的屋顶一层层铺向远处。",
-            "alt": "实机截图：孟远抵达南涧客运站，站前停着班车与接站的吴言",
+            "alt": "孟远抵达南涧客运站，站前停着班车与接站的吴言",
             "size": "feature",
             "index": "01"
           },
@@ -529,7 +529,7 @@ window.NANJIAN_SITE = {
             "src": "assets/images/screenshots/county-oldstreet.webp",
             "title": "向阳坡老街",
             "caption": "木楼、红棚和沿街的小摊，老城的坡道从早到晚都有人经过。",
-            "alt": "实机截图：向阳坡老街的两层木楼、红棚早点摊与过街行人",
+            "alt": "向阳坡老街的两层木楼、红棚早点摊与过街行人",
             "size": "narrow",
             "index": "02"
           },
@@ -538,7 +538,7 @@ window.NANJIAN_SITE = {
             "src": "assets/images/screenshots/county-government.webp",
             "title": "县政府广场",
             "caption": "国旗、台阶和门前的小广场，是孟远上班报到的地方。",
-            "alt": "实机截图：南涧县政府办公楼与门前广场",
+            "alt": "南涧县政府办公楼与门前广场",
             "size": "third",
             "index": "03"
           },
@@ -547,7 +547,7 @@ window.NANJIAN_SITE = {
             "src": "assets/images/screenshots/county-school.webp",
             "title": "南涧一中",
             "caption": "校门外的花坛和斑马线，放学时分外热闹。",
-            "alt": "实机截图：南涧一中校门、围墙花坛与街口斑马线",
+            "alt": "南涧一中校门、围墙花坛与街口斑马线",
             "size": "third",
             "index": "04"
           },
@@ -555,8 +555,8 @@ window.NANJIAN_SITE = {
             "id": "market",
             "src": "assets/images/screenshots/county-market.webp",
             "title": "小红桥菜市",
-            "caption": "菜筐、干货和早点摊挨在一起，空气里都是小县城早晨的味道。",
-            "alt": "实机截图：小红桥菜市的棚下摊位、菜筐与买菜的居民",
+            "caption": "清早的菜筐、干货和早点摊挨在一起，整条街都是刚开张的热气。",
+            "alt": "小红桥菜市的棚下摊位、菜筐与买菜的居民",
             "size": "third",
             "index": "05"
           },
@@ -565,7 +565,7 @@ window.NANJIAN_SITE = {
             "src": "assets/images/screenshots/xishan-village.webp",
             "title": "西山村",
             "caption": "村委会前的院坝里，电动车排成一小片，村民正陆续聚过来。",
-            "alt": "实机截图：西山村的村委会院坝、新楼、村民与成排电动车",
+            "alt": "西山村的村委会院坝、新楼、村民与成排电动车",
             "size": "half",
             "index": "06"
           },
@@ -573,8 +573,8 @@ window.NANJIAN_SITE = {
             "id": "nursery",
             "src": "assets/images/screenshots/nursery-dispatch.webp",
             "title": "苗圃出圃",
-            "caption": "一车车咖啡苗装好待发，棚架下还留着新一季的绿意。",
-            "alt": "实机截图：苗圃里货车正在装运咖啡苗，棚架下摆着成片苗木",
+            "caption": "棚架下的咖啡苗长成了一片绿，装好车的苗木正等着发往山上。",
+            "alt": "苗圃里货车正在装运咖啡苗，棚架下摆着成片苗木",
             "size": "half",
             "index": "07"
           },
@@ -583,7 +583,7 @@ window.NANJIAN_SITE = {
             "src": "assets/images/screenshots/festival-first.webp",
             "title": "樱花谷的冬天",
             "caption": "冬樱开满山坡，游客沿着步道逛到展棚和观景台。",
-            "alt": "实机截图：第一届咖啡文化节，冬樱盛开的樱花谷与沿路展棚",
+            "alt": "第一届咖啡文化节，冬樱盛开的樱花谷与沿路展棚",
             "size": "third",
             "index": "08"
           },
@@ -591,8 +591,8 @@ window.NANJIAN_SITE = {
             "id": "festival-third",
             "src": "assets/images/screenshots/festival-third.webp",
             "title": "热闹的文化节",
-            "caption": "本地咖啡、奶茶和小吃摊沿广场排开，熟悉的香味把人一路带进会场。",
-            "alt": "实机截图：第三届咖啡文化节，广场上成排的展棚与往来游客",
+            "caption": "本地咖啡、奶茶和小吃摊沿广场排开，游客顺着展棚一路逛过去。",
+            "alt": "第三届咖啡文化节，广场上成排的展棚与往来游客",
             "size": "third",
             "index": "09"
           },
@@ -601,7 +601,7 @@ window.NANJIAN_SITE = {
             "src": "assets/images/screenshots/coffee-band.webp",
             "title": "咖啡馆里的小乐队",
             "caption": "灯光亮起，小乐队在街角咖啡馆演出，朋友们围到台前。",
-            "alt": "实机截图：精品咖啡店里的乐队演出与围观的朋友",
+            "alt": "精品咖啡店里的乐队演出与围观的朋友",
             "size": "third",
             "index": "10"
           },
@@ -610,7 +610,7 @@ window.NANJIAN_SITE = {
             "src": "assets/images/screenshots/county-park.webp",
             "title": "偃月公园",
             "caption": "古树遮住半个鱼池，石桌旁总有人下棋、聊天、消磨午后。",
-            "alt": "实机截图：偃月公园的古树、鱼池、石桌与散步的人",
+            "alt": "偃月公园的古树、鱼池、石桌与散步的人",
             "size": "feature",
             "index": "11"
           },
@@ -619,7 +619,7 @@ window.NANJIAN_SITE = {
             "src": "assets/images/screenshots/ride-sakura.webp",
             "title": "骑车穿过樱花路",
             "caption": "拧一下车把，从老街民居一路骑到公园门口。",
-            "alt": "实机截图：孟远骑电动车经过樱花路的老街民居",
+            "alt": "孟远骑电动车经过樱花路的老街民居",
             "size": "narrow",
             "index": "12"
           },
@@ -628,7 +628,7 @@ window.NANJIAN_SITE = {
             "src": "assets/images/screenshots/old-street-coffee.webp",
             "title": "老街咖啡馆",
             "caption": "推门进来，吧台、熟客和窗口的阳光都在。",
-            "alt": "实机截图：老街咖啡馆的吧台、木桌与进门交谈的客人",
+            "alt": "老街咖啡馆的吧台、木桌与进门交谈的客人",
             "size": "third",
             "index": "13"
           },
@@ -637,7 +637,7 @@ window.NANJIAN_SITE = {
             "src": "assets/images/screenshots/boutique-coffee.webp",
             "title": "街角精品咖啡店",
             "caption": "绿椅、木桌和通透明亮的窗，年轻人喜欢约在这里。",
-            "alt": "实机截图：精品咖啡店的暖色室内、木桌与吧台",
+            "alt": "精品咖啡店的暖色室内、木桌与吧台",
             "size": "third",
             "index": "14"
           },
@@ -646,7 +646,7 @@ window.NANJIAN_SITE = {
             "src": "assets/images/screenshots/handcraft-shop.webp",
             "title": "手作文创小店",
             "caption": "书刊、杯垫、明信片和小摆件摆在长桌上，适合慢慢逛。",
-            "alt": "实机截图：手作文创小店里摆着文创商品的长桌与书架",
+            "alt": "手作文创小店里摆着文创商品的长桌与书架",
             "size": "third",
             "index": "15"
           },
@@ -654,8 +654,8 @@ window.NANJIAN_SITE = {
             "id": "dance-street",
             "src": "assets/images/screenshots/county-dance-street.webp",
             "title": "跳菜步行街",
-            "caption": "茶馆、点心铺和手作小店沿街排开，转角处飘着烤饼香。",
-            "alt": "实机截图：跳菜步行街口的三层小楼、茶铺与骑车的行人",
+            "caption": "茶馆、点心铺、手作与书画小店沿街排开，行人慢悠悠地走过。",
+            "alt": "跳菜步行街口的三层小楼、茶铺与骑车的行人",
             "size": "third",
             "index": "16"
           },
@@ -664,7 +664,7 @@ window.NANJIAN_SITE = {
             "src": "assets/images/screenshots/walnut-grove.webp",
             "title": "核桃林里的咖啡树",
             "caption": "核桃树抽出新芽，树下的咖啡树已经成行，梁启明和老周正和农户查看长势。",
-            "alt": "实机截图：核桃林中，梁启明、老周与农户站在咖啡树旁交谈",
+            "alt": "核桃林中，梁启明、老周与农户站在咖啡树旁交谈",
             "size": "third",
             "index": "17"
           },
@@ -672,8 +672,8 @@ window.NANJIAN_SITE = {
             "id": "harvest",
             "src": "assets/images/screenshots/harvest-weighing.webp",
             "title": "咖啡红果上秤",
-            "caption": "红透的咖啡果装满竹篮，一篮篮抬上秤台，采收的春天忙起来了。",
-            "alt": "实机截图：核桃林采收现场，装满咖啡红果的竹篮摆上秤台",
+            "caption": "红透的咖啡果装满了竹篮，一篮篮抬上秤台，正是采收最忙的时候。",
+            "alt": "核桃林采收现场，装满咖啡红果的竹篮摆上秤台",
             "size": "third",
             "index": "18"
           }
@@ -737,7 +737,7 @@ window.NANJIAN_SITE = {
             "id": "scene-bbq",
             "src": "assets/images/scenes/night-bbq.webp",
             "title": "通宵烧烤店",
-            "caption": "烤架上的烟火气一直升到屋顶，红凳子和不锈钢桌还等着夜客。",
+            "caption": "烤架上的烟火气一直升到屋顶，红凳子和不锈钢桌还等着夜里来吃宵夜的人。",
             "alt": "场景美术：通宵烧烤店里的烤架、不锈钢桌、红凳与敞开的木门"
           },
           {
@@ -825,7 +825,7 @@ window.NANJIAN_SITE = {
             "src": "assets/images/props/breakfast-stall.webp",
             "plate": true,
             "title": "早点摊棚",
-            "caption": "蒸笼冒着白气，竹篮里码着玉米、红薯和一天最早的一批吃食。",
+            "caption": "蒸笼冒着白气，竹篮里码着玉米、红薯和各色早点。",
             "alt": "道具美术：一整排早点摊棚、蒸笼、竹篮与五谷杂粮"
           },
           {
@@ -844,7 +844,7 @@ window.NANJIAN_SITE = {
         "id": "trailer",
         "label": "宣传片",
         "title": "宣传片",
-        "meta": "待发布",
+        "meta": "敬请期待",
         "description": "",
         "type": "file",
         "src": null,
@@ -863,7 +863,7 @@ window.NANJIAN_SITE = {
     ]
   },
   "music": {
-    "note": "小院晨光与进山的路。点击播放，页面才会出声。",
+    "note": "小院晨光与进山的路。点击播放，音乐才会响起。",
     "defaultTrack": 0,
     "defaultVolume": 0.55,
     "defaultMuted": true,
@@ -871,8 +871,8 @@ window.NANJIAN_SITE = {
       {
         "id": "courtyard",
         "title": "小院晨光",
-        "subtitle": "主菜单与存档选择",
-        "description": "主菜单与存档选择共用。D 大调、四四拍、十六小节，琴音与拨弦叠在持续和声上。",
+        "subtitle": "清晨的小院与慢慢醒来的南涧",
+        "description": "晨光落在小院里的轻柔旋律。D 大调、四四拍、十六小节。",
         "duration": 50.5,
         "sources": [
           {
@@ -888,8 +888,8 @@ window.NANJIAN_SITE = {
       {
         "id": "journey",
         "title": "进山的路",
-        "subtitle": "序章、车站与转场",
-        "description": "地域序章、车站途中、地点预览与季度转场共用。D 大调、四四拍、十六小节。",
+        "subtitle": "车站、山路与抵达南涧",
+        "description": "从车站驶向县城，再沿着山路进村。D 大调、四四拍、十六小节。",
         "duration": 61,
         "sources": [
           {
@@ -909,13 +909,13 @@ window.NANJIAN_SITE = {
     "releaseName": "首个公开试玩版",
     "status": "published",
     "statusLabel": "可下载",
-    "summary": "v0.1.0 已发布。Windows 与 macOS 都提供完整安装包，点按即可从 GitHub Release 直接下载，无需登录 GitHub。",
+    "summary": "v0.1.0 已发布。Windows 与 macOS 都提供完整安装包，点击即可直接下载，无需注册或登录。",
     "releasesPage": "https://github.com/guangnianye/nanjian-no-coffee-release/releases/tag/v0.1.0",
     "backup": {
       "label": "备用网盘",
       "url": null,
       "status": "待公布",
-      "note": "GitHub Release 已可直接下载；备用网盘如启用会补在这里。"
+      "note": "当前可直接下载完整安装包；备用下载地址公布后会补在这里。"
     },
     "platforms": {
       "windows": {
@@ -930,14 +930,14 @@ window.NANJIAN_SITE = {
         "sha256": "0956fdf03e5a99818aa8f8f704db1613f4a0f5f6d5888c624ab168dfd06c76e7",
         "url": "https://github.com/guangnianye/nanjian-no-coffee-release/releases/download/v0.1.0/NanjianNoCoffee-0.1.0-Windows-x64-Setup.exe",
         "fileName": "NanjianNoCoffee-0.1.0-Windows-x64-Setup.exe",
-        "fileNameNote": "GitHub Release 附件",
+        "fileNameNote": "可直接下载",
         "requirements": [
           "Windows 10 / 11，64 位"
         ],
         "installSteps": [
-          "点按“下载 Windows 完整安装包”即可直接获取，无需登录 GitHub。",
-          "运行下载的安装程序，按提示完成安装。安装包自带运行环境，无需另装 Godot 或 .NET。",
-          "Windows 安装包未做发行者签名。若系统提示未知发布者，请先核对文件来源与下方 SHA-256。"
+          "点击“下载 Windows 完整安装包”就能直接获取，不需要注册或登录。",
+          "双击下载好的安装程序，按提示完成安装即可；不需要再装其他运行环境。",
+          "Windows 版暂未做发行者签名。如果系统提示“未知发布者”，可以先核对文件来源和下方的校验值，再继续安装。"
         ],
         "parts": []
       },
@@ -953,15 +953,15 @@ window.NANJIAN_SITE = {
         "sha256": "44150236331a017e444730d01795cd0b16bbedbd65820a25a63f4d1af3e53c15",
         "url": "https://github.com/guangnianye/nanjian-no-coffee-release/releases/download/v0.1.0/NanjianNoCoffee-0.1.0-macOS-universal.zip",
         "fileName": "NanjianNoCoffee-0.1.0-macOS-universal.zip",
-        "fileNameNote": "GitHub Release 附件",
+        "fileNameNote": "可直接下载",
         "requirements": [
           "Intel Mac：macOS 11 或更高",
           "Apple 芯片 Mac：macOS 13 或更高"
         ],
         "installSteps": [
-          "点按“下载 macOS 完整安装包”即可直接获取，无需登录 GitHub。",
-          "解压 ZIP，将 Nanjian No Coffee.app 拖入“应用程序”；包内同时包含 Intel 与 Apple 芯片运行环境。",
-          "当前流程使用临时签名，尚未完成 Apple 公证，也未在真实 Mac 上完成启动验证。首次打开若被拦截，可在 Finder 中按住 Control 点击应用并选择“打开”，或到“系统设置 → 隐私与安全性”允许打开。"
+          "点击“下载 macOS 完整安装包”就能直接获取，不需要注册或登录。",
+          "解压 ZIP，把 Nanjian No Coffee.app 拖进“应用程序”。包内已经包含 Intel 与 Apple 芯片所需的环境。",
+          "macOS 版目前使用临时签名，尚未完成 Apple 公证，也还没在真实 Mac 上启动验证。首次打开若被系统拦截，可在 Finder 中按住 Control 点击应用并选择“打开”，或到“系统设置 → 隐私与安全性”里允许打开。"
         ],
         "parts": []
       }
@@ -973,9 +973,9 @@ window.NANJIAN_SITE = {
         "title": "首个公开试玩版",
         "status": "已发布",
         "changes": [
-          "首个公开试玩版，包含四年十六季完整流程。",
-          "提供 Windows 10 / 11 x64 安装程序与 macOS Universal 压缩包。",
-          "安装包已自带运行环境，玩家无需安装 Godot 或 .NET。"
+          "首个公开试玩版，包含四年、十六个季度的完整旅程。",
+          "同时提供 Windows 10 / 11 版与 macOS 版（Intel 与 Apple 芯片通用）。",
+          "安装包已经自带运行环境，下载后不用再装其他组件。"
         ]
       }
     ]
@@ -985,41 +985,41 @@ window.NANJIAN_SITE = {
       {
         "q": "Windows 版怎么安装？",
         "open": true,
-        "body": "<p>游戏面向 <strong>Windows 10 / 11 64 位</strong>。下载完整安装包后运行安装程序，按提示安装即可。安装包会自带运行环境，不需要另装 Godot 或 .NET。</p><p>Windows 安装包没有发行者签名。下载后请先核对页面给出的 SHA-256 和文件来源，再运行安装程序。</p>"
+        "body": "<p>游戏面向 <strong>Windows 10 / 11 64 位</strong>。下载完整安装包后，双击安装程序并按提示完成安装即可；不需要再装其他运行环境。</p><p>Windows 版暂未做发行者签名。安装前可以先核对页面给出的 SHA-256 和文件来源。</p>"
       },
       {
         "q": "macOS 版怎么安装？遇到“无法验证开发者”怎么办？",
-        "body": "<p>游戏使用 <strong>Universal</strong> 架构：Intel Mac 需 macOS 11 或更高，Apple 芯片 Mac 需 macOS 13 或更高。解压 ZIP 后，把 <code>Nanjian No Coffee.app</code> 拖进“应用程序”。</p><p>当前流程使用临时签名，没有做 Apple 公证，也还没在真实 Mac 上完成启动验证。首次打开若被拦截，可在 Finder 中按住 <kbd>Control</kbd> 点击应用并选择“打开”，或到“系统设置 → 隐私与安全性”允许打开。</p>"
+        "body": "<p>macOS 版同时支持 Intel 与 Apple 芯片：Intel Mac 需 macOS 11 或更高，Apple 芯片 Mac 需 macOS 13 或更高。解压 ZIP 后，把 <code>Nanjian No Coffee.app</code> 拖进“应用程序”。</p><p>目前使用临时签名，尚未完成 Apple 公证，也还没在真实 Mac 上启动验证。首次打开若被拦截，可在 Finder 中按住 <kbd>Control</kbd> 点击应用并选择“打开”，或到“系统设置 → 隐私与安全性”里允许打开。</p>"
       },
       {
         "q": "怎么开始第一局？",
-        "body": "<p>主菜单选“开始游戏”，点一个空存档，再选“进入游戏”。开场先看地域序章和孟远的独白；抵达南涧客运站后，去找来接站的吴言。第一年秋天有教学指引，之后记得看手机里的工作安排和邀约，也可以自己出门认路、见人。</p><p>后续季度没有常驻任务卡，也没有“结束当天”按钮。按 <kbd>Tab</kbd> 可以打开县城导览图。</p>"
+        "body": "<p>主菜单选“开始游戏”，点一个空存档，再选“进入游戏”。开场先看地域序章和孟远的独白；抵达南涧客运站后，去找来接站的吴言。第一年秋天有教学指引，之后记得看手机里的工作安排和邀约，也可以自己出门认路、见人。</p><p>游戏没有“结束当天”的按钮，时间会在走动中自然过去。想查地图，按 <kbd>Tab</kbd> 可以打开县城导览图。</p>"
       },
       {
         "q": "时间是怎么走的？为什么聊着聊着季度就变了？",
-        "body": "<p>前十五个季度，每季约有 <strong>600 秒（10 分钟）</strong>自然探索时间；第四年夏季不计时。自由走动时，季度进度会推进；读对白、想选项、看手机消息和欣赏插画时，时间暂停。</p><p>跨地图、完成部分行程与活动会另算耗时。没读完的消息、没赴的约不会把季度卡住；换季后，人物和公共事件会按已经发生的情况继续。</p>"
+        "body": "<p>前十五个季度，每季大约有 <strong>600 秒（10 分钟）</strong>自由走动的时间；第四年夏天不计时。读对白、做选择、看手机消息和插画时，时间会暂停。</p><p>跨地图和部分行程会另算时间。没读完的消息、没赴的约不会把季度卡住；换季后，人物和公共事件会按已经发生的情况继续。</p>"
       },
       {
         "q": "主线、支线和日常互动分别做什么？",
-        "body": "<p><strong>产业主线</strong>从育苗、试种、管护，一路写到采收、加工、品牌、市场和文旅；<strong>人物支线</strong>写吴言、林岚、刘主任一家等人在工作之外的生活；<strong>日常互动</strong>包括看手机、赴约、吃饭喝茶、逛街、打球、骑车和和街坊闲聊。</p><p>游戏分别记录“知道、答应、到场、结果”。在手机上回一句“我会去”不算到场；会上答应的事，也要真的去做才算完成。</p>"
+        "body": "<p>你会跟着咖啡项目一路从育苗、试种、管护，走到采收、加工、品牌、市场和文旅；也会遇见吴言、林岚、刘主任一家在工作之外的生活。平时还能看手机、赴约、吃饭喝茶、逛街、打球、骑车，或和街坊闲聊。</p><p>你答应过的事，要真的去做才算数。在手机上回一句“我会去”不等于到场，会上应下的事也一样。</p>"
       },
       {
         "q": "怎么存档？走错一步还能回头吗？",
-        "body": "<p>游戏有三个本地存档栏位，支持手动保存、复制到空栏位和带确认的删除；切换地图时会自动保存。在可游玩的室外地图里按 <kbd>F5</kbd> 手动存档。</p><p>想看看另一种选择，不用重新开档：在存档页把当前进度复制到空栏位，就能从同一个路口往两个方向走。存档保存在本机用户目录。</p>"
+        "body": "<p>游戏有三个存档栏位，可以手动保存、复制到空栏位或删除；切换地图时会自动保存。在室外地图里按 <kbd>F5</kbd> 可以手动存档。</p><p>想看看另一种选择，不用重新开档：把当前进度复制到空栏位，就能从同一个路口往两个方向走。存档保存在这台电脑上。</p>"
       },
       {
         "q": "为什么骑车时不能和人或门互动？",
-        "body": "<p>靠近停放的电动车按 <kbd>R</kbd> 上车，速度是步行的 4 倍；再按 <kbd>R</kbd> 下车，车会停在原地。骑行只开放于县城、西山村和山路。</p><p>骑车经过人物、门前或道具时不会触发交互，也不会自动下车。先停稳，按 <kbd>R</kbd> 下车，再按 <kbd>E</kbd> 交互。</p>"
+        "body": "<p>靠近停放的电动车按 <kbd>R</kbd> 上车，速度是步行的 4 倍；再按一次 <kbd>R</kbd> 下车，车会停在原地。县城、西山村和山路都可以骑车。</p><p>骑车经过人物、门前或道具时，不会自动停下或交谈。先按 <kbd>R</kbd> 下车，再按 <kbd>E</kbd> 互动。</p>"
       },
       {
         "q": "游戏有多少内容？会很快到结局吗？",
-        "body": "<p>正文是四年、十六个季度，结局判定共 <strong>23 种</strong>，其中包含较早结束旅程的“工作另有安排”。结尾的五幕回望会读取四年来实际的种植、采收、销售、店面和人物状态。</p><p>第四年夏天不计时。可以先拜访朋友、吃顿饭、去各处道别，也可以直接回住处合箱；告别不会改写之前已经产生的产业结果。</p>"
+        "body": "<p>游戏有四年、十六个季度，共有 <strong>23 种</strong>结局，其中也可能因为“工作另有安排”提前离开。最后一段旅程里，你会回望四年来种下的咖啡、做出的产品和遇见的人。</p><p>第四年夏天不计时，可以拜访朋友、吃顿饭、去各处道别，也可以直接回住处收拾行李。告别不会改写已经发生的事。</p>"
       }
     ]
   },
   "team": {
     "status": "署名位已预留",
-    "note": "制作团队正式名单与署名顺序尚待确认；本页不预填任何姓名。",
+    "note": "制作团队名单与署名顺序确认后会在这里公布。",
     "groups": [
       {
         "role": "策划与剧本",
